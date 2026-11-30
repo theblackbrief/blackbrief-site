@@ -2,8 +2,8 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 5,
-  "politics": 9,
-  "world": 9,
+  "politics": 8,
+  "world": 10,
   "money": 9,
   "tech": 10,
   "anomaly": 8
@@ -15,6 +15,7 @@
   "words_over_account": 5
  },
  "newest": [
+  "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
   "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…",
   "/world (words)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
   "unfiled (-)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
@@ -38,18 +39,16 @@
   "/world (account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…",
   "unfiled (-)  @disclosetv: JUST IN - All United flights are grounded: reports",
   "/anomaly (over_account)  @Kalshi: JUST IN: FCC nationwide emergency alert test begins at 2:20 p.m. ET tomorrow",
-  "/world (over_account)  @Polymarket: JUST IN: UK lawmakers propose paid time off for workers to train for war, cyberattacks, & other…",
-  "/money (words)  @InsiderWire: #BREAKING: Chase, Bank of America, Wells Fargo and U.S. Bank hit by nationwide outage, users re…"
+  "/world (over_account)  @Polymarket: JUST IN: UK lawmakers propose paid time off for workers to train for war, cyberattacks, & other…"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@disclosetv",
-   "posts": 8,
+   "posts": 7,
    "filed_by_words": [
     "tech",
     "anomaly",
-    "world",
-    "politics"
+    "world"
    ]
   },
   {
@@ -206,6 +205,13 @@
    "posts": 1,
    "filed_by_words": [
     "money"
+   ]
+  },
+  {
+   "handle": "@wikileaks",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   }
  ]

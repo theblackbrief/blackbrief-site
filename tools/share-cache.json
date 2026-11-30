@@ -1,4 +1,12 @@
 {
+ "1vogs5z": {
+  "tries": 1,
+  "done": true,
+  "title": "@wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [2010] Link:",
+  "image": "",
+  "media": "image",
+  "desk": "world"
+ },
  "euou9j": {
   "tries": 1,
   "done": true,
@@ -383,13 +391,5 @@
   "image": "",
   "media": "",
   "desk": "money"
- },
- "1mgc2re": {
-  "tries": 1,
-  "done": true,
-  "title": "@disclosetv: JUST IN - Trump: \"You only have yourselves to blame!\"",
-  "image": "",
-  "media": "image",
-  "desk": "politics"
  }
 }
