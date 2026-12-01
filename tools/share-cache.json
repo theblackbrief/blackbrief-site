@@ -1,4 +1,12 @@
 {
+ "tkhnxx": {
+  "tries": 1,
+  "done": true,
+  "title": "@911NewsBreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
+  "image": "",
+  "media": "",
+  "desk": "anomaly"
+ },
  "1vogs5z": {
   "tries": 1,
   "done": true,
@@ -383,13 +391,5 @@
   "image": "",
   "media": "",
   "desk": "politics"
- },
- "ieuea0": {
-  "tries": 1,
-  "done": true,
-  "title": "@WatcherGuru: JUST IN: 🇯🇵 128 Japanese credit unions hit by widespread outages, leaving customers unable to withdraw cash or conduct transactions.",
-  "image": "",
-  "media": "",
-  "desk": "money"
  }
 }
