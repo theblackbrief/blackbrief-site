@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 5,
-  "politics": 8,
+  "politics": 7,
   "world": 10,
   "money": 8,
   "tech": 10,
-  "anomaly": 9
+  "anomaly": 10
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 5
  },
  "newest": [
+  "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…",
   "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
   "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
   "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
   "/money (account)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down.",
   "/world (account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…",
-  "unfiled (-)  @disclosetv: JUST IN - All United flights are grounded: reports",
-  "/anomaly (over_account)  @Kalshi: JUST IN: FCC nationwide emergency alert test begins at 2:20 p.m. ET tomorrow"
+  "unfiled (-)  @disclosetv: JUST IN - All United flights are grounded: reports"
  ],
  "accounts_without_a_desk": [
   {
@@ -103,6 +103,13 @@
    ]
   },
   {
+   "handle": "@alertvault",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
+   ]
+  },
+  {
    "handle": "@azcentral",
    "posts": 1,
    "filed_by_words": [
@@ -121,13 +128,6 @@
    "posts": 1,
    "filed_by_words": [
     "anomaly"
-   ]
-  },
-  {
-   "handle": "@dmichaeltripi",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
    ]
   },
   {
