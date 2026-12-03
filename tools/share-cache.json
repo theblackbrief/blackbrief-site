@@ -44,14 +44,15 @@
   "title": "@MyRadarWX: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at Middletown, Iowa on Wednesday morning at 9 a.m. This map shows where the dust will go. Remove shoes at the door and adjust your HVAC settings:",
   "image": "",
   "media": "",
-  "desk": "world"
+  "desk": "anomaly"
  },
  "kenkhl": {
   "tries": 1,
   "done": true,
   "title": "@disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
   "image": "",
-  "media": "video"
+  "media": "video",
+  "desk": "tech"
  },
  "150xvi": {
   "tries": 1,
@@ -83,7 +84,7 @@
   "title": "@Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybersecurity incident.”",
   "image": "",
   "media": "",
-  "desk": "money"
+  "desk": "tech"
  },
  "1t1ml52": {
   "tries": 1,
@@ -147,7 +148,7 @@
   "title": "@ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA campus is closed for most employees. Something is definitely going on…",
   "image": "",
   "media": "",
-  "desk": "anomaly"
+  "desk": "tech"
  },
  "fcmjwz": {
   "tries": 1,
@@ -171,7 +172,7 @@
   "title": "@FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploiting ARTEX, a super intelligence-powered penetration testing framework, to automate attacks against businesses and organizations worldwide. ARTEX can accelerate intrusions from…",
   "image": "",
   "media": "image",
-  "desk": "politics"
+  "desk": "tech"
  },
  "ym2zp9": {
   "tries": 1,
@@ -179,7 +180,7 @@
   "title": "@Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
   "image": "",
   "media": "video",
-  "desk": "anomaly"
+  "desk": "tech"
  },
  "17koz77": {
   "tries": 1,
@@ -195,14 +196,15 @@
   "title": "@HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC, Ledger, Equifax, Salesforce, IKEA and Air France-KLM, by loading malware on the Optimizely Web platform, exposing visitors to scripts built to steal payment data and exploit iOS…",
   "image": "",
   "media": "",
-  "desk": "world"
+  "desk": "tech"
  },
  "1befjke": {
   "tries": 1,
   "done": true,
   "title": "@disclosetv: JUST IN - All United flights are grounded: reports",
   "image": "",
-  "media": ""
+  "media": "",
+  "desk": "anomaly"
  },
  "u7qhxa": {
   "tries": 1,
@@ -249,7 +251,8 @@
   "done": true,
   "title": "@disclosetv: NOW - DHS Secretary says Americans should \"absolutely not\" stockpile food and water or worry about power systems going down.",
   "image": "",
-  "media": "video"
+  "media": "video",
+  "desk": "anomaly"
  },
  "3s4tr2": {
   "tries": 1,
@@ -257,7 +260,7 @@
   "title": "@TheLetterxen: BREAKING: Dallas Love Field Airport in Texas has suspended flight operations following a reported potential bomb threat, while a separate aviation incident has been reported at Miami International Airport. A UPS Boeing 767 has reportedly collided with a Copa Airlines Boeing 737…",
   "image": "",
   "media": "",
-  "desk": "world"
+  "desk": "anomaly"
  },
  "4p18ue": {
   "tries": 1,
@@ -273,7 +276,7 @@
   "title": "@MarioNawfal: 🚨🇺🇸 UPDATE: BOMB FOUND at Illinois ethanol plant as mass evacuations ordered Peoria Mayor Rita Ali confirmed that authorities identified a suspicious device at the BioUrja Renewables ethanol plant as a credible bomb. The discovery follows yesterday's bomb threat that triggered…",
   "image": "",
   "media": "video",
-  "desk": "politics"
+  "desk": "anomaly"
  },
  "32gqfo": {
   "tries": 1,
@@ -289,13 +292,14 @@
   "title": "@Polymarket: BREAKING: FAA shuts down flights nationwide due to \"extraordinary circumstances\" impacting public safety.",
   "image": "",
   "media": "",
-  "desk": "money"
+  "desk": "anomaly"
  },
  "1kjzssn": {
   "tries": 1,
   "done": true,
   "title": "US existing home sales slump to more than 16-year low in October",
-  "image": ""
+  "image": "",
+  "desk": "money"
  },
  "1ej2026": {
   "tries": 1,
@@ -303,14 +307,15 @@
   "title": "@WallStreetApes: 🚨 Muslims are now impersonating police vehicles in Scottsdale, Arizona. Notice the red and blue flashing lights on the side and on the top of his truck The symbols are the Islamic Republic of Iraq and the eagle is the coat of arms of Iraq. The script is in Arabic People need…",
   "image": "",
   "media": "video",
-  "desk": "money"
+  "desk": "politics"
  },
  "yr2e4b": {
   "tries": 1,
   "done": true,
   "title": "@disclosetv: NEW - 5 people shot in Vida gym, Washington D.C., a shelter in place order is active. Suspect has not been apprehended.",
   "image": "",
-  "media": "video"
+  "media": "video",
+  "desk": "anomaly"
  },
  "1cgvy38": {
   "tries": 1,
@@ -374,7 +379,7 @@
   "title": "@BRICSinfo: JUST IN: 🇬🇧 BBC prepares emergency radio studio with 100 staff to broadcast government messages in the event of major infrastructure failure.",
   "image": "",
   "media": "",
-  "desk": "world"
+  "desk": "anomaly"
  },
  "4h81h4": {
   "tries": 1,

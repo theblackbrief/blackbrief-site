@@ -1,18 +1,18 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 6,
-  "politics": 7,
-  "world": 9,
-  "money": 8,
-  "tech": 10,
-  "anomaly": 10
+  "unfiled": 1,
+  "politics": 6,
+  "world": 5,
+  "money": 6,
+  "tech": 16,
+  "anomaly": 16
  },
  "filed_by": {
   "you": 0,
-  "account": 8,
-  "words": 31,
-  "words_over_account": 5
+  "account": 2,
+  "words": 45,
+  "words_over_account": 2
  },
  "newest": [
   "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
@@ -20,26 +20,26 @@
   "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
   "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
   "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…",
-  "/world (words)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
-  "unfiled (-)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
-  "/tech (over_account)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…",
+  "/anomaly (account)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
+  "/tech (words)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
+  "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…",
   "/politics (words)  @breannamorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations…",
   "/politics (words)  @azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the…",
-  "/money (account)  @Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybers…",
+  "/tech (words)  @Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybers…",
   "/tech (words)  @disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios",
-  "/world (over_account)  @Polymarket: BREAKING: Russia deploys 2 nuclear-capable bombers to Vietnam for the first time since the Sovie…",
+  "/world (words)  @Polymarket: BREAKING: Russia deploys 2 nuclear-capable bombers to Vietnam for the first time since the Sovie…",
   "/politics (words)  @TousiTVOfficial: 🇺🇸 BREAKING: Trump administration confirms recent cyber incidents were in fact attacks by…",
   "/anomaly (words)  @Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten f…",
   "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…",
   "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…",
-  "/money (account)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…",
-  "/anomaly (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…",
+  "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…",
+  "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…",
   "/tech (words)  @aaronp613: Apple employees are sharing on Reddit that Apple corporate offices are all offline as well This o…",
-  "/tech (over_account)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.",
-  "/politics (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…",
-  "/anomaly (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
-  "/money (account)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down.",
-  "/world (account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…"
+  "/tech (words)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.",
+  "/tech (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…",
+  "/tech (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
+  "/money (words)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down.",
+  "/tech (over_account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…"
  ],
  "accounts_without_a_desk": [
   {
@@ -52,9 +52,20 @@
    ]
   },
   {
+   "handle": "@polymarket",
+   "posts": 7,
+   "filed_by_words": [
+    "tech",
+    "world",
+    "money",
+    "anomaly"
+   ]
+  },
+  {
    "handle": "@breaking911",
    "posts": 3,
    "filed_by_words": [
+    "tech",
     "anomaly"
    ]
   },
@@ -134,7 +145,7 @@
    "handle": "@fbidallas",
    "posts": 1,
    "filed_by_words": [
-    "politics"
+    "tech"
    ]
   },
   {
@@ -155,7 +166,7 @@
    "handle": "@itstheenforcer",
    "posts": 1,
    "filed_by_words": [
-    "anomaly"
+    "tech"
    ]
   },
   {
@@ -166,10 +177,17 @@
    ]
   },
   {
+   "handle": "@kalshi",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
+   ]
+  },
+  {
    "handle": "@marionawfal",
    "posts": 1,
    "filed_by_words": [
-    "politics"
+    "anomaly"
    ]
   },
   {
@@ -180,17 +198,10 @@
    ]
   },
   {
-   "handle": "@myradarwx",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
-   ]
-  },
-  {
    "handle": "@theletterxen",
    "posts": 1,
    "filed_by_words": [
-    "world"
+    "anomaly"
    ]
   },
   {
@@ -209,6 +220,20 @@
   },
   {
    "handle": "@valuetainment",
+   "posts": 1,
+   "filed_by_words": [
+    "money"
+   ]
+  },
+  {
+   "handle": "@wallstreetapes",
+   "posts": 1,
+   "filed_by_words": [
+    "politics"
+   ]
+  },
+  {
+   "handle": "@watcherguru",
    "posts": 1,
    "filed_by_words": [
     "money"
