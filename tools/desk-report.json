@@ -1,9 +1,9 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 5,
+  "unfiled": 6,
   "politics": 7,
-  "world": 10,
+  "world": 9,
   "money": 8,
   "tech": 10,
   "anomaly": 10
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 8,
-  "words": 32,
+  "words": 31,
   "words_over_account": 5
  },
  "newest": [
+  "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
   "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…",
   "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
   "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
@@ -38,8 +39,7 @@
   "/politics (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…",
   "/anomaly (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
   "/money (account)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down.",
-  "/world (account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…",
-  "unfiled (-)  @disclosetv: JUST IN - All United flights are grounded: reports"
+  "/world (account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…"
  ],
  "accounts_without_a_desk": [
   {
@@ -53,7 +53,7 @@
   },
   {
    "handle": "@breaking911",
-   "posts": 2,
+   "posts": 3,
    "filed_by_words": [
     "anomaly"
    ]
