@@ -44,6 +44,7 @@ apply();
 <!-- Favicon -->
 
 <link rel="icon" type="image/png" href="/BB_Icon.png"/>
+<link rel="alternate" type="application/rss+xml" title="the / black brief" href="https://theblackbrief.com/rss.xml"/>
 <link rel="apple-touch-icon" href="/BB_Icon.png"/>
 
 <!-- Open Graph (iMessage, Facebook, Slack, etc.) -->
@@ -1425,6 +1426,28 @@ return card;
 
 function buildHeadline(p){
 var line=p.text;
+// EDITORIAL HEADLINE (Dec 2026): a fresh § line tagged #headline (only when the
+// curator tags it so) takes the top slot as text. It used to show nowhere.
+if(line.trimStart().charAt(0)==='§'){
+var editId=line.replace(/\s+#\w+/g,'').trim();
+var ehc=mkEl('div','post-container headline-card headline-editorial');
+ehc.style.animationDelay='0ms';
+ehc.setAttribute('data-post-id',editId);
+var esig=mkEl('div','headline-sigil');
+esig.textContent='top post // blackbrief §';
+ehc.appendChild(esig);
+var ehi=mkEl('div','headline-inner');
+var etl=mkEl('div','headline-title loaded');
+etl.textContent=stripTags(line).replace(/^§\s*/,'').trim();
+ehi.appendChild(etl);
+ehc.appendChild(ehi);
+var eft=mkEl('div','headline-footer');
+setAge(eft,'priority',p.ts);
+ehc.appendChild(eft);
+ehc.appendChild(mkShareBtn(editId));
+hs.appendChild(ehc);
+return;
+}
 var parts=splitLabel(line);
 var customLabel=parts.label;
 var url=safeUrl(stripTags(parts.urlPart));
