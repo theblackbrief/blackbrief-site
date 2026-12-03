@@ -32,8 +32,10 @@ const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
 //      it goes to that desk. The site shows no stamp for a desk tag. The
 //      bb/edit tag Shortcut does this: custom → "world".
 //   1. The source account decides (X posts only), UNLESS the wording clearly
-//      points to another desk and says nothing about the account's own desk
-//      (Polymarket posting about missiles goes to /world, not /money).
+//      points to another desk: at least one full word for it, and at least
+//      twice the account desk's own score (HormuzLetter posting about a
+//      cyberattack goes to /tech, not /world). General news-wire accounts
+//      (Polymarket, Kalshi, WatcherGuru...) have no desk: their wording decides.
 //      Handles are written lowercase, without the @.
 //   2. Otherwise the wording decides. Each word in DESK_WORDS counts 1, each
 //      word in DESK_WEAK counts half; the desk with the highest score wins, a
@@ -51,12 +53,12 @@ const DESK_ACCOUNTS = {
     'theintercept', 'imbreckworsham', 'keithwoodsyt', 'juliecbarrett'],
   world: ['warmonitor3', 'shaykhsulaiman', 'hormuzletter', 'visegrad24', 'bricsinfo', 'warsurv', 'geopolitics_emp',
     'az_intel_', 'persianserene1', 'doctor_rahmeh', 'generalmcnews', 'rt_com', 'bbcworld', 'bedouinreport'],
-  money: ['kobeissiletter', 'zerohedge', 'polymarket', 'kalshi', 'unusual_whales', 'barchart',
-    'wallstreetapes', 'wallstreetmav', 'charliebilello', 'firstsquawk', 'cryptorover', 'bulltheoryio',
+  money: ['kobeissiletter', 'zerohedge', 'unusual_whales', 'barchart',
+    'wallstreetmav', 'charliebilello', 'firstsquawk', 'cryptorover', 'bulltheoryio',
     'greybtc', 'financelancelot', 'geiger_capital', 'stealthqe4', 'mrbankstips', 'hedgeye', 'famexbt',
-    'gemini', 'watcherguru', 'jameslavish', 'nolimitgains'],
+    'gemini', 'jameslavish', 'nolimitgains'],
   tech: ['xfreeze', 'trungtphan'],
-  anomaly: ['cdcgov', 'weathernation']
+  anomaly: ['cdcgov', 'weathernation', 'myradarwx']
 };
 const DESK_WORDS = {
   politics: ['white house', 'congress', 'congressional', 'senate', 'senator', 'house speaker', 'speaker johnson',
@@ -70,8 +72,8 @@ const DESK_WORDS = {
     'campaign', 'diwali', 'church', 'christian', 'christians', 'prayer', 'religious liberty', 'second amendment',
     'abortion', 'transgender', 'woke', 'dei', 'censorship', 'free speech', 'protest', 'protesters', 'riot'],
   world: ['war', 'wars', 'warfare', 'conflict', 'military', 'military operation', 'troops', 'soldier', 'soldiers',
-    'army', 'navy', 'air force', 'marines', 'pentagon', 'centcom', 'central command', 'missile', 'missiles',
-    'ballistic', 'drone', 'drones', 'airstrike', 'airstrikes', 'strike', 'strikes', 'bomb', 'bombs', 'bombing',
+    'air force', 'marines', 'pentagon', 'centcom', 'central command', 'missile', 'missiles',
+    'ballistic', 'drone', 'drones', 'airstrike', 'airstrikes', 'strike', 'strikes', 'bombs', 'bombing',
     'bomber', 'bombers', 'invasion', 'invade', 'ceasefire', 'nato', 'nuclear', 'idf', 'hamas', 'hezbollah',
     'houthi', 'houthis', 'ansarallah', 'irgc', 'hormuz', 'strait', 'tanker', 'tankers', 'warship', 'warships',
     'aircraft carrier', 'weapons', 'hostage', 'hostages', 'sanctions', 'embassy', 'ambassador', 'diplomat',
@@ -83,7 +85,7 @@ const DESK_WORDS = {
     'yield', 'yields', 'bond', 'bonds', 'oil', 'diesel', 'gasoline', 'gas prices', 'jet fuel', 'refinery', 'gold',
     'silver', 'bitcoin', 'btc', 'crypto', 'ethereum', 'dollar', 'tariff', 'tariffs', 'exports', 'earnings', 'bank',
     'banks', 'debt', 'polymarket', 'kalshi', 'odds', 'chance', 'prediction market', 'billion', 'trillion', 'price',
-    'prices', 'housing', 'home prices', 'rent', 'affordable', 'affordability', 'foreclosure', 'foreclosures',
+    'prices', 'housing', 'home prices', 'home sales', 'asset manager', 'rent', 'affordable', 'affordability', 'foreclosure', 'foreclosures',
     'mortgage', 'property tax', 'property taxes', 'taxes', 'medicare', 'social security', 'paycheck', 'wages',
     'wealth', 'wealthy', 'poorer', 'richer', 'capitalism', 'ipo', 'shares', 'layoffs', 'bankrupt', 'bankruptcy',
     'ceo', 'revenue', 'profit', 'profits', 'shoppers', 'retail', 'credit card', 'savings', 'income',
@@ -92,7 +94,9 @@ const DESK_WORDS = {
     'iphone', 'google', 'meta', 'microsoft', 'amazon', 'tesla', 'spacex', 'starlink', 'xai', 'grok', 'robot',
     'robots', 'robotics', 'humanoid', 'chip', 'chips', 'semiconductor', 'semiconductors', 'data center',
     'data centers', 'hack', 'hacked', 'hacker', 'hackers', 'cyber', 'cyberattack', 'surveillance',
-    'facial recognition', 'data breach', 'deepfake', 'quantum', 'algorithm', 'smartphone', 'software', 'app',
+    'facial recognition', 'data breach', 'deepfake', 'cyberattacks', 'cyber attack', 'cyber attacks', 'cybersecurity',
+    'cyber security', 'cybercriminals', 'ransomware', 'malware', 'breach', 'outages', 'offline', 'nsa',
+    'cyber command', 'quantum', 'algorithm', 'smartphone', 'software', 'app',
     'internet', 'outage', 'rocket', 'launch', 'nasa', 'satellite', 'space', 'moon', 'mars', 'scientists',
     'study finds', 'researchers', 'self-driving', 'tiktok'],
   anomaly: ['ufo', 'ufos', 'uap', 'uaps', 'alien', 'aliens', 'extraterrestrial', 'earthquake', 'earthquakes',
@@ -103,16 +107,19 @@ const DESK_WORDS = {
     'mysterious', 'mystery', 'unexplained', 'unknown', 'missing', 'meteor', 'asteroid', 'solar flare', 'strange',
     'bizarre', 'anomaly', 'fireball', 'sighting', 'disappeared', 'weather modification', 'weather-modification',
     'geoengineering', 'cloud seeding', 'declassified', 'emergency', 'evacuate', 'evacuation', 'blackout',
-    'power outage', 'derailment', 'crash', 'explosion', 'shooting', 'dead', 'killed']
+    'power outage', 'power outages', 'derailment', 'crash', 'explosion', 'shooting', 'dead', 'killed', 'bomb',
+    'bomb threat', 'explosives', 'detonate', 'evacuations', 'evacuation order', 'state of emergency',
+    'active shooter', 'shot', 'shelter in place', 'gunman', 'boil', 'underwater', 'stockpile', 'flights',
+    'grounded', 'faa', 'airport']
 };
 // half-weight words: names and words that turn up in every kind of story
 const DESK_WEAK = {
   politics: ['trump', 'biden', 'harris', 'obama', 'vance', 'rubio', 'newsom', 'leavitt', 'hegseth', 'president',
-    'democrats', 'federal', 'government', 'officials'],
+    'democrats', 'federal', 'government', 'officials', 'police', 'muslim', 'muslims'],
   money: ['powell', 'musk', 'company', 'deal'],
   // places and foreign leaders: a story set abroad leans /world, but a bank,
   // a hack or an outbreak abroad still goes to its own desk
-  world: ['foreign', 'global', 'international',
+  world: ['army', 'navy', 'foreign', 'global', 'international',
     'iran', 'iranian', 'tehran', 'israel', 'israeli', 'gaza', 'lebanon', 'syria', 'yemen', 'ukraine',
     'ukrainian', 'kyiv', 'kiev', 'russia', 'russian', 'kremlin', 'putin', 'zelensky', 'zelenskyy', 'taiwan',
     'north korea', 'middle east', 'china', 'chinese', 'beijing', 'xi jinping', 'venezuela', 'maduro', 'cuba',
@@ -221,7 +228,7 @@ function deskOf(post, entry) {
   }
   if (acct) {
     // the wording overrules the account only when it clearly points elsewhere
-    if (best && best !== acct && top >= 1 && !score[acct]) return { desk: best, by: 'over_account' };
+    if (best && best !== acct && top >= 1 && top >= 2 * (score[acct] || 0)) return { desk: best, by: 'over_account' };
     return { desk: acct, by: 'account' };
   }
   return top >= 0.5 ? { desk: best, by: 'words' } : { desk: '', by: '' };
