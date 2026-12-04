@@ -1,4 +1,12 @@
 {
+ "1rsd2l2": {
+  "tries": 1,
+  "done": true,
+  "title": "@nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born families",
+  "image": "",
+  "media": "image",
+  "desk": "politics"
+ },
  "1w57osr": {
   "tries": 1,
   "done": true,
@@ -388,13 +396,5 @@
   "image": "",
   "media": "",
   "desk": "anomaly"
- },
- "4h81h4": {
-  "tries": 1,
-  "done": true,
-  "title": "@BreannaMorello: 🚨HAPPENING TODAY🚨 President Donald Trump will be hosting a Diwali celebration today at 1:30pm ET in the Oval Office. Shortly after that, he’s heading to Florida.",
-  "image": "",
-  "media": "",
-  "desk": "politics"
  }
 }
