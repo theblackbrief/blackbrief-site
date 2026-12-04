@@ -1,4 +1,12 @@
 {
+ "1w57osr": {
+  "tries": 1,
+  "done": true,
+  "title": "@LeadingReport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily Mail.",
+  "image": "",
+  "media": "",
+  "desk": "anomaly"
+ },
  "13dl5m4": {
   "tries": 1,
   "done": true,
@@ -388,13 +396,5 @@
   "image": "",
   "media": "",
   "desk": "politics"
- },
- "ybu964": {
-  "tries": 1,
-  "done": true,
-  "title": "@valuetainment: NEW: Making $100,000 a year is now considered lower-middle class in 12 U.S. states.",
-  "image": "",
-  "media": "image",
-  "desk": "money"
  }
 }

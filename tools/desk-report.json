@@ -4,9 +4,9 @@
   "unfiled": 1,
   "politics": 6,
   "world": 5,
-  "money": 6,
+  "money": 5,
   "tech": 16,
-  "anomaly": 16
+  "anomaly": 17
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 2
  },
  "newest": [
+  "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
   "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
   "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…",
   "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
@@ -38,8 +39,7 @@
   "/tech (words)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.",
   "/tech (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…",
   "/tech (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down.",
-  "/money (words)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down.",
-  "/tech (over_account)  @HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC,…"
+  "/money (words)  @WatcherGuru: JUST IN: $13 trillion asset manager Charles Schwab's website goes down."
  ],
  "accounts_without_a_desk": [
   {
@@ -70,18 +70,18 @@
    ]
   },
   {
+   "handle": "@leadingreport",
+   "posts": 3,
+   "filed_by_words": [
+    "anomaly",
+    "tech"
+   ]
+  },
+  {
    "handle": "@breannamorello",
    "posts": 2,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@leadingreport",
-   "posts": 2,
-   "filed_by_words": [
-    "anomaly",
-    "tech"
    ]
   },
   {
@@ -216,13 +216,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@valuetainment",
-   "posts": 1,
-   "filed_by_words": [
-    "money"
    ]
   },
   {
