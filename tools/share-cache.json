@@ -1,4 +1,12 @@
 {
+ "17ovt1": {
+  "tries": 1,
+  "done": true,
+  "title": "@AFpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. Nearly one in five US jobs is now held by a foreign-born worker, 19.3%, up from 18.8%. Follow: @AFpost",
+  "image": "",
+  "media": "image",
+  "desk": "world"
+ },
  "nt56pb": {
   "tries": 1,
   "done": true,
@@ -388,13 +396,5 @@
   "image": "",
   "media": "video",
   "desk": "politics"
- },
- "kl43ad": {
-  "tries": 1,
-  "done": true,
-  "title": "@unusual_whales: Young Americans are getting poorer, while the oldest are getting richer, per new Federal Reserve data. Household wealth rose 37% for Americans 75 and older, but fell 23% for those under 35, as The Wall Street Journal reported.",
-  "image": "",
-  "media": "",
-  "desk": "money"
  }
 }

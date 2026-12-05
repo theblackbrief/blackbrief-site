@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 1,
   "politics": 7,
-  "world": 5,
-  "money": 5,
+  "world": 6,
+  "money": 4,
   "tech": 16,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
-  "account": 2,
-  "words": 46,
+  "account": 1,
+  "words": 47,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
   "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
   "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
@@ -38,8 +39,7 @@
   "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…",
   "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…",
   "/tech (words)  @aaronp613: Apple employees are sharing on Reddit that Apple corporate offices are all offline as well This o…",
-  "/tech (words)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.",
-  "/tech (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…"
+  "/tech (words)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack."
  ],
  "accounts_without_a_desk": [
   {
@@ -105,6 +105,13 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
+   ]
+  },
+  {
+   "handle": "@afpost",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   },
   {
