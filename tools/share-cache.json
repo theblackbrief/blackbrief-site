@@ -1,4 +1,12 @@
 {
+ "nt56pb": {
+  "tries": 1,
+  "done": true,
+  "title": "@disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely automated, agentic cyberattacks.",
+  "image": "",
+  "media": "image",
+  "desk": "politics"
+ },
  "1rsd2l2": {
   "tries": 1,
   "done": true,
@@ -388,13 +396,5 @@
   "image": "",
   "media": "",
   "desk": "money"
- },
- "1eqe928": {
-  "tries": 1,
-  "done": true,
-  "title": "@BRICSinfo: JUST IN: 🇬🇧 BBC prepares emergency radio studio with 100 staff to broadcast government messages in the event of major infrastructure failure.",
-  "image": "",
-  "media": "",
-  "desk": "anomaly"
  }
 }

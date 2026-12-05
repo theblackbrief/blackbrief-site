@@ -2,19 +2,20 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 1,
-  "politics": 6,
+  "politics": 7,
   "world": 5,
   "money": 5,
   "tech": 16,
-  "anomaly": 17
+  "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 45,
-  "words_over_account": 2
+  "words": 46,
+  "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
   "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
   "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
   "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
@@ -38,14 +39,14 @@
   "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…",
   "/tech (words)  @aaronp613: Apple employees are sharing on Reddit that Apple corporate offices are all offline as well This o…",
   "/tech (words)  @Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.",
-  "/tech (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…",
-  "/tech (words)  @Breaking911: BREAKING: CNN is reporting that the NSA's internal communications network is down."
+  "/tech (words)  @FBIDallas: The #FBI issued a FLASH advisory warning that cybercriminals and state-aligned hackers are exploi…"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@disclosetv",
-   "posts": 7,
+   "posts": 8,
    "filed_by_words": [
+    "politics",
     "tech",
     "anomaly",
     "world"
