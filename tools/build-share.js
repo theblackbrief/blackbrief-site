@@ -27,7 +27,7 @@ const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
 // the picture's design, so every picture is redrawn on the next run.
 const shot = require('./share-image');
 const CARDS = path.join(ROOT, 'cards');
-const CARD_LOOK = 1;
+const CARD_LOOK = 2; // 2: desk moved next to the handle (Dec 7, 2026)
 const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the next run
 
 // ── DESKS (rebuilt Nov 2026) ──
@@ -328,6 +328,12 @@ function card(post, found) {
   return { title: clip(post.label || f.title || d, 160), desc: d + ' // via ' + NAME, image: IMAGE };
 }
 
+function picTitle(post, entry) {
+  const m = post.kind === 'tweet' && String(entry.title || '').match(/^(@[A-Za-z0-9_]+):/); // X's own spelling of the handle
+  const who = post.kind === 'editorial' ? 'blackbrief §' : post.kind === 'tweet' ? (m ? m[1] : handleOf(post.url)) : domain(post.url);
+  return (who || NAME) + (entry.desk ? ' /' + entry.desk : '') + ' · the black brief';
+}
+
 function page(code, post, c) {
   const dest = '/?post=' + encodeURIComponent(post.id);
   const self = SITE + '/p/' + code + '/';
@@ -458,7 +464,12 @@ function page(code, post, c) {
     const dir = path.join(OUT, code);
     fs.mkdirSync(dir, { recursive: true });
     const c = card(post, next[code]);
-    if (pics[code]) c.image = SITE + '/cards/' + code + '.png?v=' + pics[code];
+    if (pics[code]) {
+      c.image = SITE + '/cards/' + code + '.png?v=' + pics[code];
+      // the picture already shows the wording, so the line under it in
+      // Messages is short: "@AFpost /world · the black brief" (Dec 7, 2026)
+      c.title = picTitle(post, next[code]);
+    }
     fs.writeFileSync(path.join(dir, 'index.html'), page(code, post, c));
   }
   fs.writeFileSync(CACHE_FILE, JSON.stringify(next, null, 1) + '\n');

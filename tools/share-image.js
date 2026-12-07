@@ -12,6 +12,10 @@
 // If Chrome is missing or a picture fails, that post simply keeps the old
 // shared Black Brief image. Nothing else is affected.
 //
+// The top-right corner is left empty on purpose: Messages puts its own ✕
+// there while a link is being written (Dec 7, 2026), so the desk sits on
+// the left after the handle.
+//
 // Same rules as the site: no pictures or avatars from X; emoji are left out
 // (the machine has no emoji typeface, they would show as empty boxes).
 'use strict';
@@ -86,10 +90,11 @@ html,body{width:${W}px;height:${H}px;background:#000;overflow:hidden}
 body{position:relative} /* the card is placed within the page, never the window (headless Chrome's window can be shorter) */
 .card{position:absolute;left:28px;top:28px;right:28px;bottom:28px;background:#070707;border:1.5px solid rgba(255,255,255,0.15);border-radius:6px;display:flex;flex-direction:column;padding:30px 48px 28px}
 .card.edge{border-left:9px solid ${c.edge || 'transparent'}}
-.top{display:flex;justify-content:space-between;align-items:baseline;font-family:'Zilla Slab';font-weight:700;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#bbb;white-space:nowrap}
+.top{display:flex;justify-content:flex-start;align-items:baseline;font-family:'Zilla Slab';font-weight:700;font-size:22px;letter-spacing:.2em;text-transform:uppercase;color:#bbb;white-space:nowrap}
 .top.centred{justify-content:center;letter-spacing:.28em}
 .top .who{overflow:hidden;text-overflow:ellipsis;min-width:0;color:${c.topColour || '#bbb'}}
-.top .desk{color:${deskCol};margin-left:24px;letter-spacing:.14em}
+.top .desk{color:${deskCol};letter-spacing:.14em;flex-shrink:0}
+.top .sep{color:#555;margin:0 14px;flex-shrink:0}
 .mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding:30px 0}
 .kicker{font-family:'Zilla Slab';font-weight:700;font-size:22px;letter-spacing:.26em;text-transform:uppercase;color:${c.edge === URGENT ? URGENT : RED};margin-bottom:18px}
 .text{font-family:'Source Serif 4';font-weight:600;color:#f2f2f2;text-align:center;line-height:1.3;overflow-wrap:anywhere;text-wrap:balance;max-width:100%}
@@ -99,7 +104,7 @@ body{position:relative} /* the card is placed within the page, never the window 
 .site{font-family:'Zilla Slab';font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:#888}
 </style></head><body>
 <div class="card${c.edge ? ' edge' : ''}">
-<div class="top${c.centredTop ? ' centred' : ''}"><span class="who">${esc(c.top)}</span>${c.desk ? `<span class="desk">/${esc(c.desk)}</span>` : ''}</div>
+<div class="top${c.centredTop ? ' centred' : ''}"><span class="who">${esc(c.top)}</span>${c.desk ? `<span class="sep">//</span><span class="desk">/${esc(c.desk)}</span>` : ''}</div>
 <div class="mid" id="mid">${c.kicker ? `<div class="kicker">${esc(c.kicker)}</div>` : ''}<div class="text" id="t">${esc(c.text)}</div></div>
 <div class="foot"><span class="brand">the <span>/</span> black brief</span><span class="site">theblackbrief.com</span></div>
 </div>
