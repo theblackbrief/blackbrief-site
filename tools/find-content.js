@@ -115,6 +115,17 @@ function unwrap(link) {
 }
 
 // the same story under a different tracking code still counts as the same
+// drop tracking codes from a link before it is shown (and maybe posted)
+function cleanLink(link) {
+  try {
+    const u = new URL(link);
+    for (const k of [...u.searchParams.keys()]) {
+      if (/^(utm_|ns_|ito$|cmpid$|ocid$|fbclid$|gclid$|smid$|taid$|mc_)/i.test(k)) u.searchParams.delete(k);
+    }
+    return u.toString();
+  } catch (e) { return link; }
+}
+
 function normUrl(link) {
   try {
     const u = new URL(link);
@@ -361,7 +372,7 @@ async function main() {
     used.add(p.n);
     seen[normUrl(c.link)] = now;
     items.push({
-      title: c.title, link: c.link, source: c.source || hostOf(c.link), time: c.time,
+      title: c.title, link: cleanLink(c.link), source: c.source || hostOf(c.link), time: c.time,
       desk: p.desk, tag: p.tag === 'none' ? '' : p.tag, score: p.score, why: p.why
     });
   }

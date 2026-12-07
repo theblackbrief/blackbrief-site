@@ -9,8 +9,6 @@ on:
   schedule:
     - cron: '5 13 * * *' # 6:05 am Arizona time
     - cron: '5 23 * * *' # 4:05 pm Arizona time
-  push:
-    branches: ['claude/**'] # TEST ONLY: dry run on the work branch; removed before merging
   workflow_dispatch:
 
 permissions:
@@ -32,7 +30,7 @@ jobs:
         run: npm install --no-save --no-package-lock @anthropic-ai/sdk
       - name: find stories
         env:
-          ANTHROPIC_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.ANTHROPIC_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node tools/find-content.js
       - name: save to the repo
         if: github.ref == 'refs/heads/main'
