@@ -5,13 +5,13 @@
   "politics": 6,
   "world": 6,
   "money": 4,
-  "tech": 15,
+  "tech": 14,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 45,
+  "words": 44,
   "words_over_account": 1
  },
  "newest": [
@@ -75,14 +75,6 @@
    "posts": 3,
    "filed_by_words": [
     "anomaly",
-    "tech"
-   ]
-  },
-  {
-   "handle": "@remarks",
-   "posts": 2,
-   "filed_by_words": [
-    "world",
     "tech"
    ]
   },
@@ -196,6 +188,13 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
+   ]
+  },
+  {
+   "handle": "@remarks",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   },
   {
