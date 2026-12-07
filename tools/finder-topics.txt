@@ -1,0 +1,52 @@
+# CONTENT FINDER: what the shortlist searches for (see tools/find-content.js)
+#
+# One news search per line. A line starting with "/" names the desk the
+# searches under it belong to. Lines starting with "#" are notes and ignored.
+# Searches use news-search wording: quotes keep words together, OR means
+# either. Each search returns the newest stories from the last day.
+# Agreed with Ryan from the draft in the project's content-finder/topics.md.
+
+/tech
+cyberattack OR "cyber attack" OR ransomware
+"nationwide outage" OR "global outage" OR "systems offline"
+CISA OR NSA OR FBI cyber warning
+AI deepfake OR "AI-powered" attack OR "AI agents" hack
+surveillance "facial recognition"
+NASA OR satellite OR SpaceX mystery OR anomaly
+
+/anomaly
+"state of emergency" OR "evacuation order" OR "shelter in place"
+flights grounded OR "ground stop" OR FAA
+"power outage" OR blackout OR "boil water"
+earthquake OR volcano OR tsunami OR wildfire OR flooding
+outbreak OR "bird flu" OR measles OR "mystery illness"
+UFO OR UAP OR "non-human"
+declassified OR "cover-up" OR "newly released documents"
+stockpile food OR "emergency supplies" OR "prepare for"
+explosion OR derailment OR "bomb threat" OR "active shooter"
+
+/world
+Iran OR "Strait of Hormuz" OR tanker
+Russia Ukraine OR NATO OR nuclear
+Israel OR Gaza OR Lebanon OR Yemen OR "Red Sea"
+China Taiwan OR "North Korea"
+"prepare for war" OR conscription OR "civil defense"
+warship OR "aircraft carrier" OR "troops deployed"
+
+/politics
+ICE OR deportations OR "border crossings"
+Epstein files
+indicted OR pardon OR "federal judge" OR DOJ
+welfare OR "taxpayer-funded" OR "government spending" study
+censorship OR "free speech"
+corruption OR scandal OR "inspector general"
+
+/money
+"stock market" crash OR selloff OR plunge
+"Federal Reserve" OR inflation OR "jobs report"
+"home sales" OR "home prices" OR foreclosures OR rent
+bank outage OR "bank failure" OR "bank run"
+billionaire OR investor warns OR "preserving capital"
+oil OR gold OR bitcoin surges OR plunges
+layoffs OR bankruptcy OR "store closures"
+"cost of living" OR groceries OR "credit card debt"

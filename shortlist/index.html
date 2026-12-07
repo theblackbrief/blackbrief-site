@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="theme-color" content="#000000"/>
+<title>shortlist // the black brief</title>
+<!-- SHORTLIST (Dec 2026): Ryan's private list of story suggestions, written
+     twice a day by tools/find-content.js into shortlist/data.json. Not linked
+     from the site and hidden from search engines. Nothing here posts by
+     itself: "post" hands the link to Ryan's own Shortcut (the/blackbrief). -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#000;--card:#0d0d0d;--line:#222;--text:#e8e8e8;--dim:#8a8a8a;--red:#cc2222;--amber:#ffaa00;--green:#44dd77;
+--world:#c8f060;--politics:#a08bff;--money:#79d4e6;--tech:#5f8dff;--anomaly:#d28cff}
+@media (prefers-color-scheme: light){:root{--bg:#f5f5f5;--card:#fff;--line:#ddd;--text:#111;--dim:#666;--amber:#c46a00;--green:#228844;
+--world:#4f8a00;--politics:#5a2dff;--money:#0081a8;--tech:#0055ff;--anomaly:#a020e0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Serif 4',serif;-webkit-text-size-adjust:100%}
+header{padding:18px 16px 6px;max-width:680px;margin:0 auto}
+h1{font-family:'Zilla Slab',serif;font-weight:700;font-size:22px;margin:0;letter-spacing:.5px}
+h1 span{color:var(--red)}
+.sub{color:var(--dim);font-size:13px;margin-top:4px}
+main{max-width:680px;margin:0 auto;padding:0 12px 40px}
+h2{font-family:'Zilla Slab',serif;font-size:14px;font-weight:600;color:var(--dim);text-transform:lowercase;margin:22px 4px 8px;letter-spacing:.5px}
+.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--dk,var(--line));border-radius:6px;padding:12px 12px 10px;margin:0 0 10px}
+.card.done{opacity:.38}
+.top{display:flex;justify-content:space-between;gap:8px;font-family:'Zilla Slab',serif;font-size:13px;color:var(--dim)}
+.desk{color:var(--dk);font-weight:600}
+.title{font-size:17px;line-height:1.35;margin:6px 0 6px;font-weight:600}
+.title a{color:inherit;text-decoration:none}
+.why{font-size:13px;color:var(--dim);font-style:italic}
+.tag{color:var(--amber);font-family:'Zilla Slab',serif;font-size:13px;margin-left:6px;font-style:normal}
+.tag.red{color:var(--red)}
+.btns{display:flex;gap:8px;margin-top:10px}
+.btns a{flex:1;text-align:center;font-family:'Zilla Slab',serif;font-size:14px;padding:9px 0;border:1px solid var(--line);border-radius:5px;color:var(--text);text-decoration:none}
+.btns a.post{border-color:var(--red);color:var(--red);font-weight:700}
+.empty{color:var(--dim);padding:30px 6px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>the / black brief <span>§</span> shortlist</h1>
+<div class="sub" id="sub">loading…</div>
+</header>
+<main id="list"></main>
+<script>
+(function(){
+var SHORTCUT='the/blackbrief';
+var DONE='bb-shortlist-done';
+var done={};try{done=JSON.parse(localStorage.getItem(DONE)||'{}');}catch(e){}
+function save(){try{localStorage.setItem(DONE,JSON.stringify(done));}catch(e){}}
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function ago(iso){if(!iso)return'';var m=Math.round((Date.now()-Date.parse(iso))/6e4);if(m<60)return m+'m ago';var h=Math.round(m/60);return h<48?h+'h ago':Math.round(h/24)+'d ago';}
+function when(iso){var d=new Date(iso),t=new Date();var day=d.toDateString()===t.toDateString()?'today':(new Date(t-864e5).toDateString()===d.toDateString()?'yesterday':d.toLocaleDateString(undefined,{weekday:'long'}));
+return day+', '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});}
+// a short X search for the same story: the longest words of the headline
+function xSearch(t){var w=String(t).replace(/^odds swing: /i,'').replace(/[^\w\s'-]/g,' ').split(/\s+/).filter(function(x){return x.length>3;});
+w.sort(function(a,b){return b.length-a.length;});return 'https://x.com/search?f=live&q='+encodeURIComponent(w.slice(0,4).join(' '));}
+function card(it){
+var key=it.link,cls='card'+(done[key]?' done':'');
+var tag=it.tag?'<span class="tag'+(it.tag==='urgent'||it.tag==='headline'?' red':'')+'">#'+esc(it.tag)+'</span>':'';
+var post='shortcuts://run-shortcut?name='+encodeURIComponent(SHORTCUT)+'&input=text&text='+encodeURIComponent(it.link);
+return '<div class="'+cls+'" style="--dk:var(--'+esc(it.desk)+')" data-k="'+esc(key)+'">'+
+'<div class="top"><span>'+esc(it.source)+(it.time?' // '+ago(it.time):'')+'</span><span class="desk">/'+esc(it.desk)+'</span></div>'+
+'<div class="title"><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></div>'+
+'<div class="why">'+esc(it.why)+tag+'</div>'+
+'<div class="btns"><a class="post" href="'+esc(post)+'">post</a><a href="'+esc(it.link)+'" target="_blank" rel="noopener">read</a><a href="'+esc(xSearch(it.title))+'" target="_blank" rel="noopener">find on X</a></div></div>';}
+fetch('data.json?'+Date.now()).then(function(r){return r.json();}).then(function(d){
+var runs=d.runs||[],html='';
+if(!runs.length){html='<div class="empty">no picks yet. the first run fills this page.</div>';}
+runs.forEach(function(r){html+='<h2>'+esc(when(r.at))+' // '+r.items.length+' picks from '+r.looked_at+' stories</h2>';r.items.forEach(function(it){html+=card(it);});});
+document.getElementById('list').innerHTML=html;
+document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+'. tap post to send a story through your Shortcut.':'';
+}).catch(function(){document.getElementById('sub').textContent='could not load the shortlist.';});
+// tapping "post" dims that story on this device
+document.addEventListener('click',function(e){var a=e.target.closest('.btns a.post');if(!a)return;var c=a.closest('.card');done[c.getAttribute('data-k')]=Date.now();
+var cut=Date.now()-14*864e5;for(var k in done)if(done[k]<cut)delete done[k];save();c.classList.add('done');});
+})();
+</script>
+</body>
+</html>
