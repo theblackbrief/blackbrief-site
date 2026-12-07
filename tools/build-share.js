@@ -22,6 +22,13 @@ const NAME = 'the / black brief';
 const TAGLINE = "a newsfeed of things we don't wanna see in a world that isn't supposed to be";
 const IMAGE = SITE + '/BB_Share_Image.png';
 const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
+// SHARE PICTURES (Dec 2026): each post's own picture, /cards/<code>.png.
+// Drawn by tools/share-image.js; see there. CARD_LOOK: raise it after changing
+// the picture's design, so every picture is redrawn on the next run.
+const shot = require('./share-image');
+const CARDS = path.join(ROOT, 'cards');
+const CARD_LOOK = 1;
+const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the next run
 
 // ── DESKS (rebuilt Nov 2026) ──
 // Every post is filed under ONE subject desk, shown in the ticker as
@@ -338,7 +345,9 @@ function page(code, post, c) {
 <meta property="og:url" content="${self}"/>
 <meta property="og:title" content="${esc(c.title)}"/>
 <meta property="og:description" content="${esc(c.desc)}"/>
-<meta property="og:image" content="${esc(c.image)}"/>
+<meta property="og:image" content="${esc(c.image)}"/>${c.image.includes('/cards/') ? `
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>` : ''}
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="${esc(c.title)}"/>
 <meta name="twitter:description" content="${esc(c.desc)}"/>
@@ -422,11 +431,35 @@ function page(code, post, c) {
   const accounts = Object.keys(unfiled).sort((a, b) => unfiled[b].posts - unfiled[a].posts || (a < b ? -1 : 1))
     .map(h => ({ handle: h, posts: unfiled[h].posts, filed_by_words: unfiled[h].filed_by_words }));
 
+  // SHARE PICTURES: draw any that are new or changed, delete those of posts
+  // that have left the feed. A post with no picture keeps the shared image.
+  const chrome = shot.findChrome();
+  let drawn = 0, failed = 0;
+  const pics = {};
+  fs.mkdirSync(CARDS, { recursive: true });
+  for (const { code, post } of posts) {
+    const entry = next[code];
+    const c = shot.content(post, entry, post.kind === 'tweet' ? handleOf(post.url) : '', post.url ? domain(post.url) : '');
+    const file = path.join(CARDS, code + '.png');
+    if (!c) { delete entry.img; continue; }
+    const sig = bbCode(CARD_LOOK + '|' + JSON.stringify(c));
+    if (entry.img === sig && fs.existsSync(file)) { pics[code] = sig; continue; }
+    if (chrome && drawn + failed < MAX_DRAW) {
+      if (shot.render(chrome, shot.html(c), file)) { entry.img = sig; pics[code] = sig; drawn++; }
+      else { failed++; delete entry.img; fs.rmSync(file, { force: true }); }
+    } else if (entry.img && fs.existsSync(file)) pics[code] = entry.img; // keep the old one until it can be redrawn
+  }
+  for (const f of fs.readdirSync(CARDS)) {
+    if (!pics[f.replace(/\.png$/, '')]) fs.rmSync(path.join(CARDS, f), { force: true });
+  }
+
   fs.rmSync(OUT, { recursive: true, force: true });
   for (const { code, post } of posts) {
     const dir = path.join(OUT, code);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), page(code, post, card(post, next[code])));
+    const c = card(post, next[code]);
+    if (pics[code]) c.image = SITE + '/cards/' + code + '.png?v=' + pics[code];
+    fs.writeFileSync(path.join(dir, 'index.html'), page(code, post, c));
   }
   fs.writeFileSync(CACHE_FILE, JSON.stringify(next, null, 1) + '\n');
   fs.writeFileSync(DESK_REPORT, JSON.stringify({
@@ -437,6 +470,7 @@ function page(code, post, c) {
     accounts_without_a_desk: accounts
   }, null, 1) + '\n');
   console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark');
+  console.log('share pictures: ' + Object.keys(pics).length + ' in use, ' + drawn + ' drawn this run' + (failed ? ', ' + failed + ' failed' : '') + (chrome ? '' : ' (Chrome not found; using the shared image)'));
   console.log('desks: ' + DESKS.map(d => d + ' ' + counts[d]).join(', ') + ', unfiled ' + counts.unfiled);
   for (const h of Object.keys(strikes)) if (strikes[h] >= 4) console.log('note: lookups for "' + h + '" were failing, so the rest were skipped this run');
 })().catch(e => { console.error(e); process.exit(1); });
