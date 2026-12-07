@@ -5,13 +5,13 @@
   "politics": 6,
   "world": 6,
   "money": 4,
-  "tech": 16,
+  "tech": 15,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 46,
+  "words": 45,
   "words_over_account": 1
  },
  "newest": [
@@ -126,13 +126,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@coinbureau",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {

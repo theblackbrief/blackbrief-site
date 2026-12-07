@@ -1,4 +1,8 @@
 {
+ "1171w2f": {
+  "tries": 0,
+  "done": false
+ },
  "1132m2c": {
   "tries": 0,
   "done": false
@@ -383,14 +387,6 @@
   "title": "@remarks: JUST IN: 🇺🇸 Spike in suicides reported at NSA and US Cyber Command, the agencies responsible for spying and hacking operations on adversaries.",
   "image": "",
   "media": "",
-  "desk": "tech"
- },
- "7nkdlv": {
-  "tries": 1,
-  "done": true,
-  "title": "@coinbureau: 🚨BREAKING: Apple confirms widespread outages across multiple iCloud services, including Mail, Photos and Find My Apple has confirmed iCloud service disruptions affecting users since around 5:49 PM ET, with outages impacting Mail, Calendar, Contacts, Photos, iWork and Game…",
-  "image": "",
-  "media": "image",
   "desk": "tech"
  }
 }
