@@ -1,1 +1,160 @@
-{"runs":[]}
+{
+ "runs": [
+  {
+   "at": "2026-12-07T18:44:37.437Z",
+   "looked_at": 604,
+   "items": [
+    {
+     "title": "Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
+     "link": "https://www.usnews.com/news/world/articles/2026-12-07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz",
+     "source": "U.S. News & World Report",
+     "time": "2026-12-07T05:07:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 9,
+     "why": "Iran says four tankers hit mines in Hormuz, sparking fires"
+    },
+    {
+     "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
+     "link": "https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo",
+     "source": "Bloomberg",
+     "time": "2026-12-07T02:17:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Cyberattacks force LG Energy to halt global production, derailing huge IPO"
+    },
+    {
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "time": "2026-12-07T17:49:22.000Z",
+     "desk": "money",
+     "tag": "wtf",
+     "score": 9,
+     "why": "Nvidia shares fall as Huang's affair delays financial filing"
+    },
+    {
+     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+     "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+     "source": "CNBC",
+     "time": "2026-12-07T16:36:35.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "China reportedly tested orbital weapon that can intercept missiles"
+    },
+    {
+     "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+     "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+     "source": "CNBC",
+     "time": "2026-12-07T11:01:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "November payrolls fell 6,000, surprising jobs miss upends dollar trade"
+    },
+    {
+     "title": "Millions locked out of 401(k) retirement accounts as major provider goes DARK after cyber scare",
+     "link": "https://www.the-sun.com/money/17410742/principal-financial-group-outage-401k-access-denied/",
+     "source": "The US Sun",
+     "time": "2026-12-07T04:57:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Millions locked out of 401(k) accounts after major provider goes dark"
+    },
+    {
+     "title": "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
+     "link": "https://www.msn.com/en-us/news/other/dozens-injured-after-tornado-tears-through-siloam-springs-arkansas-prompting-a-state-of-emergency/ar-AA2iYQUN",
+     "source": "CNN on MSN",
+     "time": "2026-12-07T00:47:14.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Dozens injured as tornado hits Siloam Springs, state of emergency declared"
+    },
+    {
+     "title": "US planned to build a Disclosure Day-style secret alien vault under Las Vegas",
+     "link": "https://www.dailystar.co.uk/news/latest-news/planned-build-disclosure-day-style-37951227",
+     "source": "Daily Star",
+     "time": "2026-12-07T01:01:00.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Report says US planned secret alien-materials vault beneath Las Vegas"
+    },
+    {
+     "title": "Screws hidden in candy given out to children at Christmas parade, sheriff says",
+     "link": "https://nypost.com/2026/12/07/us-news/screws-hidden-in-candy-given-out-to-children-at-christmas-parade-sheriff-says/",
+     "source": "New York Post",
+     "time": "2026-12-07T17:38:24.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Sheriff says screws were hidden in candy bars handed to kids at parade"
+    },
+    {
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World",
+     "time": "2026-12-07T10:49:32.000Z",
+     "desk": "world",
+     "tag": "huh",
+     "score": 7,
+     "why": "US F-16 downed near Hormuz after being targeted by its own side"
+    },
+    {
+     "title": "Canadian Pilot Missing After Pamphlet Drop Over Cuba",
+     "link": "https://www.newsweek.com/canadian-pilot-missing-after-pamphlet-drop-over-cuba-12799476",
+     "source": "Newsweek",
+     "time": "2026-12-07T04:56:00.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Canadian pilot missing after leaflet drop over Cuba, with dried mashed potato"
+    },
+    {
+     "title": "Federal Workforce Tumbles 340,000 Under Trump As DC Housing Slows, Dining Demand Stalls",
+     "link": "https://www.zerohedge.com/personal-finance/federal-workforce-tumbles-340000-under-trump-dc-housing-slows-dining-demand-stalls",
+     "source": "ZeroHedge",
+     "time": "2026-12-07T16:25:00.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 7,
+     "why": "Federal workforce down 340,000 as DC housing and dining demand slump"
+    },
+    {
+     "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+     "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+     "source": "CNBC",
+     "time": "2026-12-07T18:39:32.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "Fed expected to raise rates on Dec. 9, hitting borrowers"
+    },
+    {
+     "title": "After Delay, CDC Issues National Measles Alert As Holiday Travel Nears",
+     "link": "https://www.usnews.com/news/health-news/articles/2026-12-07/after-delay-cdc-issues-national-measles-alert-as-holiday-travel-nears",
+     "source": "U.S. News & World Report",
+     "time": "2026-12-07T02:55:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 7,
+     "why": "US loses measles elimination status; CDC issues alert before holidays"
+    },
+    {
+     "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
+     "link": "https://www.msn.com/en-us/news/other/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2j16k2",
+     "source": "Reuters on MSN",
+     "time": "2026-12-07T02:58:23.000Z",
+     "desk": "tech",
+     "tag": "huh",
+     "score": 7,
+     "why": "NSA weighing sweeping restrictions on AI-powered cryptography work"
+    }
+   ]
+  }
+ ]
+}
