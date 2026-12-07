@@ -1,4 +1,8 @@
 {
+ "1132m2c": {
+  "tries": 0,
+  "done": false
+ },
  "17ovt1": {
   "tries": 1,
   "done": true,
@@ -388,13 +392,5 @@
   "image": "",
   "media": "image",
   "desk": "tech"
- },
- "912g19": {
-  "tries": 1,
-  "done": true,
-  "title": "@60Minutes: President Trump says his administration’s deportation policy was “too tough.”",
-  "image": "",
-  "media": "video",
-  "desk": "politics"
  }
 }
