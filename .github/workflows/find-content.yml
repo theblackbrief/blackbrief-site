@@ -1,0 +1,49 @@
+# Content finder: twice a day, gathers fresh stories on the topics in
+# tools/finder-topics.txt, has Claude pick the ones that fit, and updates the
+# private shortlist page (theblackbrief.com/shortlist/). Never posts anything.
+# Needs the repo secret ANTHROPIC_API_KEY (without it, it only prints what it
+# found). See tools/find-content.js.
+name: content finder
+
+on:
+  schedule:
+    - cron: '5 13 * * *' # 6:05 am Arizona time
+    - cron: '5 23 * * *' # 4:05 pm Arizona time
+  push:
+    branches: ['claude/**'] # TEST ONLY: dry run on the work branch; removed before merging
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-finder
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: install the Claude library
+        run: npm install --no-save --no-package-lock @anthropic-ai/sdk
+      - name: find stories
+        env:
+          ANTHROPIC_API_KEY: ${{ github.ref == 'refs/heads/main' && secrets.ANTHROPIC_API_KEY || '' }}
+        run: node tools/find-content.js
+      - name: save to the repo
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "blackbrief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shortlist/data.json tools/finder-seen.json
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "content finder"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
