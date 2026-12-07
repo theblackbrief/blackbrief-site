@@ -6,7 +6,7 @@
 //
 // Where stories come from:
 //   1. a news search for every line in tools/finder-topics.txt (Bing News, last day)
-//   2. the fixed feeds in FEEDS below (wires, news sites, Reddit, Hacker News)
+//   2. the fixed feeds in FEEDS below (news sites, cyber news, Hacker News)
 //   3. Polymarket markets whose odds moved sharply in the last day
 // Stories already on the site, or already shown on the shortlist in the last
 // week, are skipped (tools/finder-seen.json).
@@ -29,7 +29,7 @@ const OUT = path.join(ROOT, 'shortlist', 'data.json');
 const MODEL = 'claude-haiku-5-5'; // cheap; 'claude-opus-5-5' judges better at ~$8/month
 const PICKS = 15;                 // stories per run
 const MAX_AGE_H = 36;             // ignore anything older
-const MAX_CANDIDATES = 450;       // stories sent to Claude per run
+const MAX_CANDIDATES = 800;       // stories sent to Claude per run (about 40,000 words' worth of tokens)
 const KEEP_RUNS = 6;              // runs kept on the page (3 days)
 const SEEN_DAYS = 7;
 const UA = 'Mozilla/5.0 (compatible; blackbrief-finder/1.0; +https://theblackbrief.com)';
@@ -47,12 +47,10 @@ const FEEDS = [
   ['The Hill', 'https://thehill.com/news/feed/'],
   ['The Record', 'https://therecord.media/feed'],
   ['BleepingComputer', 'https://www.bleepingcomputer.com/feed/'],
-  ['Hacker News', 'https://hnrss.org/frontpage?points=150'],
-  ['r/worldnews', 'https://www.reddit.com/r/worldnews/top/.rss?t=day'],
-  ['r/news', 'https://www.reddit.com/r/news/top/.rss?t=day'],
-  ['r/nottheonion', 'https://www.reddit.com/r/nottheonion/top/.rss?t=day'],
-  ['r/UFOs', 'https://www.reddit.com/r/UFOs/top/.rss?t=day']
+  ['Hacker News', 'https://hnrss.org/frontpage?points=150']
+  // Reddit was tried (Dec 7, 2026) but refuses GitHub's servers (HTTP 429).
 ];
+const PER_FEED = 30; // so one busy site (the Daily Mail lists 130) can't crowd out the rest
 
 // ---------- small helpers ----------
 
@@ -175,7 +173,7 @@ async function fromFeeds(report) {
     try {
       const items = parseFeed(await get(url));
       report.push([name, items.length]);
-      return items.map(it => ({ ...it, source: it.source || name, via: name }));
+      return items.slice(0, PER_FEED).map(it => ({ ...it, source: it.source || name, via: name }));
     } catch (e) {
       report.push([name, 'failed (' + e.message + ')']);
       return [];
@@ -183,6 +181,8 @@ async function fromFeeds(report) {
   }));
   return res.flat();
 }
+
+const POLY_SKIP = /\bvs\.?\b|\bO\/U\b|spread|tweets|win on \d{4}|rental price|up or down|\bpoints?\b|\bgoals?\b|\bseason\b|\bmatch\b|\bgame \d|\bmap \d|\bset \d/i;
 
 // Polymarket: markets with real money behind them whose odds jumped today
 async function fromPolymarket(report) {
@@ -193,10 +193,13 @@ async function fromPolymarket(report) {
     for (const m of list) {
       const move = Number(m.oneDayPriceChange);
       const vol = Number(m.volume24hr);
-      if (!isFinite(move) || Math.abs(move) < 0.15 || !(vol > 50000)) continue;
+      if (!isFinite(move) || Math.abs(move) < 0.15 || !(vol > 100000)) continue;
+      // skip games, tweet-count bets and the like, which swing every day
+      if (POLY_SKIP.test(m.question || '')) continue;
       let now = NaN;
       try { now = Number(JSON.parse(m.outcomePrices)[0]); } catch (e) {}
-      if (!isFinite(now)) continue;
+      // a market at 0% or 100% has just been settled, which is not news by itself
+      if (!isFinite(now) || now <= 0.02 || now >= 0.98) continue;
       const was = now - move;
       const slug = (m.events && m.events[0] && m.events[0].slug) || m.slug;
       out.push({
