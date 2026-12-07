@@ -6,27 +6,13 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 07 Dec 2026 15:48:54 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 16:11:38 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
-  <item>
-   <title>test, pls ignore</title>
-   <link>https://theblackbrief.com/p/1171w2f/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1171w2f/</guid>
-   <pubDate>Mon, 07 Dec 2026 15:48:54 GMT</pubDate>
-   <description>&lt;p&gt;test, pls ignore&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theblackbrief.com/p/1171w2f/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>text, pls ignore</title>
-   <link>https://theblackbrief.com/p/1132m2c/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1132m2c/</guid>
-   <pubDate>Sat, 05 Dec 2026 16:11:38 GMT</pubDate>
-   <description>&lt;p&gt;text, pls ignore&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theblackbrief.com/p/1132m2c/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
   <item>
    <title>@AFpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. Nearly one in five US jobs is now held by a foreign…</title>
    <link>https://theblackbrief.com/p/17ovt1/</link>
