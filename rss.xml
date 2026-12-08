@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 16:41:27 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 17:31:46 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.</title>
+   <link>https://theblackbrief.com/p/s8la28/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/s8la28/</guid>
+   <pubDate>Tue, 08 Dec 2026 17:31:46 GMT</pubDate>
+   <description>&lt;p&gt;@disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/disclosetv/status/2130340914749112786?a=E1cIxWczLSPOrjGQfv4&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/s8la28/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report</title>
    <link>https://theblackbrief.com/p/cr3ms8/</link>
@@ -404,14 +411,6 @@
    <pubDate>Sun, 15 Nov 2026 04:32:22 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;@TheLetterxen: BREAKING: Dallas Love Field Airport in Texas has suspended flight operations following a reported potential bomb threat, while a separate aviation incident has been reported at Miami International Airport. A UPS Boeing 767 has reportedly collided with a Copa Airlines Boeing 737…&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/TheLetterxen/status/2121800554154205590?a=L9UkULBeOnGjf8EeeoQ&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/3s4tr2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@InTheAssembly: Japan says it is in a &quot;state of EMERGENCY in cyber space&quot; after a wave of cyberattacks hit more than 20 major companies. Rail operators, hospit…</title>
-   <link>https://theblackbrief.com/p/4p18ue/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/4p18ue/</guid>
-   <pubDate>Sat, 14 Nov 2026 13:48:35 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;@InTheAssembly: Japan says it is in a &amp;quot;state of EMERGENCY in cyber space&amp;quot; after a wave of cyberattacks hit more than 20 major companies. Rail operators, hospitals, Lawson, SoftBank's cloud unit and even police systems have been breached. Tens of millions of customer records may have leaked.&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/InTheAssembly/status/2121581617659686920?a=bgIBlipQAcnf1-Ku0Gw&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/4p18ue/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
