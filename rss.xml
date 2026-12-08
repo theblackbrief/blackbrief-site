@@ -6,13 +6,36 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 01:38:01 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:37:25 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>bbc.com</title>
+   <link>https://theblackbrief.com/p/cj1t38/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/cj1t38/</guid>
+   <pubDate>Tue, 08 Dec 2026 08:37:25 GMT</pubDate>
+   <description>&lt;p&gt;bbc.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bbc.com/news/articles/cmn503dlkgezo&quot;&gt;read on bbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cj1t38/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>thesun.co.uk</title>
+   <link>https://theblackbrief.com/p/cqeyjo/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/cqeyjo/</guid>
+   <pubDate>Tue, 08 Dec 2026 08:37:14 GMT</pubDate>
+   <category>urgent</category>
+   <description>&lt;p&gt;thesun.co.uk&lt;/p&gt;&lt;p&gt;#urgent // &lt;a href=&quot;https://www.thesun.co.uk/news/41294506/uk-emergency-blackout-plans-black-sky-event/&quot;&gt;read on thesun.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cqeyjo/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began</title>
+   <link>https://theblackbrief.com/p/1xiglg8/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1xiglg8/</guid>
+   <pubDate>Tue, 08 Dec 2026 08:36:56 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1xiglg8/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@Polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC</title>
    <link>https://theblackbrief.com/p/mtphz8/</link>
@@ -407,14 +430,6 @@
    <category>anomaly</category>
    <category>urgent</category>
    <description>&lt;p&gt;@Breaking911: BREAKING UPDATE: Four people are reportedly injured in an active shooter situation at the VIDA Fitness gym in Washington, D.C.&lt;/p&gt;&lt;p&gt;/anomaly // #urgent // &lt;a href=&quot;https://x.com/Breaking911/status/2120875608540680206?a=462fwRNy3WjBac27clU&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1cgvy38/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@disclosetv: NEW - Acting Navy Secretary Hung Cao tells USS George H.W. Bush families that their loved ones won’t be home for the holidays, warning that if the…</title>
-   <link>https://theblackbrief.com/p/195nuxz/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/195nuxz/</guid>
-   <pubDate>Thu, 12 Nov 2026 06:35:28 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;@disclosetv: NEW - Acting Navy Secretary Hung Cao tells USS George H.W. Bush families that their loved ones won’t be home for the holidays, warning that if the U.S. didn’t stop Iran now, it would soon have too many cruise missiles and drones to penetrate and become a &amp;quot;nuclear-armed Iran.&amp;quot;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/disclosetv/status/2120734175997366496?a=ZB8i93FhA9uSn8Ij3uI&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/195nuxz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
