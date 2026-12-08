@@ -120,7 +120,7 @@ function cleanLink(link) {
   try {
     const u = new URL(link);
     for (const k of [...u.searchParams.keys()]) {
-      if (/^(utm_|ns_|ito$|cmpid$|ocid$|fbclid$|gclid$|smid$|taid$|mc_)/i.test(k)) u.searchParams.delete(k);
+      if (/^(utm_|ns_|at_|ito$|cmpid$|ocid$|fbclid$|gclid$|smid$|taid$|mc_)/i.test(k)) u.searchParams.delete(k);
     }
     return u.toString();
   } catch (e) { return link; }

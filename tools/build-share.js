@@ -261,6 +261,39 @@ async function getJson(host, url) {
   }
 }
 
+// the same story under a different tracking code is still the same story
+function sameStory(u) {
+  try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '')).toLowerCase(); }
+  catch (e) { return ''; }
+}
+let shortlist = null;
+function shortlistTitle(url) {
+  if (!shortlist) {
+    shortlist = {};
+    try {
+      const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'shortlist', 'data.json'), 'utf8'));
+      for (const r of d.runs || []) for (const it of r.items || []) shortlist[sameStory(it.link)] = it.title;
+    } catch (e) {}
+  }
+  return shortlist[sameStory(url)] || '';
+}
+async function pageTitle(url) {
+  try {
+    const r = await fetch(url, {
+      signal: AbortSignal.timeout(8000),
+      headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15' }
+    });
+    if (!r.ok) return '';
+    const html = (await r.text()).slice(0, 300000);
+    const m = html.match(/<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:title["']/i) ||
+      html.match(/<title[^>]*>([^<]+)<\/title>/i);
+    if (!m) return '';
+    return m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+      .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+  } catch (e) { return ''; }
+}
+
 function oembedUrl(post) {
   const clean = post.url.replace('x.com', 'twitter.com').split('?')[0];
   return 'https://publish.twitter.com/oembed?omit_script=true&dnt=true&url=' + encodeURIComponent(clean);
@@ -280,9 +313,17 @@ async function lookup(post) {
     return { title: j.title || '', image: j.thumbnail_url || '' };
   }
   if (post.kind === 'article' && !post.label) {
+    // ARTICLE TITLES (Dec 2026): some sites (CNBC, for one) refuse microlink,
+    // so a missing title is looked for in two more places:
+    //   1. the shortlist, which already knows the title of every story it
+    //      suggested (shortlist/data.json, written by tools/find-content.js)
+    //   2. the article page itself (its og:title or <title>)
     const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
-    if (!j || j.gone) return j;
-    return { title: (j.status === 'success' && j.data && j.data.title) || '' };
+    const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
+    if (t) return { title: t };
+    const other = shortlistTitle(post.url) || await pageTitle(post.url);
+    if (other) return { title: other };
+    return j; // null (try again next run), { gone } or an empty answer
   }
   return { title: '' };
 }
@@ -390,6 +431,10 @@ function page(code, post, c) {
   for (const { code, post } of posts) {
     let entry = cache[code] || { tries: 0, done: false };
     const needs = post.kind === 'tweet' || post.kind === 'video' || (post.kind === 'article' && !post.label);
+    if (post.kind === 'article' && !post.label && !entry.title && entry.tries >= MAX_TRIES) {
+      const t = shortlistTitle(post.url);
+      if (t) { entry.title = t; entry.done = true; got++; }
+    }
     if (needs && !entry.done && entry.tries < MAX_TRIES) {
       const f = await lookup(post);
       if (f !== undefined) { // undefined = service skipped this run; try again next time
