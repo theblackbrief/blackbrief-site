@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
   "unfiled (-)  https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
@@ -38,8 +39,7 @@
   "/politics (words)  @TousiTVOfficial: 🇺🇸 BREAKING: Trump administration confirms recent cyber incidents were in fact attacks by…",
   "/anomaly (words)  @Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten f…",
   "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…",
-  "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…",
-  "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…"
+  "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…"
  ],
  "accounts_without_a_desk": [
   {
@@ -54,10 +54,10 @@
   },
   {
    "handle": "@polymarket",
-   "posts": 7,
+   "posts": 8,
    "filed_by_words": [
-    "tech",
     "world",
+    "tech",
     "money",
     "anomaly"
    ]
@@ -188,13 +188,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@remarks",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   },
   {

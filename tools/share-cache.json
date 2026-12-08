@@ -1,4 +1,13 @@
 {
+ "mtphz8": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "sdik5r"
+ },
  "1xidyea": {
   "tries": 1,
   "done": true,
@@ -8,7 +17,7 @@
   "img": "1fv9r31"
  },
  "oxw4lv": {
-  "tries": 2,
+  "tries": 3,
   "done": false
  },
  "1cim6nh": {
@@ -430,14 +439,5 @@
   "media": "",
   "desk": "world",
   "img": "i33x9n"
- },
- "1dwcz84": {
-  "tries": 1,
-  "done": true,
-  "title": "@remarks: JUST IN: 🇨🇦 Canada reiterates warning for citizens to prepare to survive at least 72 hours without essential services.",
-  "image": "",
-  "media": "",
-  "desk": "world",
-  "img": "fygfzp"
  }
 }
