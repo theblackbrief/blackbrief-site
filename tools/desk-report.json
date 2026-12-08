@@ -1,17 +1,17 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 3,
+  "unfiled": 2,
   "politics": 5,
   "world": 10,
   "money": 5,
   "tech": 14,
-  "anomaly": 13
+  "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 44,
+  "words": 45,
   "words_over_account": 1
  },
  "newest": [
@@ -22,7 +22,7 @@
   "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
   "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident",
   "/world (words)  Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-  "unfiled (-)  Verifying Device",
+  "/anomaly (words)  What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout p…",
   "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
