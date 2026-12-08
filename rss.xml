@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 01:26:11 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 01:38:01 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC</title>
+   <link>https://theblackbrief.com/p/mtphz8/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/mtphz8/</guid>
+   <pubDate>Tue, 08 Dec 2026 01:38:01 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@Polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/polymarket/status/2130069013577310575?a=9TO93FkYo-IsApGZf2Y&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/mtphz8/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>US fighter jet downed near Hormuz was friendly fire incident</title>
    <link>https://theblackbrief.com/p/1xidyea/</link>
@@ -406,14 +414,6 @@
    <pubDate>Thu, 12 Nov 2026 06:35:28 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;@disclosetv: NEW - Acting Navy Secretary Hung Cao tells USS George H.W. Bush families that their loved ones won’t be home for the holidays, warning that if the U.S. didn’t stop Iran now, it would soon have too many cruise missiles and drones to penetrate and become a &amp;quot;nuclear-armed Iran.&amp;quot;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/disclosetv/status/2120734175997366496?a=ZB8i93FhA9uSn8Ij3uI&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/195nuxz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@remarks: JUST IN: 🇨🇦 Canada reiterates warning for citizens to prepare to survive at least 72 hours without essential services.</title>
-   <link>https://theblackbrief.com/p/1dwcz84/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1dwcz84/</guid>
-   <pubDate>Wed, 11 Nov 2026 17:18:34 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;@remarks: JUST IN: 🇨🇦 Canada reiterates warning for citizens to prepare to survive at least 72 hours without essential services.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/remarks/status/2120541082563891455?a=HI_iUL8d5kh2jl69lr4&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1dwcz84/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
