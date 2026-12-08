@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T08:07:40.976Z",
+   "looked_at": 597,
+   "items": [
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.com/news/articles/cmn503dlkgezo",
+     "source": "BBC",
+     "time": "2026-12-07T16:00:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "Pentagon pulling Europe troops and halting Ukraine aid if shutdown hits."
+    },
+    {
+     "title": "US Strikes Tanker Trying to Breach Blockade Against Iran",
+     "link": "https://www.zerohedge.com/military/us-strikes-tanker-trying-breach-blockade-against-iran",
+     "source": "ZeroHedge",
+     "time": "2026-12-07T22:40:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 9,
+     "why": "US military strikes tanker trying to breach Iran blockade; escalation risk."
+    },
+    {
+     "title": "US loses measles elimination status as outbreak spreads across dozens of states",
+     "link": "https://news.meaww.com/us-loses-measles-elimination-status-as-outbreak-spreads-across-dozens-of-states",
+     "source": "MEAWW News",
+     "time": "2026-12-07T16:00:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 9,
+     "why": "US loses measles elimination status after sustained outbreak, 17 deaths."
+    },
+    {
+     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+     "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+     "source": "CNBC",
+     "time": "2026-12-07T22:31:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Navy reports 14 carrier-deployed sailors suicides since Iran war began."
+    },
+    {
+     "title": "What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout plans",
+     "link": "https://www.thesun.co.uk/news/41294506/uk-emergency-blackout-plans-black-sky-event/",
+     "source": "The Sun",
+     "time": "2026-12-07T05:29:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 8,
+     "why": "Government emergency blackout plan telling households what to prepare for."
+    },
+    {
+     "title": "Europe's Biggest Port Partly Paralyzed By A Fire Nobody Can See",
+     "link": "https://www.zerohedge.com/energy/europes-biggest-port-partly-paralyzed-fire-nobody-can-see",
+     "source": "ZeroHedge",
+     "time": "2026-12-08T07:00:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Europe's biggest port paralyzed by unseen hydrogen pipeline fire."
+    },
+    {
+     "title": "LG Energy Solution cyberattack disrupts global production",
+     "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "source": "BleepingComputer",
+     "time": "2026-12-07T20:30:40.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Cyberattack halts LG Energy Solution production at all global facilities."
+    },
+    {
+     "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+     "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+     "source": "The New York Times",
+     "time": "2026-12-07T15:26:00.000Z",
+     "desk": "tech",
+     "tag": "huh",
+     "score": 8,
+     "why": "NSA fears AI breaking a core internet encryption standard."
+    },
+    {
+     "title": "401(k) Giant Struggles to Restore Access After Cyber Incident",
+     "link": "https://finance.yahoo.com/markets/options/articles/401-k-giant-struggles-restore-015832008.html",
+     "source": "Yahoo Finance",
+     "time": "2026-12-07T16:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "401(k) giant with $625B assets struggles to restore access after cyberattack."
+    },
+    {
+     "title": "Lake Tahoe bear opens woman’s car door as she fails to scare it off",
+     "link": "https://nypost.com/2026/12/07/us-news/lake-tahoe-bear-opens-womans-car-door-as-she-fails-to-scare-it-off/",
+     "source": "New York Post",
+     "time": "2026-12-08T00:29:26.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 8,
+     "why": "Lake Tahoe bear opens woman's car door, refuses to leave."
+    },
+    {
+     "title": "Flight delays, power outage map: States hit hardest by Northeast windstorm",
+     "link": "https://www.yahoo.com/news/weather-news/articles/flight-delays-power-outage-map-235145167.html",
+     "source": "Yahoo",
+     "time": "2026-12-07T15:50:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "178,000 people lose power across seven states from windstorm."
+    },
+    {
+     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+     "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+     "source": "BleepingComputer",
+     "time": "2026-12-08T07:36:09.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Fortra revokes all Cobalt Strike license keys after AI-driven attack."
+    },
+    {
+     "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+     "link": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
+     "source": "Fox News",
+     "time": "2026-12-08T02:26:11.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Cyberattack shuts South Africa's busiest port terminals; operations restoring slowly."
+    },
+    {
+     "title": "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students pursuing OPT, STEM OPT and H-1B jobs",
+     "link": "https://www.msn.com/en-in/news/other/ai-blamed-for-20-992-us-job-cuts-in-november-alone-what-the-latest-layoffs-mean-for-indian-students-pursuing-opt-stem-opt-and-h-1b-jobs-br/ar-AA2iYYbK",
+     "source": "The Times of India on MSN",
+     "time": "2026-12-07T23:39:31.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "AI blamed for 20,992 US job cuts in November alone."
+    },
+    {
+     "title": "Fayetteville Man's UFO Healing Story Lands in LIFE Magazine, Draws Scrutiny",
+     "link": "https://hoodline.com/2026/12/fayetteville-man-s-ufo-healing-story-lands-in-life-magazine-draws-scrutiny/",
+     "source": "Hoodline",
+     "time": "2026-12-07T04:30:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 7,
+     "why": "Fayetteville man's UFO healing story lands in LIFE, draws scrutiny."
+    }
+   ]
+  },
+  {
    "at": "2026-12-07T18:44:37.437Z",
    "looked_at": 604,
    "items": [
