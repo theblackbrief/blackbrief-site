@@ -1,27 +1,28 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 1,
+  "unfiled": 3,
   "politics": 5,
   "world": 10,
   "money": 5,
-  "tech": 15,
-  "anomaly": 14
+  "tech": 14,
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 46,
+  "words": 44,
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
   "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
   "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November",
   "/money (account)  @unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew…",
   "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
   "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident",
   "/world (words)  Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-  "/anomaly (words)  What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout p…",
+  "unfiled (-)  Verifying Device",
   "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
@@ -38,13 +39,12 @@
   "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…",
   "/anomaly (account)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
   "/tech (words)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
-  "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…",
-  "/politics (words)  @breannamorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations…"
+  "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@disclosetv",
-   "posts": 7,
+   "posts": 8,
    "filed_by_words": [
     "tech",
     "politics",
@@ -135,13 +135,6 @@
    "posts": 1,
    "filed_by_words": [
     "money"
-   ]
-  },
-  {
-   "handle": "@intheassembly",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {
