@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow"/>
 <meta name="theme-color" content="#000000"/>
 <title>shortlist // the black brief</title>
-<!-- SHORTLIST (Dec 2026): Ryan's private list of story suggestions, written
+<!-- SHORTLIST (Dec 2026): stories already posted are hidden (see POSTED STORIES below). Ryan's private list of story suggestions, written
      twice a day by tools/find-content.js into shortlist/data.json. Not linked
      from the site and hidden from search engines. Nothing here posts by
      itself: "post" hands the link to Ryan's own Shortcut (the/blackbrief). -->
@@ -68,14 +68,39 @@ return '<div class="'+cls+'" style="--dk:var(--'+esc(it.desk)+')" data-k="'+esc(
 '<div class="title"><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></div>'+
 '<div class="why">'+esc(it.why)+tag+'</div>'+
 '<div class="btns"><a class="post" href="'+esc(post)+'">post</a><a href="'+esc(it.link)+'" target="_blank" rel="noopener">read</a><a href="'+esc(xSearch(it.title))+'" target="_blank" rel="noopener">find on X</a></div></div>';}
-fetch('data.json?'+Date.now()).then(function(r){return r.json();}).then(function(d){
-var runs=d.runs||[],html='';
-if(!runs.length){html='<div class="empty">no picks yet. the first run fills this page.</div>';}
-runs.forEach(function(r){html+='<h2>'+esc(when(r.at))+' // '+r.items.length+' picks from '+r.looked_at+' stories</h2>';r.items.forEach(function(it){html+=card(it);});});
+// POSTED STORIES (Dec 8, 2026): a story that is already in posts.txt or
+// old-posts.txt is hidden on every device. The list is checked again when the
+// page comes back into view (after the Shortcut) and every minute.
+var RAW='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/';
+var runs=[],posted={};
+function same(u){try{var x=new URL(u);return (x.hostname.replace(/^(www|m|mobile)\./,'')+x.pathname.replace(/\/$/,'')).toLowerCase();}catch(e){return String(u).toLowerCase();}}
+function grab(u){return fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():'';}).catch(function(){return '';});}
+function loadPosted(){
+return Promise.all([grab(RAW+'posts.txt'),grab('/posts.txt'),grab(RAW+'old-posts.txt')]).then(function(t){
+var next={},m,re=/https?:\/\/\S+/g,all=t.join('\n');
+while((m=re.exec(all)))next[same(m[0])]=1;
+if(all)posted=next;
+});
+}
+function draw(){
+var html='',shown=0,used=0;
+runs.forEach(function(r){
+var cards='';
+r.items.forEach(function(it){if(posted[same(it.link)]){used++;return;}shown++;cards+=card(it);});
+if(cards)html+='<h2>'+esc(when(r.at))+' // from '+r.looked_at+' stories</h2>'+cards;
+});
+if(!runs.length)html='<div class="empty">no picks yet. the first run fills this page.</div>';
+else if(!shown)html='<div class="empty">all caught up. new picks arrive around 6 am and 4 pm.</div>';
 document.getElementById('list').innerHTML=html;
-document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+'. tap post to send a story through your Shortcut.':'';
+document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+' // '+shown+' waiting'+(used?', '+used+' already posted':'')+'. tap post to send a story through your Shortcut.':'';
+}
+Promise.all([fetch('data.json?'+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}),loadPosted()]).then(function(v){
+runs=v[0].runs||[];draw();
 }).catch(function(){document.getElementById('sub').textContent='could not load the shortlist.';});
-// tapping "post" dims that story on this device
+function refresh(){if(document.hidden||!runs.length)return;loadPosted().then(draw);}
+document.addEventListener('visibilitychange',refresh);
+setInterval(refresh,60000);
+// tapping "post" dims that story right away; it disappears once it is in posts.txt
 document.addEventListener('click',function(e){var a=e.target.closest('.btns a.post');if(!a)return;var c=a.closest('.card');done[c.getAttribute('data-k')]=Date.now();
 var cut=Date.now()-14*864e5;for(var k in done)if(done[k]<cut)delete done[k];save();c.classList.add('done');});
 })();
