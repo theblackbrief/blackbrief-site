@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T23:06:28.357Z",
+   "looked_at": 618,
+   "items": [
+    {
+     "title": "AI labs reportedly pause cryptography research as NSA weighs new restrictions",
+     "link": "https://ctol.digital/news/nsa-ai-espionage-cryptography-research-security-pqc-2026/",
+     "source": "ctol.digital",
+     "time": "2026-12-08T10:35:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "NSA weighs restrictions as AI labs pause cryptography research; systems failing fast."
+    },
+    {
+     "title": "Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you prepared?",
+     "link": "https://finance.yahoo.com/economy/policy/articles/major-us-bank-collapse-triggers-120000859.html",
+     "source": "Yahoo Finance",
+     "time": "2026-12-08T04:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 9,
+     "why": "Major US bank collapse, ex-Fed president warns more failures are coming."
+    },
+    {
+     "title": "Iran on lockdown after blockade triggers fuel and vaccine crises",
+     "link": "https://www.yahoo.com/news/world/articles/iran-lockdown-blockade-triggers-fuel-184716039.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T10:47:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Iran orders nationwide 24-hour shutdown amid blockade, fuel and vaccine crises."
+    },
+    {
+     "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+     "link": "https://www.foxnews.com/world/iran-negotiator-ordered-us-warship-strike-amid-vance-talks-target-immediately",
+     "source": "Fox News",
+     "time": "2026-12-08T14:46:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Iranian negotiator claims he ordered 'target immediately' on US warships during talks."
+    },
+    {
+     "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+     "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-08T16:53:12.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "WHO warns Ebola outbreak in DRC will worsen amid clashes and halted supplies."
+    },
+    {
+     "title": "Spiralling Woolworths hack fallout hits stores: Phones down, systems offline",
+     "link": "https://www.msn.com/en-au/news/other/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline/ar-AA2j9ars",
+     "source": "The Sydney Morning Herald on MSN",
+     "time": "2026-12-08T14:39:25.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Woolworths hack spirals: phones down, stores cutting prices, systems offline."
+    },
+    {
+     "title": "Hackers Demand $80M Ransom in Cyberattack Against Nestlé",
+     "link": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580675/hackers-demand-80m-ransom-in-cyberattack-against-nestl",
+     "source": "SupplyChainBrain",
+     "time": "2026-12-08T10:40:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Hackers demand $80M from Nestlé, threatening to leak files by December 26."
+    },
+    {
+     "title": "House Panel Accuses CIA of Havana Syndrome Cover-Up",
+     "link": "https://www.yahoo.com/news/politics/articles/house-panel-accuses-cia-havana-181526070.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T10:15:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 8,
+     "why": "House panel accuses CIA of Havana Syndrome cover-up, canceling brain-injury contracts."
+    },
+    {
+     "title": "The declassified plan to use nuclear bombs to dig a harbor in Alaska",
+     "link": "https://www.msn.com/en-us/news/other/the-declassified-plan-to-use-nuclear-bombs-to-dig-a-harbor-in-alaska/vi-AA2j931r",
+     "source": "The Unseen Realm on MSN",
+     "time": "2026-12-08T14:30:00.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Declassified 1958 plan to detonate chain of thermonuclear bombs for an Alaska harbor."
+    },
+    {
+     "title": "Belgian murderer swaps clothes with daughter to escape prison",
+     "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+     "source": "BBC World",
+     "time": "2026-12-07T17:08:23.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 8,
+     "why": "Convicted murderer escapes Belgian prison by swapping clothes with her daughter."
+    },
+    {
+     "title": "Saudis Sound Alert As Houthis Target The Iconic Kingdom Tower In Riyadh",
+     "link": "https://www.zerohedge.com/geopolitical/saudis-sound-alert-houthis-target-iconic-kingdom-tower-riyadh",
+     "source": "ZeroHedge",
+     "time": "2026-12-08T22:20:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Saudis issue alert as Houthis target Riyadh's Kingdom Tower with evacuation warning."
+    },
+    {
+     "title": "U.S. Department of War Awards $4.9 Million Contract to Support AARO’s UAP Records Review and Declassification",
+     "link": "https://thedebrief.org/uap/u-s-department-of-war-awards-4-9-million-contract-to-support-aaro-s-uap-records-review-and-declassification",
+     "source": "The Debrief",
+     "time": "2026-12-08T12:28:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 7,
+     "why": "Pentagon's UAP office gets $4.9M contract to speed declassification of records."
+    },
+    {
+     "title": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
+     "link": "https://www.foxnews.com/world/nato-ally-digs-cold-war-style-trenches-russia-border-fears-war-2028-mount",
+     "source": "Fox News",
+     "time": "2026-12-08T13:11:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "British troops dig Cold War-style trenches on Russia border as war fears mount."
+    },
+    {
+     "title": "ICE blunder as officers use 7 cars to ram man's vehicle and arrest him... but realize they targeted man who's actually American",
+     "link": "https://www.dailymail.com/news/article-16354165/ice-denver-man-wrongly-arrested.html",
+     "source": "Daily Mail",
+     "time": "2026-12-08T22:22:49.000Z",
+     "desk": "politics",
+     "tag": "wtf",
+     "score": 7,
+     "why": "ICE surrounds and arrests a man after realizing he is actually an American citizen."
+    },
+    {
+     "title": "Texas Workforce Commission down for days amid account hijack reports",
+     "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+     "source": "BleepingComputer",
+     "time": "2026-12-08T19:34:56.000Z",
+     "desk": "tech",
+     "tag": "",
+     "score": 6,
+     "why": "Texas Workforce Commission offline for days amid account hijack reports."
+    }
+   ]
+  },
+  {
    "at": "2026-12-08T14:56:23.636Z",
    "looked_at": 594,
    "items": [
