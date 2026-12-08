@@ -6,7 +6,7 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 01:24:14 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 01:26:11 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
@@ -14,11 +14,26 @@
    <link>https://theblackbrief.com/</link>
   </image>
   <item>
-   <title>usnews.com</title>
+   <title>bbc.co.uk</title>
+   <link>https://theblackbrief.com/p/1xidyea/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1xidyea/</guid>
+   <pubDate>Tue, 08 Dec 2026 01:26:11 GMT</pubDate>
+   <description>&lt;p&gt;bbc.co.uk&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;amp;at_campaign=rss&quot;&gt;read on bbc.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1xidyea/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>cnbc.com</title>
+   <link>https://theblackbrief.com/p/oxw4lv/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/oxw4lv/</guid>
+   <pubDate>Tue, 08 Dec 2026 01:25:41 GMT</pubDate>
+   <description>&lt;p&gt;cnbc.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/oxw4lv/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz</title>
    <link>https://theblackbrief.com/p/1cim6nh/</link>
    <guid isPermaLink="true">https://theblackbrief.com/p/1cim6nh/</guid>
    <pubDate>Tue, 08 Dec 2026 01:24:14 GMT</pubDate>
-   <description>&lt;p&gt;usnews.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.usnews.com/news/world/articles/2026-12-07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz&quot;&gt;read on usnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1cim6nh/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+   <category>world</category>
+   <description>&lt;p&gt;Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.usnews.com/news/world/articles/2026-12-07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz&quot;&gt;read on usnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1cim6nh/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
    <title>@AFpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. Nearly one in five US jobs is now held by a foreign…</title>
