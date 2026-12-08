@@ -277,6 +277,22 @@ function shortlistTitle(url) {
   }
   return shortlist[sameStory(url)] || '';
 }
+// BOT-CHECK PAGES (Dec 2026): some sites (The Sun, for one) answer a robot
+// with a "Verifying Device" / "Just a moment..." page instead of the article,
+// and its title is not the story's. Such a title is never used: the shortlist
+// or the page itself is tried instead, and the card falls back to the site's
+// name if nothing better turns up. A cached title like this is thrown away
+// on the next run so the post is looked up again.
+// whole title (any " | Cloudflare"-style tail is ignored)
+const JUNK_WHOLE = /^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
+// start of a title: wording only a bot-check or error page uses
+const JUNK_START = /^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
+function isJunkTitle(t) {
+  const s = String(t || '').replace(/\s+/g, ' ').trim();
+  const head = s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/, '');
+  return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, ''));
+}
+
 async function pageTitle(url) {
   try {
     const r = await fetch(url, {
@@ -289,8 +305,9 @@ async function pageTitle(url) {
       html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:title["']/i) ||
       html.match(/<title[^>]*>([^<]+)<\/title>/i);
     if (!m) return '';
-    return m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+    const t = m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
       .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+    return isJunkTitle(t) ? '' : t;
   } catch (e) { return ''; }
 }
 
@@ -320,7 +337,7 @@ async function lookup(post) {
     //   2. the article page itself (its og:title or <title>)
     const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
     const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
-    if (t) return { title: t };
+    if (t && !isJunkTitle(t)) return { title: t };
     const other = shortlistTitle(post.url) || await pageTitle(post.url);
     if (other) return { title: other };
     return j; // null (try again next run), { gone } or an empty answer
@@ -430,6 +447,10 @@ function page(code, post, c) {
   const next = {};
   for (const { code, post } of posts) {
     let entry = cache[code] || { tries: 0, done: false };
+    if (post.kind === 'article' && !post.label && entry.title && isJunkTitle(entry.title)) {
+      console.log('bot-check title thrown away, looking again:', post.url);
+      entry = Object.assign({}, entry, { title: '', done: false, tries: 0 });
+    }
     const needs = post.kind === 'tweet' || post.kind === 'video' || (post.kind === 'article' && !post.label);
     if (post.kind === 'article' && !post.label && !entry.title && entry.tries >= MAX_TRIES) {
       const t = shortlistTitle(post.url);

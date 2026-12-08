@@ -821,7 +821,16 @@ var fetchQueue=0;
 var titleCache={};
 // Dec 2026: the title GitHub already found (share-cache.json) comes first;
 // microlink is only asked when there is none. Some sites (CNBC) refuse it.
-function cachedTitle(url){var e=wire[bbCode(url)];return e&&e.title?String(e.title):'';}
+// a bot-check page's title ("Verifying Device", "Just a moment...") is never
+// shown; see isJunkTitle in tools/build-share.js, which this mirrors
+var JUNK_WHOLE=/^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
+var JUNK_START=/^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
+function isJunkTitle(t){
+var s=String(t||'').replace(/\s+/g,' ').trim();
+var head=s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/,'');
+return !s||JUNK_START.test(s)||JUNK_WHOLE.test(head)||JUNK_WHOLE.test(s.replace(/[.…!\s]+$/,''));
+}
+function cachedTitle(url){var e=wire[bbCode(url)];var t=e&&e.title?String(e.title):'';return isJunkTitle(t)?'':t;}
 function fetchTitle(url){
 var known=cachedTitle(url);
 if(known)return Promise.resolve(known);
@@ -836,7 +845,7 @@ fetch(ML+encodeURIComponent(url),opts)
 .then(function(r){return r.ok?r.json():null;})
 .then(function(d){
 fetchQueue=Math.max(0,fetchQueue-1);
-if(d&&d.status==='success'&&d.data&&d.data.title)resolve(d.data.title);
+if(d&&d.status==='success'&&d.data&&d.data.title&&!isJunkTitle(d.data.title))resolve(d.data.title);
 else resolve(cachedTitle(url)||null);
 })
 .catch(function(){fetchQueue=Math.max(0,fetchQueue-1);resolve(cachedTitle(url)||null);});
