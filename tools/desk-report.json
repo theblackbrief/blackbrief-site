@@ -1,20 +1,23 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 1,
-  "politics": 6,
-  "world": 9,
+  "unfiled": 2,
+  "politics": 5,
+  "world": 10,
   "money": 4,
-  "tech": 14,
-  "anomaly": 16
+  "tech": 15,
+  "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 47,
+  "words": 46,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident",
+  "/world (words)  Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+  "unfiled (-)  Verifying Device",
   "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
@@ -36,10 +39,7 @@
   "/politics (words)  @azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the…",
   "/tech (words)  @Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybers…",
   "/tech (words)  @disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios",
-  "/world (words)  @Polymarket: BREAKING: Russia deploys 2 nuclear-capable bombers to Vietnam for the first time since the Sovie…",
-  "/politics (words)  @TousiTVOfficial: 🇺🇸 BREAKING: Trump administration confirms recent cyber incidents were in fact attacks by…",
-  "/anomaly (words)  @Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten f…",
-  "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…"
+  "/world (words)  @Polymarket: BREAKING: Russia deploys 2 nuclear-capable bombers to Vietnam for the first time since the Sovie…"
  ],
  "accounts_without_a_desk": [
   {
@@ -54,17 +54,9 @@
   },
   {
    "handle": "@disclosetv",
-   "posts": 7,
+   "posts": 6,
    "filed_by_words": [
     "politics",
-    "tech",
-    "anomaly"
-   ]
-  },
-  {
-   "handle": "@breaking911",
-   "posts": 3,
-   "filed_by_words": [
     "tech",
     "anomaly"
    ]
@@ -74,6 +66,13 @@
    "posts": 3,
    "filed_by_words": [
     "anomaly",
+    "tech"
+   ]
+  },
+  {
+   "handle": "@breaking911",
+   "posts": 2,
+   "filed_by_words": [
     "tech"
    ]
   },
@@ -208,13 +207,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@wallstreetapes",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
    ]
   },
   {
