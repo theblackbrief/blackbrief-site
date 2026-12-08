@@ -39,11 +39,27 @@ jobs:
       - name: build pages
         run: node tools/build-share.js
       - name: save to the repo
+        # If posts.txt was changed while this run was working, the pages built
+        # here are out of date and can't be merged. In that case start again
+        # from the latest main, rebuild, and try once more (up to 3 times).
+        env:
+          CHECK_DEAD: ${{ github.event_name != 'push' && '1' || '0' }}
         run: |
           git config user.name "blackbrief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A p cards tools/share-cache.json tools/housekeep-state.json tools/desk-report.json posts.txt old-posts.txt
-          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
-          git commit -m "housekeeping and share pages"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do
+            if [ "$i" -gt 1 ]; then
+              echo "main changed while building; rebuilding from the latest main (try $i)"
+              git rebase --abort 2>/dev/null || true
+              git fetch origin main
+              git reset --hard origin/main
+              node tools/housekeep.js
+              node tools/build-share.js
+            fi
+            git add -A p cards tools/share-cache.json tools/housekeep-state.json tools/desk-report.json posts.txt old-posts.txt
+            if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+            git commit -m "housekeeping and share pages"
+            if git pull --rebase origin main && git push; then exit 0; fi
+            sleep 5
+          done
+          exit 1
