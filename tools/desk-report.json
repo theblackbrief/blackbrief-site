@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
   "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November",
   "/money (account)  @unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew…",
   "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
@@ -38,8 +39,7 @@
   "/anomaly (account)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
   "/tech (words)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
   "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…",
-  "/politics (words)  @breannamorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations…",
-  "/politics (words)  @azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the…"
+  "/politics (words)  @breannamorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations…"
  ],
  "accounts_without_a_desk": [
   {
@@ -160,13 +160,6 @@
   },
   {
    "handle": "@kalshi",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
-   ]
-  },
-  {
-   "handle": "@marionawfal",
    "posts": 1,
    "filed_by_words": [
     "anomaly"
