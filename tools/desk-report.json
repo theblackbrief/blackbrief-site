@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
   "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
@@ -38,20 +39,9 @@
   "/world (words)  @Polymarket: BREAKING: Russia deploys 2 nuclear-capable bombers to Vietnam for the first time since the Sovie…",
   "/politics (words)  @TousiTVOfficial: 🇺🇸 BREAKING: Trump administration confirms recent cyber incidents were in fact attacks by…",
   "/anomaly (words)  @Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten f…",
-  "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…",
-  "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…"
+  "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…"
  ],
  "accounts_without_a_desk": [
-  {
-   "handle": "@disclosetv",
-   "posts": 8,
-   "filed_by_words": [
-    "politics",
-    "tech",
-    "anomaly",
-    "world"
-   ]
-  },
   {
    "handle": "@polymarket",
    "posts": 8,
@@ -59,6 +49,15 @@
     "world",
     "tech",
     "money",
+    "anomaly"
+   ]
+  },
+  {
+   "handle": "@disclosetv",
+   "posts": 7,
+   "filed_by_words": [
+    "politics",
+    "tech",
     "anomaly"
    ]
   },
