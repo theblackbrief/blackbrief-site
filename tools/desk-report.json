@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 2,
   "politics": 6,
-  "world": 6,
+  "world": 7,
   "money": 4,
   "tech": 14,
   "anomaly": 16
@@ -11,11 +11,12 @@
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 44,
+  "words": 45,
   "words_over_account": 1
  },
  "newest": [
-  "unfiled (-)  https://www.usnews.com/news/world/articles/2026-12-07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-str…",
+  "unfiled (-)  https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+  "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
   "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
@@ -38,8 +39,7 @@
   "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…",
   "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…",
   "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…",
-  "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…",
-  "/tech (words)  @aaronp613: Apple employees are sharing on Reddit that Apple corporate offices are all offline as well This o…"
+  "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…"
  ],
  "accounts_without_a_desk": [
   {
