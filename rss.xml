@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 08:37:25 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:37:51 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>finance.yahoo.com</title>
+   <link>https://theblackbrief.com/p/1ftlfml/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1ftlfml/</guid>
+   <pubDate>Tue, 08 Dec 2026 08:37:51 GMT</pubDate>
+   <description>&lt;p&gt;finance.yahoo.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://finance.yahoo.com/markets/options/articles/401-k-giant-struggles-restore-015832008.html&quot;&gt;read on finance.yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ftlfml/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>bbc.com</title>
    <link>https://theblackbrief.com/p/cj1t38/</link>
