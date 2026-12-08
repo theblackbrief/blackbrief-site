@@ -1,9 +1,9 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 2,
+  "unfiled": 1,
   "politics": 6,
-  "world": 8,
+  "world": 9,
   "money": 4,
   "tech": 14,
   "anomaly": 16
@@ -11,13 +11,13 @@
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 46,
+  "words": 47,
   "words_over_account": 1
  },
  "newest": [
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
-  "unfiled (-)  https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+  "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
