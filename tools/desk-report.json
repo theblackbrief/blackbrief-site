@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 2,
   "politics": 6,
-  "world": 7,
+  "world": 8,
   "money": 4,
   "tech": 14,
   "anomaly": 16
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 45,
+  "words": 46,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
   "unfiled (-)  https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  @Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten f…",
   "/tech (words)  @TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government i…",
   "/anomaly (words)  @mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER a…",
-  "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…",
-  "/tech (words)  @ItsTheEnforcer: 🚨BREAKING: Reports claim that the NSA has declared “Code Orange” — meaning that the NSA cam…"
+  "/money (words)  @Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capi…"
  ],
  "accounts_without_a_desk": [
   {
