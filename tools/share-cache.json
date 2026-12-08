@@ -1,4 +1,13 @@
 {
+ "11iioev": {
+  "tries": 1,
+  "done": true,
+  "title": "@unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew. That's 2.57 billion Muslims to 2.52 billion Christians, driven mainly by birth rates, not conversion. Pew's prior estimate was around 2070.",
+  "image": "",
+  "media": "",
+  "desk": "money",
+  "img": "1r4rmi9"
+ },
  "to7bma": {
   "tries": 1,
   "done": true,
@@ -429,14 +438,5 @@
   "media": "",
   "desk": "tech",
   "img": "1novsp3"
- },
- "1av8igm": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: BREAKING: FAA shuts down flights nationwide due to \"extraordinary circumstances\" impacting public safety.",
-  "image": "",
-  "media": "",
-  "desk": "anomaly",
-  "img": "x86lkh"
  }
 }

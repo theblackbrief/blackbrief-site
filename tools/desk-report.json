@@ -4,17 +4,18 @@
   "unfiled": 2,
   "politics": 5,
   "world": 10,
-  "money": 3,
+  "money": 4,
   "tech": 16,
-  "anomaly": 14
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
-  "account": 1,
-  "words": 46,
+  "account": 2,
+  "words": 45,
   "words_over_account": 1
  },
  "newest": [
+  "/money (account)  @unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew…",
   "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
   "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident",
   "/world (words)  Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -38,20 +39,9 @@
   "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…",
   "/politics (words)  @breannamorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations…",
   "/politics (words)  @azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the…",
-  "/tech (words)  @Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybers…",
-  "/tech (words)  @disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios"
+  "/tech (words)  @Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybers…"
  ],
  "accounts_without_a_desk": [
-  {
-   "handle": "@polymarket",
-   "posts": 8,
-   "filed_by_words": [
-    "world",
-    "tech",
-    "money",
-    "anomaly"
-   ]
-  },
   {
    "handle": "@disclosetv",
    "posts": 7,
@@ -59,6 +49,15 @@
     "tech",
     "politics",
     "anomaly"
+   ]
+  },
+  {
+   "handle": "@polymarket",
+   "posts": 7,
+   "filed_by_words": [
+    "world",
+    "tech",
+    "money"
    ]
   },
   {
