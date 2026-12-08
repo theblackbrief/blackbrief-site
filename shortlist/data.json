@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T08:34:37.534Z",
+   "looked_at": 564,
+   "items": [
+    {
+     "title": "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+     "link": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/",
+     "source": "The Hill",
+     "time": "2026-12-08T01:03:39.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "Hegseth memo would halt Ukraine aid and pull troops from Europe if shutdown hits."
+    },
+    {
+     "title": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+     "link": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/",
+     "source": "The Hill",
+     "time": "2026-12-07T14:13:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "Navy reports 14 carrier sailor suicides and 124 attempts since Iran war began."
+    },
+    {
+     "title": "Principal Financial Cyberattack: $625B 401(k) Provider Shuts Down",
+     "link": "https://swikblog.com/principal-financial-cyberattack-401k-outage/",
+     "source": "swikblog",
+     "time": "2026-12-07T22:05:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 9,
+     "why": "$625B 401(k) provider Principal Financial shuts systems after cyberattack, savers locked out."
+    },
+    {
+     "title": "Bank customers left scrambling to access their money after US government shuts down all 22 branches",
+     "link": "https://www.the-sun.com/money/17409548/united-fidelity-bank-closed-federal-regulators/",
+     "source": "The US Sun",
+     "time": "2026-12-07T00:59:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "Regulators shut United Fidelity Bank's 22 branches, leaving customers scrambling for their money."
+    },
+    {
+     "title": "DoorDash hack allegedly exposed 274 million email addresses",
+     "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+     "source": "BleepingComputer",
+     "time": "2026-12-07T14:51:42.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "DoorDash hack allegedly exposes 274 million email addresses, checked against Have I Been Pwned."
+    },
+    {
+     "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+     "link": "https://cybersecuritynews.com/interac-data-breach/",
+     "source": "Cyber Security News",
+     "time": "2026-12-07T04:18:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Interac reports AI-assisted breach exposing customer data and partial payment card numbers."
+    },
+    {
+     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+     "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+     "source": "CNBC",
+     "time": "2026-12-08T02:14:58.000Z",
+     "desk": "money",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Binance moves $15 billion in bitcoin as quantum fears push old addresses under scrutiny."
+    },
+    {
+     "title": "AI labs' elliptic-curve find may not need quantum hardware, NYT sources say",
+     "link": "https://www.msn.com/en-us/technology/cryptocurrencies/ai-labs-elliptic-curve-find-may-not-need-quantum-hardware-nyt-sources-say/ar-AA2j5HBB",
+     "source": "Cryptopolitan on MSN",
+     "time": "2026-12-08T00:17:08.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 8,
+     "why": "NYT sources say AI-found elliptic-curve weakness may need no quantum hardware."
+    },
+    {
+     "title": "Two Stories, Five Dead: Russia's Nuclear Lab Blast Explanations Don't Match",
+     "link": "https://www.zerohedge.com/geopolitical/two-stories-five-dead-russias-nuclear-lab-blast-explanations-dont-match",
+     "source": "ZeroHedge",
+     "time": "2026-12-08T05:00:00.000Z",
+     "desk": "world",
+     "tag": "sus",
+     "score": 8,
+     "why": "Five dead in Russian nuclear lab blast, and the official explanations do not match."
+    },
+    {
+     "title": "At least 4 dead in southern India in suspected Nipah outbreak",
+     "link": "https://www.msn.com/en-us/news/other/at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak/ar-AA2j4XTk",
+     "source": "Reuters on MSN",
+     "time": "2026-12-08T00:08:57.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "At least four dead in southern India from suspected Nipah virus outbreak."
+    },
+    {
+     "title": "48 Dead As West Nile Cases Explode Sixfold In California",
+     "link": "https://www.zerohedge.com/medical/48-dead-west-nile-cases-explode-sixfold-california",
+     "source": "ZeroHedge",
+     "time": "2026-12-08T04:40:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 8,
+     "why": "48 dead as West Nile cases explode sixfold in California, five-year high."
+    },
+    {
+     "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+     "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-08T07:51:31.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Indonesia evacuates 3,600 from Papua city after protests left over 60 dead."
+    },
+    {
+     "title": "‘It’s just prayer.’ NC man says that’s how he calls glowing orbs from the sky",
+     "link": "https://www.yahoo.com/lifestyle/horoscope/articles/just-prayer-nc-man-says-165636754.html",
+     "source": "Yahoo",
+     "time": "2026-12-07T08:57:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 7,
+     "why": "North Carolina man says glowing orbs in the sky are just him praying."
+    },
+    {
+     "title": "EF3 Tornado Tears Through Oklahoma And Arkansas As Weekend Storms Trigger Over 120 Warnings",
+     "link": "https://www.aol.com/articles/ef3-tornado-tears-oklahoma-arkansas-000837000.html",
+     "source": "AOL",
+     "time": "2026-12-07T16:00:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "EF3 tornado injures 36, damages 200 buildings in Siloam Springs, Arkansas."
+    },
+    {
+     "title": "RAF shot down drone heading towards UK's biggest warship",
+     "link": "https://www.bbc.com/news/articles/cv5y1wdj7l3jo",
+     "source": "BBC",
+     "time": "2026-12-07T03:01:00.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 7,
+     "why": "RAF jets shot down a drone heading for UK's biggest warship in Red Sea."
+    }
+   ]
+  },
+  {
    "at": "2026-12-08T08:07:40.976Z",
    "looked_at": 597,
    "items": [
