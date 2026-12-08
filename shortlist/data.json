@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T14:56:23.636Z",
+   "looked_at": 594,
+   "items": [
+    {
+     "title": "Woolworths online shopping is shut down across Australia after 'further cybersecurity incident'",
+     "link": "https://www.dailymail.com/news/article-16352969/Woolworths-hit-cyber-security-incident-online-store-app-down.html",
+     "source": "Daily Mail",
+     "time": "2026-12-07T22:00:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Woolworths shuts online store after second cyber incident; fits systems-failing theme."
+    },
+    {
+     "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+     "link": "https://therecord.media/munich-re-cyber-insurance-offline",
+     "source": "The Record from Recorded Future News",
+     "time": "2026-12-08T06:40:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Cyber insurer Munich Re offline worldwide after attacks; an uncomfortable irony."
+    },
+    {
+     "title": "US Cold War tests exposed civilians in the New York subway",
+     "link": "https://www.msn.com/en-us/news/other/us-cold-war-tests-exposed-civilians-in-the-new-york-subway/vi-AA2cbL3j",
+     "source": "The Cold War on MSN",
+     "time": "2026-12-08T06:25:06.000Z",
+     "desk": "anomaly",
+     "tag": "sus",
+     "score": 8,
+     "why": "Declassified records show Cold War tests exposed New York subway civilians."
+    },
+    {
+     "title": "U.S. loses Measles elimination status as cases increase",
+     "link": "https://www.yahoo.com/news/videos/u-loses-measles-elimination-status-135300981.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T05:53:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 8,
+     "why": "US loses measles elimination status; most cases in 35 years."
+    },
+    {
+     "title": "Nestlé Cyberattack Probe Latest in Growing List of Corporate Breaches",
+     "link": "https://www.newsweek.com/nestle-cyberattack-probe-latest-in-growing-list-of-corporate-breaches-12802480",
+     "source": "Newsweek",
+     "time": "2026-12-07T18:13:00.000Z",
+     "desk": "tech",
+     "tag": "",
+     "score": 7,
+     "why": "Nestlé probes attack after $80M ransomware demand; corporate breaches mounting."
+    },
+    {
+     "title": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm",
+     "link": "https://www.newsweek.com/flight-delays-power-outage-map-states-hit-hardest-by-northeast-windstorm-12802184",
+     "source": "Newsweek",
+     "time": "2026-12-07T15:50:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Nearly 178,000 without power across seven states after windstorm; blackout danger."
+    },
+    {
+     "title": "Russia Bans Power Grid Data As Ukrainian Drones Close In",
+     "link": "https://www.zerohedge.com/geopolitical/russia-bans-power-grid-data-ukrainian-drones-close",
+     "source": "ZeroHedge",
+     "time": "2026-12-08T13:35:00.000Z",
+     "desk": "world",
+     "tag": "huh",
+     "score": 7,
+     "why": "Russia bans power grid data as Ukrainian drones close in; suspicious secrecy."
+    },
+    {
+     "title": "Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
+     "link": "https://www.yahoo.com/news/politics/articles/justice-department-plane-takes-mystery-124417767.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T04:44:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 7,
+     "why": "Justice Department plane makes unexplained Moscow trip, second in three days."
+    },
+    {
+     "title": "Blinded by nerve agent: Britain’s chemical weapons cover-up",
+     "link": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
+     "source": "declassifieduk.org",
+     "time": "2026-12-08T04:00:00.000Z",
+     "desk": "world",
+     "tag": "sus",
+     "score": 7,
+     "why": "Britain's chemical weapons testing cover-up; veterans blinded, truth withheld."
+    },
+    {
+     "title": "Kim Jong-un launches app to crowdfund new warships",
+     "link": "https://www.yahoo.com/news/world/articles/kim-jong-un-launches-app-112719240.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T03:27:00.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Kim Jong-un asks starving citizens to crowdfund warships through an app."
+    },
+    {
+     "title": "Supreme Court will consider deportations of people to countries other than their own",
+     "link": "https://www.denverpost.com/2026/12/08/supreme-court-third-country-deportations/",
+     "source": "The Denver Post",
+     "time": "2026-12-07T21:44:00.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 7,
+     "why": "Supreme Court weighs third-country deportations; about 30,000 already sent away."
+    },
+    {
+     "title": "Total bankruptcy filings in United States jump 8% year over year in November",
+     "link": "https://www.baltimoresun.com/2026/12/08/total-bankruptcy-filings-in-united-states-jump-8-year-over-year-in-november/",
+     "source": "The Baltimore Sun",
+     "time": "2026-12-08T04:55:00.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 7,
+     "why": "Total US bankruptcy filings jump 8% year over year in November."
+    },
+    {
+     "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+     "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+     "source": "CNBC",
+     "time": "2026-12-08T04:48:03.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 6,
+     "why": "SpiceJet flights grounded after auditor quits amid Iran war fallout."
+    },
+    {
+     "title": "Water main break creates sinkhole in Diamond Bar; boil water notice issued",
+     "link": "https://www.yahoo.com/news/weather-news/articles/water-main-break-creates-sinkhole-131736021.html",
+     "source": "Yahoo",
+     "time": "2026-12-08T05:17:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 6,
+     "why": "Sinkhole from water main break triggers boil water notice in Diamond Bar."
+    },
+    {
+     "title": "Blackout Hits Ecuador’s Largest City",
+     "link": "https://www.riotimesonline.com/guayaquil-blackout-ecuador-largest-city/",
+     "source": "The Rio Times",
+     "time": "2026-12-08T06:24:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 6,
+     "why": "Network fault blacks out Ecuador's largest city; power only slowly returning."
+    }
+   ]
+  },
+  {
    "at": "2026-12-08T08:34:37.534Z",
    "looked_at": 564,
    "items": [
