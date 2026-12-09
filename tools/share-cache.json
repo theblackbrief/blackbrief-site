@@ -1,4 +1,13 @@
 {
+ "1ks04bv": {
+  "tries": 1,
+  "done": true,
+  "title": "@rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses Cloudflare CEO of acting “very irresponsibly” amid rumors of a severe data breach.",
+  "image": "",
+  "media": "",
+  "desk": "tech",
+  "img": "1cfrq63"
+ },
  "1cx3djm": {
   "tries": 1,
   "done": true,
@@ -425,14 +434,5 @@
   "media": "",
   "desk": "money",
   "img": "2n89mf"
- },
- "widhx": {
-  "tries": 1,
-  "done": true,
-  "title": "@JMChyno: BREAKING: Major Australian supermarket Coles hit by cyber attack, investigations are ongoing.",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "1y3uzg0"
  }
 }

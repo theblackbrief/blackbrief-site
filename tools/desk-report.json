@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…",
   "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises",
   "/money (words)  Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you…",
   "/money (words)  @rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the afterm…",
@@ -38,8 +39,7 @@
   "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
   "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…",
   "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
-  "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
-  "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…"
+  "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…"
  ],
  "accounts_without_a_desk": [
   {
@@ -72,6 +72,14 @@
    "posts": 2,
    "filed_by_words": [
     "anomaly"
+   ]
+  },
+  {
+   "handle": "@rawsalerts",
+   "posts": 2,
+   "filed_by_words": [
+    "tech",
+    "money"
    ]
   },
   {
@@ -145,13 +153,6 @@
    ]
   },
   {
-   "handle": "@jmchyno",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
-   ]
-  },
-  {
    "handle": "@kalshi",
    "posts": 1,
    "filed_by_words": [
@@ -170,13 +171,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@rawsalerts",
-   "posts": 1,
-   "filed_by_words": [
-    "money"
    ]
   },
   {
