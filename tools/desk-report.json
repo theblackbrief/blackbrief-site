@@ -2,19 +2,20 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 2,
-  "politics": 5,
+  "politics": 6,
   "world": 11,
   "money": 7,
-  "tech": 14,
+  "tech": 13,
   "anomaly": 11
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 45,
-  "words_over_account": 1
+  "words": 46,
+  "words_over_account": 0
  },
  "newest": [
+  "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
   "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
   "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
   "/anomaly (words)  Mom-killed-horror-murder-suicide-Orange-County-gym.html",
@@ -38,8 +39,7 @@
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
-  "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
-  "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…"
+  "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…"
  ],
  "accounts_without_a_desk": [
   {
@@ -142,6 +142,13 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
+   ]
+  },
+  {
+   "handle": "@kalshi",
+   "posts": 1,
+   "filed_by_words": [
+    "politics"
    ]
   },
   {

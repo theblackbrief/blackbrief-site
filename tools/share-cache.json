@@ -1,4 +1,13 @@
 {
+ "1r1wjod": {
+  "tries": 1,
+  "done": true,
+  "title": "@Kalshi: BREAKING: Iran orders nationwide shutdown",
+  "image": "",
+  "media": "",
+  "desk": "politics",
+  "img": "1puz1xy"
+ },
  "t17lwc": {
   "tries": 1,
   "done": true,
@@ -421,14 +430,5 @@
   "media": "",
   "desk": "money",
   "img": "lhjlqb"
- },
- "39qef6": {
-  "tries": 1,
-  "done": true,
-  "title": "@HormuzLetter: BREAKING: A cyberattack hit 178 major organizations, including Zoom, CNN, BBC, Fox News, HSBC, Ledger, Equifax, Salesforce, IKEA and Air France-KLM, by loading malware on the Optimizely Web platform, exposing visitors to scripts built to steal payment data and exploit iOS…",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "kou6wf"
  }
 }
