@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T22:52:58.749Z",
+   "looked_at": 598,
+   "items": [
+    {
+     "title": "Dragos says Iran's water utility malware was simple and likely AI-written",
+     "link": "https://startupfortune.com/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
+     "source": "Startup Fortune",
+     "time": "2026-12-09T09:54:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Iran-linked AI-written malware hit over a hundred US water utilities."
+    },
+    {
+     "title": "Insurance giant Munich Re faces disruptive attack, shuts down all internet-facing systems, impacting up to 35 million customers",
+     "link": "https://www.msn.com/en-gb/money/other/insurance-giant-munich-re-faces-disruptive-attack-shuts-down-all-internet-facing-systems-impacting-up-to-35-million-customers/ar-AA2je5wR",
+     "source": "TechRadar on MSN",
+     "time": "2026-12-09T12:00:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Munich Re shut internet-facing systems, affecting up to 35 million customers."
+    },
+    {
+     "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+     "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-09T19:48:54.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 9,
+     "why": "Nipah outbreak kills five in India; nearly 700 quarantined."
+    },
+    {
+     "title": "NYT Finds Missing Epstein Files Include Tip About Trump, Bannon Interviews, FBI and DEA Probe Files",
+     "link": "https://www.msn.com/en-us/news/other/nyt-finds-missing-epstein-files-include-tip-about-trump-bannon-interviews-fbi-and-dea-probe-files/ar-AA2jbDD7",
+     "source": "Mediaite on MSN",
+     "time": "2026-12-09T05:20:53.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 9,
+     "why": "NYT finds missing Epstein files, including a tip about Trump."
+    },
+    {
+     "title": "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172bn is targeted",
+     "link": "https://www.msn.com/en-au/news/other/hargreaves-lansdown-customer-data-stolen-in-ai-attack-investment-giant-managing-172bn-is-targeted/ar-AA2jclBM",
+     "source": "This is Money on MSN",
+     "time": "2026-12-09T14:29:51.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Hargreaves Lansdown client data reportedly stolen through its AI chatbot system."
+    },
+    {
+     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+     "source": "BBC World",
+     "time": "2026-12-08T11:35:44.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Woolworths and Australia Post hit; five million people's data compromised."
+    },
+    {
+     "title": "Airbus Urged To Replace Faulty Fire Switches That Can \"Self-Activate\" And Shut Down Engines Mid-flight",
+     "link": "https://www.zerohedge.com/technology/airbus-urged-replace-faulty-fire-switches-can-self-activate-and-shut-down-engines-mid",
+     "source": "ZeroHedge",
+     "time": "2026-12-09T20:05:00.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Airbus fire switches can self-activate and shut down engines mid-flight."
+    },
+    {
+     "title": "Projectile hits Kingdom Tower skyscraper in Riyadh, injuring 13 — AeroTime",
+     "link": "https://ua.news/en/dovkolo-svitu/v-er-riiadi-snariad-uraziv-khmarochos-kingdom-tower-poraneno-13-liudei-aerotime",
+     "source": "UA.NEWS",
+     "time": "2026-12-09T01:27:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Projectile strikes Riyadh's Kingdom Tower, injuring 13 after Houthi warning."
+    },
+    {
+     "title": "Nestlé faces an $80 million crypto ransom demand from hackers",
+     "link": "https://www.thestreet.com/retail/nestle-faces-an-80-million-crypto-ransom-demand-from-hackers",
+     "source": "TheStreet",
+     "time": "2026-12-09T08:46:00.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Nestle hit with $80M crypto ransom demand over KitKat data theft."
+    },
+    {
+     "title": "Relentless blackouts hit US Virgin Islands as residents demand emergency declaration",
+     "link": "https://apnews.com/article/us-virgin-islands-power-blackouts-wapa-bryan-dba8cbbf923bcaed565bd2753e04b3a5",
+     "source": "Associated Press News",
+     "time": "2026-12-09T09:08:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Daily blackouts in US Virgin Islands; residents demand emergency declaration."
+    },
+    {
+     "title": "Storms tear through Paraguay's capital, killing at least 11 and cutting power to most of the city",
+     "link": "https://www.sfgate.com/news/world/article/storms-tear-through-paraguay-s-capital-killing-22572466.php",
+     "source": "SFGATE",
+     "time": "2026-12-09T03:13:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "El Nino storms kill at least 11 and cut power across Paraguay's capital."
+    },
+    {
+     "title": "Austria extends compulsory military service amid Russia-Ukraine war",
+     "link": "https://www.euronews.com/2026/12/09/austria-extends-compulsory-military-service-amid-russia-ukraine-war",
+     "source": "Euronews",
+     "time": "2026-12-09T12:24:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "Austria extends compulsory military service from six to nine months."
+    },
+    {
+     "title": "Declassified FBI report: Agents monitored Michael Flynn’s calls during White House tenure",
+     "link": "https://flvoicenews.com/declassified-fbi-report-agents-monitored-michael-flynns-calls-during-white-house-tenure/",
+     "source": "Florida’s Voice",
+     "time": "2026-12-09T09:41:00.000Z",
+     "desk": "politics",
+     "tag": "huh",
+     "score": 7,
+     "why": "Declassified FBI records show agents monitored Michael Flynn's calls."
+    },
+    {
+     "title": "Rubio says Iranian ayatollah still alive and ‘calling the shots’ despite no proof of life",
+     "link": "https://www.washingtonexaminer.com/news/world/4828522/rubio-iran-ayatollah-alive-calling-the-shots",
+     "source": "Washington Examiner",
+     "time": "2026-12-09T12:53:00.000Z",
+     "desk": "world",
+     "tag": "huh",
+     "score": 7,
+     "why": "Rubio says Iran's ayatollah is alive and calling shots, with no proof."
+    },
+    {
+     "title": "North Korea Turns to Crowdfunding for Warship Construction Program",
+     "link": "https://www.military.com/north-korea-turns-to-crowdfunding-for-warship-construction-program",
+     "source": "Military.com",
+     "time": "2026-12-09T04:51:00.000Z",
+     "desk": "world",
+     "tag": "lol",
+     "score": 6,
+     "why": "North Korea crowdfunds warship construction through a state-TV donation app."
+    }
+   ]
+  },
+  {
    "at": "2026-12-09T22:36:31.064Z",
    "looked_at": 572,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "wtf",
      "score": 7,
      "why": "RAF jets shot down a drone heading for UK's biggest warship in Red Sea."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-08T08:07:40.976Z",
-   "looked_at": 597,
-   "items": [
-    {
-     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-     "link": "https://www.bbc.com/news/articles/cmn503dlkgezo",
-     "source": "BBC",
-     "time": "2026-12-07T16:00:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 9,
-     "why": "Pentagon pulling Europe troops and halting Ukraine aid if shutdown hits."
-    },
-    {
-     "title": "US Strikes Tanker Trying to Breach Blockade Against Iran",
-     "link": "https://www.zerohedge.com/military/us-strikes-tanker-trying-breach-blockade-against-iran",
-     "source": "ZeroHedge",
-     "time": "2026-12-07T22:40:00.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 9,
-     "why": "US military strikes tanker trying to breach Iran blockade; escalation risk."
-    },
-    {
-     "title": "US loses measles elimination status as outbreak spreads across dozens of states",
-     "link": "https://news.meaww.com/us-loses-measles-elimination-status-as-outbreak-spreads-across-dozens-of-states",
-     "source": "MEAWW News",
-     "time": "2026-12-07T16:00:00.000Z",
-     "desk": "anomaly",
-     "tag": "headline",
-     "score": 9,
-     "why": "US loses measles elimination status after sustained outbreak, 17 deaths."
-    },
-    {
-     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-     "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-     "source": "CNBC",
-     "time": "2026-12-07T22:31:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Navy reports 14 carrier-deployed sailors suicides since Iran war began."
-    },
-    {
-     "title": "What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout plans",
-     "link": "https://www.thesun.co.uk/news/41294506/uk-emergency-blackout-plans-black-sky-event/",
-     "source": "The Sun",
-     "time": "2026-12-07T05:29:00.000Z",
-     "desk": "anomaly",
-     "tag": "headline",
-     "score": 8,
-     "why": "Government emergency blackout plan telling households what to prepare for."
-    },
-    {
-     "title": "Europe's Biggest Port Partly Paralyzed By A Fire Nobody Can See",
-     "link": "https://www.zerohedge.com/energy/europes-biggest-port-partly-paralyzed-fire-nobody-can-see",
-     "source": "ZeroHedge",
-     "time": "2026-12-08T07:00:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 8,
-     "why": "Europe's biggest port paralyzed by unseen hydrogen pipeline fire."
-    },
-    {
-     "title": "LG Energy Solution cyberattack disrupts global production",
-     "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-     "source": "BleepingComputer",
-     "time": "2026-12-07T20:30:40.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Cyberattack halts LG Energy Solution production at all global facilities."
-    },
-    {
-     "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-     "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-     "source": "The New York Times",
-     "time": "2026-12-07T15:26:00.000Z",
-     "desk": "tech",
-     "tag": "huh",
-     "score": 8,
-     "why": "NSA fears AI breaking a core internet encryption standard."
-    },
-    {
-     "title": "401(k) Giant Struggles to Restore Access After Cyber Incident",
-     "link": "https://finance.yahoo.com/markets/options/articles/401-k-giant-struggles-restore-015832008.html",
-     "source": "Yahoo Finance",
-     "time": "2026-12-07T16:00:00.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 8,
-     "why": "401(k) giant with $625B assets struggles to restore access after cyberattack."
-    },
-    {
-     "title": "Lake Tahoe bear opens woman’s car door as she fails to scare it off",
-     "link": "https://nypost.com/2026/12/07/us-news/lake-tahoe-bear-opens-womans-car-door-as-she-fails-to-scare-it-off/",
-     "source": "New York Post",
-     "time": "2026-12-08T00:29:26.000Z",
-     "desk": "anomaly",
-     "tag": "lol",
-     "score": 8,
-     "why": "Lake Tahoe bear opens woman's car door, refuses to leave."
-    },
-    {
-     "title": "Flight delays, power outage map: States hit hardest by Northeast windstorm",
-     "link": "https://www.yahoo.com/news/weather-news/articles/flight-delays-power-outage-map-235145167.html",
-     "source": "Yahoo",
-     "time": "2026-12-07T15:50:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "178,000 people lose power across seven states from windstorm."
-    },
-    {
-     "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-     "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-     "source": "BleepingComputer",
-     "time": "2026-12-08T07:36:09.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 7,
-     "why": "Fortra revokes all Cobalt Strike license keys after AI-driven attack."
-    },
-    {
-     "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
-     "link": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
-     "source": "Fox News",
-     "time": "2026-12-08T02:26:11.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 7,
-     "why": "Cyberattack shuts South Africa's busiest port terminals; operations restoring slowly."
-    },
-    {
-     "title": "AI blamed for 20,992 US job cuts in November alone: What the latest layoffs mean for Indian students pursuing OPT, STEM OPT and H-1B jobs",
-     "link": "https://www.msn.com/en-in/news/other/ai-blamed-for-20-992-us-job-cuts-in-november-alone-what-the-latest-layoffs-mean-for-indian-students-pursuing-opt-stem-opt-and-h-1b-jobs-br/ar-AA2iYYbK",
-     "source": "The Times of India on MSN",
-     "time": "2026-12-07T23:39:31.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 7,
-     "why": "AI blamed for 20,992 US job cuts in November alone."
-    },
-    {
-     "title": "Fayetteville Man's UFO Healing Story Lands in LIFE Magazine, Draws Scrutiny",
-     "link": "https://hoodline.com/2026/12/fayetteville-man-s-ufo-healing-story-lands-in-life-magazine-draws-scrutiny/",
-     "source": "Hoodline",
-     "time": "2026-12-07T04:30:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 7,
-     "why": "Fayetteville man's UFO healing story lands in LIFE, draws scrutiny."
     }
    ]
   }
