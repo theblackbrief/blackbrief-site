@@ -3,8 +3,8 @@
  "desks": {
   "unfiled": 2,
   "politics": 5,
-  "world": 10,
-  "money": 7,
+  "world": 11,
+  "money": 6,
   "tech": 14,
   "anomaly": 12
  },
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…",
   "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…",
   "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises",
   "/money (words)  Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
   "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
   "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…",
-  "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order.",
-  "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…"
+  "/anomaly (words)  @911newsbreaks: ALERT: 🚨 State of Emergency issued in Los Angeles. Multiple areas under EVACUATION order."
  ],
  "accounts_without_a_desk": [
   {
@@ -136,13 +136,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@insiderwire",
-   "posts": 1,
-   "filed_by_words": [
-    "money"
    ]
   },
   {
