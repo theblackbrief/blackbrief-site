@@ -4,9 +4,9 @@
   "unfiled": 2,
   "politics": 5,
   "world": 10,
-  "money": 6,
+  "money": 7,
   "tech": 14,
-  "anomaly": 13
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
   "/anomaly (words)  Mom-killed-horror-murder-suicide-Orange-County-gym.html",
   "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…",
   "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…",
@@ -38,8 +39,7 @@
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
   "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
   "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
-  "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…",
-  "/anomaly (words)  @alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already ov…"
+  "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…"
  ],
  "accounts_without_a_desk": [
   {
@@ -143,13 +143,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@kalshi",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
    ]
   },
   {
