@@ -825,10 +825,12 @@ var titleCache={};
 // shown; see isJunkTitle in tools/build-share.js, which this mirrors
 var JUNK_WHOLE=/^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
 var JUNK_START=/^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
+// a web address or file name ("Some-story-slug.html") is not a headline either
+var JUNK_FILE=/^(https?:\/\/\S+|\S+\.(s?html?|php|aspx?|jsp)|\S*[a-z0-9][-_]\S*[-_]\S*[-_]\S*)$/i;
 function isJunkTitle(t){
 var s=String(t||'').replace(/\s+/g,' ').trim();
 var head=s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/,'');
-return !s||JUNK_START.test(s)||JUNK_WHOLE.test(head)||JUNK_WHOLE.test(s.replace(/[.…!\s]+$/,''));
+return !s||JUNK_START.test(s)||JUNK_WHOLE.test(head)||JUNK_WHOLE.test(s.replace(/[.…!\s]+$/,''))||JUNK_FILE.test(s);
 }
 function cachedTitle(url){var e=wire[bbCode(url)];var t=e&&e.title?String(e.title):'';return isJunkTitle(t)?'':t;}
 function fetchTitle(url){
