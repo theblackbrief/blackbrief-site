@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T22:36:31.064Z",
+   "looked_at": 572,
+   "items": [
+    {
+     "title": "Insurance giant Munich Re faces disruptive attack, shuts down all internet-facing systems, impacting up to 35 million customers",
+     "link": "https://www.yahoo.com/news/world/articles/insurance-giant-munich-faces-disruptive-200000222.html",
+     "source": "Yahoo",
+     "time": "2026-12-09T12:01:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Reinsurer shut all internet-facing systems, potentially hitting 35 million customers."
+    },
+    {
+     "title": "Declassified 1978 Australian aviation tapes capture pilot Frederick Valentich describing a metallic craft before vanishing",
+     "link": "https://www.msn.com/en-us/news/other/declassified-1978-australian-aviation-tapes-capture-pilot-frederick-valentich-describing-a-metallic-craft-before-vanishing/vi-AA2jdbvU",
+     "source": "The Unseen Realm on MSN",
+     "time": "2026-12-09T11:24:00.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 9,
+     "why": "Declassified 1978 tapes of pilot describing a metallic craft before vanishing."
+    },
+    {
+     "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+     "source": "NPR",
+     "time": "2026-12-09T13:00:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Water facility hacks far wider than thought, reaching thousands of systems."
+    },
+    {
+     "title": "Woolworths, NAB, AusPost hack live: Dark new warning for 14 million Aussies",
+     "link": "https://www.news.com.au/finance/woolworths-nab-auspost-hack-live-dark-new-warning-for-14-million-aussies/live-coverage/579dc6641edef8808f20726aa633993d",
+     "source": "news.com.au",
+     "time": "2026-12-09T12:40:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Live coverage of Australian cyberattacks warning 14 million people."
+    },
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+     "source": "BBC World",
+     "time": "2026-12-08T12:18:11.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Pentagon plans to pull Europe troops and halt Ukraine aid if shutdown."
+    },
+    {
+     "title": "Navy aircraft carrier groups report 124 suicide attempts, 14 deaths this year",
+     "link": "https://www.yahoo.com/news/us/articles/navy-aircraft-carrier-groups-report-104155137.html",
+     "source": "Yahoo",
+     "time": "2026-12-09T02:41:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Navy carrier groups report 14 suicides and 124 attempts during the Iran war."
+    },
+    {
+     "title": "These Documents Are Missing From the Epstein Files",
+     "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+     "source": "The New York Times",
+     "time": "2026-12-09T11:03:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 8,
+     "why": "Times analysis finds Epstein files missing FBI interviews and a Trump tip."
+    },
+    {
+     "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-09T21:00:51.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 8,
+     "why": "Trump's cyber director pick bought Oracle shares before a $7bn deal."
+    },
+    {
+     "title": "Home sales fall to lowest level in 16 years",
+     "link": "https://www.washingtonpost.com/business/2026/12/09/home-sales-fall-lowest-level-16-years/",
+     "source": "The Washington Post",
+     "time": "2026-12-09T14:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "Home sales fall to lowest level in 16 years, a hard uncomfortable number."
+    },
+    {
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+     "source": "BBC World",
+     "time": "2026-12-09T21:02:37.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "Fed hikes despite Trump, and signals further rises likely in 2027."
+    },
+    {
+     "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
+     "link": "https://www.msn.com/en-us/news/other/iconic-kingdom-tower-skyscraper-in-saudi-capital-damaged-in-suspected-houthi-attack/ar-AA2j9BvJ",
+     "source": "CNN on MSN",
+     "time": "2026-12-09T02:19:37.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Houthi strike damages Riyadh's Kingdom Tower, injuring 13 people."
+    },
+    {
+     "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+     "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+     "source": "BBC World",
+     "time": "2026-12-09T14:14:29.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Amadeus outage cancels flights across Japan, affecting 14,000 travellers."
+    },
+    {
+     "title": "The Emergency Prep Gear You Want is Probably Out of Stock. Here’s What to Do Now.",
+     "link": "https://www.nytimes.com/wirecutter/advice/emergency-prep-gear-out-of-stock/",
+     "source": "The New York Times",
+     "time": "2026-12-08T16:01:00.000Z",
+     "desk": "anomaly",
+     "tag": "",
+     "score": 7,
+     "why": "Emergency prep gear sold out; time to stock supplies now."
+    },
+    {
+     "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+     "link": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay",
+     "source": "Al Jazeera",
+     "time": "2026-12-09T09:57:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 6,
+     "why": "Paraguay thunderstorm kills 11 and leaves 800,000 without drinking water."
+    },
+    {
+     "title": "Alaska Airlines Flight ‘Struck by Lightning’ Shortly After Takeoff, Forced to Return to Airport for Inspection",
+     "link": "https://people.com/alaska-airlines-flight-turns-around-after-getting-struck-by-lightning-shortly-after-takeoff-12360574",
+     "source": "People",
+     "time": "2026-12-09T10:12:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 6,
+     "why": "Alaska Airlines jet struck by lightning after takeoff, forced back to Seattle."
+    }
+   ]
+  },
+  {
    "at": "2026-12-09T12:52:54.561Z",
    "looked_at": 591,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "huh",
      "score": 7,
      "why": "Fayetteville man's UFO healing story lands in LIFE, draws scrutiny."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-07T18:44:37.437Z",
-   "looked_at": 604,
-   "items": [
-    {
-     "title": "Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
-     "link": "https://www.usnews.com/news/world/articles/2026-12-07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz",
-     "source": "U.S. News & World Report",
-     "time": "2026-12-07T05:07:00.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 9,
-     "why": "Iran says four tankers hit mines in Hormuz, sparking fires"
-    },
-    {
-     "title": "Cyberattacks Force LG Energy Outage, Foil Largest Japan IPO",
-     "link": "https://www.bloomberg.com/news/articles/2026-12-07/cyberattacks-cause-lg-energy-shutdown-derail-biggest-japan-ipo",
-     "source": "Bloomberg",
-     "time": "2026-12-07T02:17:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Cyberattacks force LG Energy to halt global production, derailing huge IPO"
-    },
-    {
-     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-     "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "time": "2026-12-07T17:49:22.000Z",
-     "desk": "money",
-     "tag": "wtf",
-     "score": 9,
-     "why": "Nvidia shares fall as Huang's affair delays financial filing"
-    },
-    {
-     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-     "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-     "source": "CNBC",
-     "time": "2026-12-07T16:36:35.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "China reportedly tested orbital weapon that can intercept missiles"
-    },
-    {
-     "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-     "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-     "source": "CNBC",
-     "time": "2026-12-07T11:01:00.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 8,
-     "why": "November payrolls fell 6,000, surprising jobs miss upends dollar trade"
-    },
-    {
-     "title": "Millions locked out of 401(k) retirement accounts as major provider goes DARK after cyber scare",
-     "link": "https://www.the-sun.com/money/17410742/principal-financial-group-outage-401k-access-denied/",
-     "source": "The US Sun",
-     "time": "2026-12-07T04:57:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Millions locked out of 401(k) accounts after major provider goes dark"
-    },
-    {
-     "title": "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
-     "link": "https://www.msn.com/en-us/news/other/dozens-injured-after-tornado-tears-through-siloam-springs-arkansas-prompting-a-state-of-emergency/ar-AA2iYQUN",
-     "source": "CNN on MSN",
-     "time": "2026-12-07T00:47:14.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Dozens injured as tornado hits Siloam Springs, state of emergency declared"
-    },
-    {
-     "title": "US planned to build a Disclosure Day-style secret alien vault under Las Vegas",
-     "link": "https://www.dailystar.co.uk/news/latest-news/planned-build-disclosure-day-style-37951227",
-     "source": "Daily Star",
-     "time": "2026-12-07T01:01:00.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Report says US planned secret alien-materials vault beneath Las Vegas"
-    },
-    {
-     "title": "Screws hidden in candy given out to children at Christmas parade, sheriff says",
-     "link": "https://nypost.com/2026/12/07/us-news/screws-hidden-in-candy-given-out-to-children-at-christmas-parade-sheriff-says/",
-     "source": "New York Post",
-     "time": "2026-12-07T17:38:24.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Sheriff says screws were hidden in candy bars handed to kids at parade"
-    },
-    {
-     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-     "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World",
-     "time": "2026-12-07T10:49:32.000Z",
-     "desk": "world",
-     "tag": "huh",
-     "score": 7,
-     "why": "US F-16 downed near Hormuz after being targeted by its own side"
-    },
-    {
-     "title": "Canadian Pilot Missing After Pamphlet Drop Over Cuba",
-     "link": "https://www.newsweek.com/canadian-pilot-missing-after-pamphlet-drop-over-cuba-12799476",
-     "source": "Newsweek",
-     "time": "2026-12-07T04:56:00.000Z",
-     "desk": "world",
-     "tag": "wtf",
-     "score": 7,
-     "why": "Canadian pilot missing after leaflet drop over Cuba, with dried mashed potato"
-    },
-    {
-     "title": "Federal Workforce Tumbles 340,000 Under Trump As DC Housing Slows, Dining Demand Stalls",
-     "link": "https://www.zerohedge.com/personal-finance/federal-workforce-tumbles-340000-under-trump-dc-housing-slows-dining-demand-stalls",
-     "source": "ZeroHedge",
-     "time": "2026-12-07T16:25:00.000Z",
-     "desk": "politics",
-     "tag": "",
-     "score": 7,
-     "why": "Federal workforce down 340,000 as DC housing and dining demand slump"
-    },
-    {
-     "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-     "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-     "source": "CNBC",
-     "time": "2026-12-07T18:39:32.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 7,
-     "why": "Fed expected to raise rates on Dec. 9, hitting borrowers"
-    },
-    {
-     "title": "After Delay, CDC Issues National Measles Alert As Holiday Travel Nears",
-     "link": "https://www.usnews.com/news/health-news/articles/2026-12-07/after-delay-cdc-issues-national-measles-alert-as-holiday-travel-nears",
-     "source": "U.S. News & World Report",
-     "time": "2026-12-07T02:55:00.000Z",
-     "desk": "anomaly",
-     "tag": "headline",
-     "score": 7,
-     "why": "US loses measles elimination status; CDC issues alert before holidays"
-    },
-    {
-     "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
-     "link": "https://www.msn.com/en-us/news/other/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2j16k2",
-     "source": "Reuters on MSN",
-     "time": "2026-12-07T02:58:23.000Z",
-     "desk": "tech",
-     "tag": "huh",
-     "score": 7,
-     "why": "NSA weighing sweeping restrictions on AI-powered cryptography work"
     }
    ]
   }
