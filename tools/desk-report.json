@@ -4,9 +4,9 @@
   "unfiled": 2,
   "politics": 5,
   "world": 10,
-  "money": 5,
+  "money": 6,
   "tech": 14,
-  "anomaly": 14
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  @rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the afterm…",
   "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
   "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
   "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November",
@@ -38,8 +39,7 @@
   "/world (words)  @wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [201…",
   "/anomaly (words)  @leadingreport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer di…",
   "/anomaly (account)  @myradarwx: NEW: The Army is planning to detonate 68 barrels (about 9,700 pounds) of degraded lead azide at M…",
-  "/tech (words)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\"",
-  "/tech (words)  @polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour g…"
+  "/tech (words)  @disclosetv: NOW - Reports of \"cybersecurity breach at the CIA.\""
  ],
  "accounts_without_a_desk": [
   {
@@ -173,10 +173,10 @@
    ]
   },
   {
-   "handle": "@theletterxen",
+   "handle": "@rawsalerts",
    "posts": 1,
    "filed_by_words": [
-    "anomaly"
+    "money"
    ]
   },
   {
