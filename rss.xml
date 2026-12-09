@@ -6,7 +6,7 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 09 Dec 2026 14:22:35 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 14:23:13 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
@@ -14,11 +14,20 @@
    <link>https://theblackbrief.com/</link>
   </image>
   <item>
-   <title>dailymail.com</title>
+   <title>cnbc.com</title>
+   <link>https://theblackbrief.com/p/1jq65hc/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1jq65hc/</guid>
+   <pubDate>Wed, 09 Dec 2026 14:23:13 GMT</pubDate>
+   <category>sus</category>
+   <description>&lt;p&gt;cnbc.com&lt;/p&gt;&lt;p&gt;#sus // &lt;a href=&quot;https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1jq65hc/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>Mom-killed-horror-murder-suicide-Orange-County-gym.html</title>
    <link>https://theblackbrief.com/p/i6yi65/</link>
    <guid isPermaLink="true">https://theblackbrief.com/p/i6yi65/</guid>
    <pubDate>Wed, 09 Dec 2026 14:22:35 GMT</pubDate>
-   <description>&lt;p&gt;dailymail.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.dailymail.com/news/article-16356193/war-russia-2028-estonia-warns-british-troops-dig-trenches.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/i6yi65/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+   <category>anomaly</category>
+   <description>&lt;p&gt;Mom-killed-horror-murder-suicide-Orange-County-gym.html&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.dailymail.com/news/article-16356193/war-russia-2028-estonia-warns-british-troops-dig-trenches.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/i6yi65/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
    <title>US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosion at Russian nuclear research centre</title>
@@ -411,14 +420,6 @@
    <pubDate>Mon, 16 Nov 2026 19:54:14 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;@Kalshi: JUST IN: FCC nationwide emergency alert test begins at 2:20 p.m. ET tomorrow&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/Kalshi/status/2122238246943895686?a=rAax0NRFFAjBcwiaOE0&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/u7qhxa/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Polymarket: JUST IN: UK lawmakers propose paid time off for workers to train for war, cyberattacks, &amp; other national emergencies.</title>
-   <link>https://theblackbrief.com/p/43iqey/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/43iqey/</guid>
-   <pubDate>Mon, 16 Nov 2026 19:53:47 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;@Polymarket: JUST IN: UK lawmakers propose paid time off for workers to train for war, cyberattacks, &amp;amp; other national emergencies.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/Polymarket/status/2122380648061284792?a=N_LDBwMUZWKZ90wacgU&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/43iqey/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
