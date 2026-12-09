@@ -28,7 +28,7 @@ const FONTS = path.join(__dirname, 'fonts');
 const W = 1200, H = 630;
 
 // desk colours, dark mode (as in index.html)
-const DESK_COLOUR = { world: '#c8f060', politics: '#a08bff', money: '#79d4e6', tech: '#5f8dff', anomaly: '#d28cff' };
+const DESK_COLOUR = { world: '#d8f05a', politics: '#a58cff', money: '#79d4e6', tech: '#4fa8ff', anomaly: '#ff7ae0' };
 const RED = '#cc2222', URGENT = '#ff3333', AMBER = '#ffaa00';
 
 // KICKER: same rule as wireSplit() in index.html
