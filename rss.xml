@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 17:31:46 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 01:44:33 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.</title>
+   <link>https://theblackbrief.com/p/vfe6x9/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/vfe6x9/</guid>
+   <pubDate>Wed, 09 Dec 2026 01:44:33 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/rawsalerts/status/2130477742051426465?a=UYcCimv_v6_3SxCvxz0&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/vfe6x9/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.</title>
    <link>https://theblackbrief.com/p/s8la28/</link>
@@ -404,14 +412,6 @@
    <category>anomaly</category>
    <category>huh</category>
    <description>&lt;p&gt;@disclosetv: NOW - DHS Secretary says Americans should &amp;quot;absolutely not&amp;quot; stockpile food and water or worry about power systems going down.&lt;/p&gt;&lt;p&gt;/anomaly // #huh // &lt;a href=&quot;https://x.com/disclosetv/status/2122020251927764993?a=m6T_CFnnsiFFPPUS0gc&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/gfzvr7/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@TheLetterxen: BREAKING: Dallas Love Field Airport in Texas has suspended flight operations following a reported potential bomb threat, while a separate aviati…</title>
-   <link>https://theblackbrief.com/p/3s4tr2/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/3s4tr2/</guid>
-   <pubDate>Sun, 15 Nov 2026 04:32:22 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;@TheLetterxen: BREAKING: Dallas Love Field Airport in Texas has suspended flight operations following a reported potential bomb threat, while a separate aviation incident has been reported at Miami International Airport. A UPS Boeing 767 has reportedly collided with a Copa Airlines Boeing 737…&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/TheLetterxen/status/2121800554154205590?a=L9UkULBeOnGjf8EeeoQ&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/3s4tr2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
