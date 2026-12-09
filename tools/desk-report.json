@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 2,
   "politics": 5,
-  "world": 10,
+  "world": 11,
   "money": 7,
   "tech": 14,
-  "anomaly": 12
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
   "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
   "/anomaly (words)  Mom-killed-horror-murder-suicide-Orange-County-gym.html",
   "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…",
@@ -38,19 +39,9 @@
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
   "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
   "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…",
-  "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…",
-  "unfiled (-)  @Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, w…"
+  "/anomaly (words)  @leadingreport: Declassified documents reveal that the CIA hid potential cure for cancer, according to Daily…"
  ],
  "accounts_without_a_desk": [
-  {
-   "handle": "@disclosetv",
-   "posts": 6,
-   "filed_by_words": [
-    "tech",
-    "politics",
-    "anomaly"
-   ]
-  },
   {
    "handle": "@polymarket",
    "posts": 6,
@@ -58,6 +49,14 @@
     "world",
     "tech",
     "money"
+   ]
+  },
+  {
+   "handle": "@disclosetv",
+   "posts": 5,
+   "filed_by_words": [
+    "tech",
+    "politics"
    ]
   },
   {
