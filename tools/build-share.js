@@ -287,10 +287,15 @@ function shortlistTitle(url) {
 const JUNK_WHOLE = /^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
 // start of a title: wording only a bot-check or error page uses
 const JUNK_START = /^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
+// FILE-NAME TITLES (Dec 2026): a lookup sometimes hands back a web address
+// or a page's file name ("Mom-killed-horror-murder-suicide-Orange-County-gym.html",
+// from a different Daily Mail story) instead of a headline. A real headline
+// has spaces, so one long word made of dashes, or ending in .html, is thrown away.
+const JUNK_FILE = /^(https?:\/\/\S+|\S+\.(s?html?|php|aspx?|jsp)|\S*[a-z0-9][-_]\S*[-_]\S*[-_]\S*)$/i;
 function isJunkTitle(t) {
   const s = String(t || '').replace(/\s+/g, ' ').trim();
   const head = s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/, '');
-  return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, ''));
+  return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, '')) || JUNK_FILE.test(s);
 }
 
 async function pageTitle(url) {
@@ -335,10 +340,15 @@ async function lookup(post) {
     //   1. the shortlist, which already knows the title of every story it
     //      suggested (shortlist/data.json, written by tools/find-content.js)
     //   2. the article page itself (its og:title or <title>)
+    // The shortlist goes first (Dec 2026): its title comes straight from the
+    // news site's own feed, while microlink has been seen to answer with
+    // another story's title.
+    const listed = shortlistTitle(post.url);
+    if (listed && !isJunkTitle(listed)) return { title: listed };
     const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
     const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
     if (t && !isJunkTitle(t)) return { title: t };
-    const other = shortlistTitle(post.url) || await pageTitle(post.url);
+    const other = await pageTitle(post.url);
     if (other) return { title: other };
     return j; // null (try again next run), { gone } or an empty answer
   }
