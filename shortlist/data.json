@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T12:52:54.561Z",
+   "looked_at": 591,
+   "items": [
+    {
+     "title": "US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosion at Russian nuclear research centre",
+     "link": "https://www.dailymail.com/news/article-16356341/US-nuke-sniffer-plane-scrambled-Arctic-days-arriving-Britain-following-mystery-explosion-Russian-nuclear-research-centre.html",
+     "source": "Daily Mail",
+     "time": "2026-12-09T11:05:01.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 9,
+     "why": "US nuke-sniffer jet scrambled to Arctic after Russian nuclear site blast"
+    },
+    {
+     "title": "House Intelligence Committee report slams CIA over Havana Syndrome",
+     "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4822339/house-intelligence-committee-report-slams-cia-havana-syndrome/",
+     "source": "Washington Examiner",
+     "time": "2026-12-08T08:00:00.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 9,
+     "why": "Declassified House report accuses CIA of covering up Havana Syndrome"
+    },
+    {
+     "title": "War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British troops arrive to dig miles of trenches",
+     "link": "https://www.dailymail.com/news/article-16356193/war-russia-2028-estonia-warns-british-troops-dig-trenches.html",
+     "source": "Daily Mail",
+     "time": "2026-12-09T12:40:52.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "Estonia warns of Russian war by 2028 as British trenches go in"
+    },
+    {
+     "title": "Nasa probe detects a mysterious structure at the edge of the solar system - and scientists cannot fully explain what it is",
+     "link": "https://www.dailymail.com/sciencetech/article-16356111/Nasa-probe-mysterious-structure-edge-solar.html",
+     "source": "Daily Mail",
+     "time": "2026-12-09T11:15:42.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "NASA probe finds mysterious structure scientists cannot explain"
+    },
+    {
+     "title": "The New JFK Files Reveal a Chilling Secret About the CIA’s Knowledge of Lee Harvey Oswald",
+     "link": "https://www.popularmechanics.com/science/a74577395/jfk-cia-secret-files/",
+     "source": "Popular Mechanics",
+     "time": "2026-12-08T06:31:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 8,
+     "why": "Declassified JFK files raise questions about CIA knowledge of Oswald"
+    },
+    {
+     "title": "Report of explosion in Londonderry amid series of security alerts in the city",
+     "link": "https://www.shropshirestar.com/uk-news/report-of-explosion-in-londonderry-amid-series-of-security-alerts-in-the-city-9494868",
+     "source": "Shropshire Star",
+     "time": "2026-12-09T04:35:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Londonderry explosion and series of security alerts, homes evacuated"
+    },
+    {
+     "title": "44-year-old dad drives truck into Texas elementary school, claiming he was trying to expose an underground strip club",
+     "link": "https://www.msn.com/en-ca/news/other/44-year-old-dad-drives-truck-into-texas-elementary-school-claiming-he-was-trying-to-expose-an-underground-strip-club/ar-AA2jcgLv",
+     "source": "People on MSN",
+     "time": "2026-12-09T04:08:04.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Man drives truck into Texas elementary school over alleged strip club"
+    },
+    {
+     "title": "Online orders refunded as Woolworths cyberattack forces it offline for second day",
+     "link": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+     "source": "ABC (Australian Broadcasting Corporation)",
+     "time": "2026-12-08T09:10:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Australia's biggest grocer offline for second day after cyberattack"
+    },
+    {
+     "title": "Cyberattacks Hit Several Munich Re Group Companies",
+     "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+     "source": "SecurityWeek",
+     "time": "2026-12-09T02:54:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Munich Re forces worldwide internet shutdown after cyberattacks on group firms"
+    },
+    {
+     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+     "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+     "source": "CNBC",
+     "time": "2026-12-08T15:16:12.000Z",
+     "desk": "money",
+     "tag": "sus",
+     "score": 8,
+     "why": "Trump faced up to $104M Nvidia-linked stock losses before Huang reinstatement"
+    },
+    {
+     "title": "India quarantines over 400 people after Nipah outbreak deaths",
+     "link": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-09T08:35:14.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "India quarantines 400 people after Nipah deaths, testing scaled up"
+    },
+    {
+     "title": "Texas Workforce Commission systems remain offline following account takeover reports",
+     "link": "https://www.scworld.com/brief/texas-workforce-commission-systems-remain-offline-following-account-takeover-reports",
+     "source": "SC Media",
+     "time": "2026-12-08T17:30:00.000Z",
+     "desk": "tech",
+     "tag": "sus",
+     "score": 7,
+     "why": "Texas Workforce Commission systems offline after account takeover reports"
+    },
+    {
+     "title": "'Whack-A-Mole With No End': CENTCOM Ordered To Draft 'Victory' Plans 10 Months Into Iran War",
+     "link": "https://www.zerohedge.com/geopolitical/whack-mole-has-no-end-centcom-ordered-draft-victory-plans-10-months-iran-war",
+     "source": "ZeroHedge",
+     "time": "2026-12-09T00:40:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "CENTCOM ordered to draft victory plans ten months into Iran war"
+    },
+    {
+     "title": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands",
+     "link": "https://www.zerohedge.com/geopolitical/77-french-say-state-cant-protect-them-and-are-taking-matters-their-own-hands",
+     "source": "ZeroHedge",
+     "time": "2026-12-09T07:00:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "77% of French say state cannot protect them, taking matters themselves"
+    },
+    {
+     "title": "Home Prices Fall at Fastest Rate in Years: Why Buyers Are Still Paying More",
+     "link": "https://www.newsweek.com/home-prices-fall-at-fastest-rate-in-years-why-buyers-are-still-paying-more-12803495",
+     "source": "Newsweek",
+     "time": "2026-12-08T07:36:00.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 6,
+     "why": "Home prices falling at fastest rate in years, buyers still overpaying"
+    }
+   ]
+  },
+  {
    "at": "2026-12-08T23:06:28.357Z",
    "looked_at": 618,
    "items": [
