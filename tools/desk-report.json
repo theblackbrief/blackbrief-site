@@ -4,8 +4,8 @@
   "unfiled": 2,
   "politics": 6,
   "world": 12,
-  "money": 7,
-  "tech": 13,
+  "money": 6,
+  "tech": 14,
   "anomaly": 10
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
   "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
   "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
@@ -38,8 +39,7 @@
   "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
   "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
-  "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…",
-  "/politics (words)  @nypost: Immigrant households raked in $264B in taxpayer-funded welfare, study finds - 76% more than US-born…"
+  "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…"
  ],
  "accounts_without_a_desk": [
   {
@@ -177,13 +177,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@watcherguru",
-   "posts": 1,
-   "filed_by_words": [
-    "money"
    ]
   },
   {
