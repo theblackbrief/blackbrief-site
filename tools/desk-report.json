@@ -4,8 +4,8 @@
   "unfiled": 2,
   "politics": 6,
   "world": 13,
-  "money": 6,
-  "tech": 13,
+  "money": 7,
+  "tech": 12,
   "anomaly": 10
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  Fallout after Fed raises interest rates, defying Trump",
   "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
   "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
@@ -38,8 +39,7 @@
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
   "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-  "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
-  "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…"
+  "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz"
  ],
  "accounts_without_a_desk": [
   {
@@ -126,13 +126,6 @@
    "posts": 1,
    "filed_by_words": [
     "anomaly"
-   ]
-  },
-  {
-   "handle": "@fbidallas",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {
