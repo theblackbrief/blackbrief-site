@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack",
   "/money (words)  Fallout after Fed raises interest rates, defying Trump",
   "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
   "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
@@ -38,25 +39,24 @@
   "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
-  "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-  "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz"
+  "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says"
  ],
  "accounts_without_a_desk": [
-  {
-   "handle": "@polymarket",
-   "posts": 6,
-   "filed_by_words": [
-    "world",
-    "tech",
-    "money"
-   ]
-  },
   {
    "handle": "@disclosetv",
    "posts": 5,
    "filed_by_words": [
     "tech",
     "politics"
+   ]
+  },
+  {
+   "handle": "@polymarket",
+   "posts": 5,
+   "filed_by_words": [
+    "world",
+    "tech",
+    "money"
    ]
   },
   {
