@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  @9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy",
   "/tech (words)  Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack",
   "/money (words)  Fallout after Fed raises interest rates, defying Trump",
   "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
@@ -38,8 +39,7 @@
   "/anomaly (words)  What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout p…",
   "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
   "/world (words)  @polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global pay…",
-  "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
-  "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says"
+  "/world (words)  US fighter jet downed near Hormuz was friendly fire incident"
  ],
  "accounts_without_a_desk": [
   {
@@ -82,7 +82,7 @@
    ]
   },
   {
-   "handle": "@aaronp613",
+   "handle": "@9to5mac",
    "posts": 1,
    "filed_by_words": [
     "tech"
