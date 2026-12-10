@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 2,
   "politics": 6,
-  "world": 12,
+  "world": 13,
   "money": 6,
-  "tech": 14,
+  "tech": 13,
   "anomaly": 10
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
   "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
   "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
@@ -38,8 +39,7 @@
   "/world (words)  US fighter jet downed near Hormuz was friendly fire incident",
   "/world (words)  China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
   "/world (words)  Iran Says Four Oil Tankers Hit Mines, Caught Fire in Strait of Hormuz",
-  "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…",
-  "/politics (words)  @disclosetv: JUST IN - FBI warns \"threat actors\" have weaponized Super Intelligence (SI) to conduct largely a…"
+  "/world (words)  @afpost: Foreign-born workers gained 903,000 jobs over the past year as native-born Americans lost 976,000. N…"
  ],
  "accounts_without_a_desk": [
   {
@@ -57,13 +57,6 @@
    "filed_by_words": [
     "tech",
     "politics"
-   ]
-  },
-  {
-   "handle": "@breaking911",
-   "posts": 2,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {
@@ -115,6 +108,11 @@
    "filed_by_words": [
     "politics"
    ]
+  },
+  {
+   "handle": "@breaking911",
+   "posts": 1,
+   "filed_by_words": []
   },
   {
    "handle": "@breannamorello",
