@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-10T12:52:52.835Z",
+   "looked_at": 591,
+   "items": [
+    {
+     "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "link": "https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
+     "source": "Yahoo",
+     "time": "2026-12-09T17:00:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "AI attacks hit unemployment systems in 17 states; several portals offline."
+    },
+    {
+     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+     "source": "BBC World",
+     "time": "2026-12-09T10:33:42.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 9,
+     "why": "Houthi projectile hits Riyadh's Kingdom Tower, injuring at least 13."
+    },
+    {
+     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+     "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+     "source": "BBC World",
+     "time": "2026-12-10T11:25:53.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Changi Airport hack exposes data of 1.7 million passengers."
+    },
+    {
+     "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
+     "link": "https://www.yahoo.com/news/world/articles/australia-warns-era-cyberattacks-11-063913567.html",
+     "source": "Yahoo",
+     "time": "2026-12-09T16:00:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Australia warns of new cyberattack era; Woolworths site still down."
+    },
+    {
+     "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+     "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
+     "source": "BBC World",
+     "time": "2026-12-10T11:18:16.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Nairobi warns of Day Zero water shortage by April 2027."
+    },
+    {
+     "title": "Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
+     "link": "https://www.zerohedge.com/energy/germany-urges-customers-cut-back-power-amid-grid-stress",
+     "source": "ZeroHedge",
+     "time": "2026-12-10T12:35:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Germany urges power cuts as grid shows strain."
+    },
+    {
+     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+     "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+     "source": "CNBC",
+     "time": "2026-12-10T07:55:47.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Nipah virus kills five in India; nearly 700 quarantined."
+    },
+    {
+     "title": "EU to sanction Iran over supermarket fridge attacks",
+     "link": "https://www.politico.eu/article/eu-sanctions-iran-over-supermarket-fridge-attacks/",
+     "source": "Politico Europe",
+     "time": "2026-12-09T08:15:00.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 8,
+     "why": "EU sanctions Iran over supermarket fridge hacks; the story is absurd."
+    },
+    {
+     "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+     "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
+     "source": "BBC World",
+     "time": "2026-12-10T10:18:59.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Ecuadorean gang allegedly fed bodies to crocodiles; grim and bizarre."
+    },
+    {
+     "title": "Largest great white shark ever recorded in the Atlantic suddenly appears off US East Coast",
+     "link": "https://www.dailymail.com/sciencetech/article-16357897/white-shark-north-carolina-magnus-ocearch.html",
+     "source": "Daily Mail",
+     "time": "2026-12-10T10:20:24.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 7,
+     "why": "Record 16-foot great white shark named Magnus appears off East Coast."
+    },
+    {
+     "title": "Fallout after Fed raises interest rates, defying Trump",
+     "link": "https://abcnews.com/video/138811796/",
+     "source": "ABC News",
+     "time": "2026-12-09T16:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "Fed hikes rates defying Trump; fallout and inflation worries."
+    },
+    {
+     "title": "Principal outage: What to know as some customers can't access funds",
+     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "source": "CNBC",
+     "time": "2026-12-09T22:06:30.000Z",
+     "desk": "money",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Principal Financial outage leaves customers locked out of funds."
+    },
+    {
+     "title": "Labour Party investigating potential hack of members' details",
+     "link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?amp;at_campaign=rss",
+     "source": "BBC",
+     "time": "2026-12-09T12:25:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Labour Party investigates potential hack of members' personal details."
+    },
+    {
+     "title": "Harvard University bomb threat: Lamont Library on its Cambridge campus evacuated",
+     "link": "https://www.hindustantimes.com/world-news/us-news/harvard-university-bomb-threat-lamont-library-on-its-cambridge-campus-evacuated-101796844695033.html",
+     "source": "Hindustan Times",
+     "time": "2026-12-09T16:01:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Harvard's Lamont Library evacuated after bomb threat alert."
+    },
+    {
+     "title": "Russian attack against western Ukraine's Ternopil damages critical infrastructure, causing blackout",
+     "link": "https://www.yahoo.com/news/world/articles/russian-attack-against-western-ukraines-034001896.html",
+     "source": "Yahoo",
+     "time": "2026-12-09T16:00:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Russian strike on Ternopil knocks out power and water overnight."
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T11:22:35.442Z",
    "looked_at": 606,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "",
      "score": 6,
      "why": "Texas Workforce Commission offline for days amid account hijack reports."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-08T14:56:23.636Z",
-   "looked_at": 594,
-   "items": [
-    {
-     "title": "Woolworths online shopping is shut down across Australia after 'further cybersecurity incident'",
-     "link": "https://www.dailymail.com/news/article-16352969/Woolworths-hit-cyber-security-incident-online-store-app-down.html",
-     "source": "Daily Mail",
-     "time": "2026-12-07T22:00:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Woolworths shuts online store after second cyber incident; fits systems-failing theme."
-    },
-    {
-     "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
-     "link": "https://therecord.media/munich-re-cyber-insurance-offline",
-     "source": "The Record from Recorded Future News",
-     "time": "2026-12-08T06:40:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Cyber insurer Munich Re offline worldwide after attacks; an uncomfortable irony."
-    },
-    {
-     "title": "US Cold War tests exposed civilians in the New York subway",
-     "link": "https://www.msn.com/en-us/news/other/us-cold-war-tests-exposed-civilians-in-the-new-york-subway/vi-AA2cbL3j",
-     "source": "The Cold War on MSN",
-     "time": "2026-12-08T06:25:06.000Z",
-     "desk": "anomaly",
-     "tag": "sus",
-     "score": 8,
-     "why": "Declassified records show Cold War tests exposed New York subway civilians."
-    },
-    {
-     "title": "U.S. loses Measles elimination status as cases increase",
-     "link": "https://www.yahoo.com/news/videos/u-loses-measles-elimination-status-135300981.html",
-     "source": "Yahoo",
-     "time": "2026-12-08T05:53:00.000Z",
-     "desk": "anomaly",
-     "tag": "headline",
-     "score": 8,
-     "why": "US loses measles elimination status; most cases in 35 years."
-    },
-    {
-     "title": "Nestlé Cyberattack Probe Latest in Growing List of Corporate Breaches",
-     "link": "https://www.newsweek.com/nestle-cyberattack-probe-latest-in-growing-list-of-corporate-breaches-12802480",
-     "source": "Newsweek",
-     "time": "2026-12-07T18:13:00.000Z",
-     "desk": "tech",
-     "tag": "",
-     "score": 7,
-     "why": "Nestlé probes attack after $80M ransomware demand; corporate breaches mounting."
-    },
-    {
-     "title": "Flight Delays, Power Outage Map: States Hit Hardest By Northeast Windstorm",
-     "link": "https://www.newsweek.com/flight-delays-power-outage-map-states-hit-hardest-by-northeast-windstorm-12802184",
-     "source": "Newsweek",
-     "time": "2026-12-07T15:50:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Nearly 178,000 without power across seven states after windstorm; blackout danger."
-    },
-    {
-     "title": "Russia Bans Power Grid Data As Ukrainian Drones Close In",
-     "link": "https://www.zerohedge.com/geopolitical/russia-bans-power-grid-data-ukrainian-drones-close",
-     "source": "ZeroHedge",
-     "time": "2026-12-08T13:35:00.000Z",
-     "desk": "world",
-     "tag": "huh",
-     "score": 7,
-     "why": "Russia bans power grid data as Ukrainian drones close in; suspicious secrecy."
-    },
-    {
-     "title": "Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
-     "link": "https://www.yahoo.com/news/politics/articles/justice-department-plane-takes-mystery-124417767.html",
-     "source": "Yahoo",
-     "time": "2026-12-08T04:44:00.000Z",
-     "desk": "politics",
-     "tag": "sus",
-     "score": 7,
-     "why": "Justice Department plane makes unexplained Moscow trip, second in three days."
-    },
-    {
-     "title": "Blinded by nerve agent: Britain’s chemical weapons cover-up",
-     "link": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
-     "source": "declassifieduk.org",
-     "time": "2026-12-08T04:00:00.000Z",
-     "desk": "world",
-     "tag": "sus",
-     "score": 7,
-     "why": "Britain's chemical weapons testing cover-up; veterans blinded, truth withheld."
-    },
-    {
-     "title": "Kim Jong-un launches app to crowdfund new warships",
-     "link": "https://www.yahoo.com/news/world/articles/kim-jong-un-launches-app-112719240.html",
-     "source": "Yahoo",
-     "time": "2026-12-08T03:27:00.000Z",
-     "desk": "world",
-     "tag": "wtf",
-     "score": 7,
-     "why": "Kim Jong-un asks starving citizens to crowdfund warships through an app."
-    },
-    {
-     "title": "Supreme Court will consider deportations of people to countries other than their own",
-     "link": "https://www.denverpost.com/2026/12/08/supreme-court-third-country-deportations/",
-     "source": "The Denver Post",
-     "time": "2026-12-07T21:44:00.000Z",
-     "desk": "politics",
-     "tag": "headline",
-     "score": 7,
-     "why": "Supreme Court weighs third-country deportations; about 30,000 already sent away."
-    },
-    {
-     "title": "Total bankruptcy filings in United States jump 8% year over year in November",
-     "link": "https://www.baltimoresun.com/2026/12/08/total-bankruptcy-filings-in-united-states-jump-8-year-over-year-in-november/",
-     "source": "The Baltimore Sun",
-     "time": "2026-12-08T04:55:00.000Z",
-     "desk": "money",
-     "tag": "",
-     "score": 7,
-     "why": "Total US bankruptcy filings jump 8% year over year in November."
-    },
-    {
-     "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-     "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-     "source": "CNBC",
-     "time": "2026-12-08T04:48:03.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 6,
-     "why": "SpiceJet flights grounded after auditor quits amid Iran war fallout."
-    },
-    {
-     "title": "Water main break creates sinkhole in Diamond Bar; boil water notice issued",
-     "link": "https://www.yahoo.com/news/weather-news/articles/water-main-break-creates-sinkhole-131736021.html",
-     "source": "Yahoo",
-     "time": "2026-12-08T05:17:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 6,
-     "why": "Sinkhole from water main break triggers boil water notice in Diamond Bar."
-    },
-    {
-     "title": "Blackout Hits Ecuador’s Largest City",
-     "link": "https://www.riotimesonline.com/guayaquil-blackout-ecuador-largest-city/",
-     "source": "The Rio Times",
-     "time": "2026-12-08T06:24:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 6,
-     "why": "Network fault blacks out Ecuador's largest city; power only slowly returning."
     }
    ]
   }
