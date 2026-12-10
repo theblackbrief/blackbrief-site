@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 10 Dec 2026 14:09:03 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 14:09:33 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack</title>
+   <link>https://theblackbrief.com/p/1hsm7yy/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1hsm7yy/</guid>
+   <pubDate>Thu, 10 Dec 2026 14:09:33 GMT</pubDate>
+   <category>tech</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.mirror.co.uk/news/world-news/cyberattack-woolwoorths-hack-advice-cash-37962192&quot;&gt;read on mirror.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1hsm7yy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Fallout after Fed raises interest rates, defying Trump</title>
    <link>https://theblackbrief.com/p/89ucwq/</link>
@@ -406,14 +415,6 @@
    <pubDate>Tue, 17 Nov 2026 19:05:44 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;@aaronp613: Apple employees are sharing on Reddit that Apple corporate offices are all offline as well This outage is massive&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/aaronp613/status/2122758908800540997?a=8QJC6QQNymZhJSZ8ETw&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/fcmjwz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.</title>
-   <link>https://theblackbrief.com/p/1unb79o/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1unb79o/</guid>
-   <pubDate>Tue, 17 Nov 2026 19:02:35 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;@Polymarket: BREAKING: Norway’s energy giant Equinor detects major ongoing cyberattack.&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/Polymarket/status/2122756145043394941?a=ohMN40uVvJ76DDZvhw4&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1unb79o/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
