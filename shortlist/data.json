@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T12:52:47.608Z",
+   "looked_at": 616,
+   "items": [
+    {
+     "title": "Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
+     "link": "https://www.yahoo.com/news/world/articles/ebola-outbreak-congo-tops-13-124048597.html",
+     "source": "Yahoo",
+     "time": "2026-12-11T04:40:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 9,
+     "why": "Ebola outbreak passing 13,000 confirmed cases is a hard, alarming number."
+    },
+    {
+     "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+     "source": "BBC World",
+     "time": "2026-12-11T12:37:28.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "Car bomb kills Ukrainian general in central Kyiv, classed as terrorism."
+    },
+    {
+     "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+     "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+     "source": "BleepingComputer",
+     "time": "2026-12-11T07:04:46.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 9,
+     "why": "Hackers reportedly breached US Cyber Command, targeting the Pentagon."
+    },
+    {
+     "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+     "link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+     "source": "The Record",
+     "time": "2026-12-11T00:00:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Czech cyberattack suspends passports and ID services nationwide."
+    },
+    {
+     "title": "Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
+     "link": "https://www.yahoo.com/news/us/articles/malware-used-iran-hack-u-150532280.html",
+     "source": "Yahoo",
+     "time": "2026-12-10T07:06:00.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Iranian malware hit 300+ US water utilities, likely AI-written."
+    },
+    {
+     "title": "RBNZ urges New Zealanders to have second bank account amid cyber disruption risks",
+     "link": "https://www.channelnewsasia.com/business/rbnz-urges-new-zealanders-have-second-bank-account-amid-cyber-disruption-risks-6709051",
+     "source": "CNA",
+     "time": "2026-12-10T23:31:00.000Z",
+     "desk": "money",
+     "tag": "urgent",
+     "score": 8,
+     "why": "NZ central bank tells citizens to open a second bank account."
+    },
+    {
+     "title": "A GOP Senator Has a Bomb Decorated as a Christmas Tree in His Senate Office",
+     "link": "https://truthout.org/articles/a-gop-senator-has-a-bomb-decorated-as-a-christmas-tree-in-his-senate-office/",
+     "source": "Truthout",
+     "time": "2026-12-10T14:47:00.000Z",
+     "desk": "politics",
+     "tag": "wtf",
+     "score": 8,
+     "why": "GOP senator displays a bomb decorated as a Christmas tree."
+    },
+    {
+     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+     "source": "BBC World",
+     "time": "2026-12-11T04:17:38.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 8,
+     "why": "Maldives declares national disaster as first cyclone there in 148 years hits."
+    },
+    {
+     "title": "Declassified 1964 FBI and Project Blue Book files document an egg shaped craft leaving scorched marks in New Mexico",
+     "link": "https://www.msn.com/en-us/lifestyle/other/declassified-1964-fbi-and-project-blue-book-files-document-an-egg-shaped-craft-leaving-scorched-marks-in-new-mexico/vi-AA2jlNu8",
+     "source": "The Unseen Realm on MSN",
+     "time": "2026-12-11T03:24:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Declassified 1964 Blue Book files describe an egg-shaped craft in New Mexico."
+    },
+    {
+     "title": "FAA concern sheet reportedly drew approximately 15 responses",
+     "link": "https://www.msn.com/en-us/news/other/faa-concern-sheet-reportedly-drew-approximately-15-responses/ar-AA2jllZF",
+     "source": "Aerospace and Mechanical Insider on MSN",
+     "time": "2026-12-11T03:52:11.000Z",
+     "desk": "tech",
+     "tag": "huh",
+     "score": 7,
+     "why": "FAA probes unexpected aircraft power losses, a systems-failure story."
+    },
+    {
+     "title": "Demonic HOA raises monthly rate 1,900 percent to fund legal dispute against its own homeowners... with $30,000 annual bill forcing residents to the edge of catastrophe",
+     "link": "https://www.dailymail.com/news/article-16361003/HOA-raises-monthly-fund-legal-dispute-bill-forcing-residents.html",
+     "source": "Daily Mail",
+     "time": "2026-12-11T05:05:38.000Z",
+     "desk": "money",
+     "tag": "lol",
+     "score": 7,
+     "why": "HOA hikes monthly rate 1,900 percent to fund legal fight with homeowners."
+    },
+    {
+     "title": "Nevada files tie Cuphead and Mugman to portal experiments",
+     "link": "https://www.msn.com/en-us/news/other/nevada-files-tie-cuphead-and-mugman-to-portal-experiments/vi-AA2j8s13",
+     "source": "mashed on MSN",
+     "time": "2026-12-11T03:41:46.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 7,
+     "why": "Declassified Nevada files absurdly link Cuphead to secret portal experiments."
+    },
+    {
+     "title": "Milton Friedman's Warning Arrives: Report Says Bhutanese Migrant Welfare Dependency At 81% In Pennsylvania Town",
+     "link": "https://www.zerohedge.com/political/milton-friedmans-warning-arrives-report-says-bhutanese-migrant-welfare-dependency-81",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T01:50:00.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 7,
+     "why": "Report says 81% of a Pennsylvania town's Bhutanese migrants depend on welfare."
+    },
+    {
+     "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+     "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+     "source": "The New York Times",
+     "time": "2026-12-10T08:58:00.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 7,
+     "why": "Black Sea drone strikes have killed 40 civilians, testing NATO and shipping."
+    },
+    {
+     "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+     "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+     "source": "CNBC",
+     "time": "2026-12-11T12:03:29.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "$107 billion in private credit loans due in 2027 as rates climb."
+    }
+   ]
+  },
+  {
    "at": "2026-12-11T04:34:50.175Z",
    "looked_at": 610,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "lol",
      "score": 6,
      "why": "North Korea crowdfunds warship construction through a state-TV donation app."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-09T22:36:31.064Z",
-   "looked_at": 572,
-   "items": [
-    {
-     "title": "Insurance giant Munich Re faces disruptive attack, shuts down all internet-facing systems, impacting up to 35 million customers",
-     "link": "https://www.yahoo.com/news/world/articles/insurance-giant-munich-faces-disruptive-200000222.html",
-     "source": "Yahoo",
-     "time": "2026-12-09T12:01:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Reinsurer shut all internet-facing systems, potentially hitting 35 million customers."
-    },
-    {
-     "title": "Declassified 1978 Australian aviation tapes capture pilot Frederick Valentich describing a metallic craft before vanishing",
-     "link": "https://www.msn.com/en-us/news/other/declassified-1978-australian-aviation-tapes-capture-pilot-frederick-valentich-describing-a-metallic-craft-before-vanishing/vi-AA2jdbvU",
-     "source": "The Unseen Realm on MSN",
-     "time": "2026-12-09T11:24:00.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 9,
-     "why": "Declassified 1978 tapes of pilot describing a metallic craft before vanishing."
-    },
-    {
-     "title": "Hacks on water facilities more widespread than previously thought, new research finds",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
-     "source": "NPR",
-     "time": "2026-12-09T13:00:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Water facility hacks far wider than thought, reaching thousands of systems."
-    },
-    {
-     "title": "Woolworths, NAB, AusPost hack live: Dark new warning for 14 million Aussies",
-     "link": "https://www.news.com.au/finance/woolworths-nab-auspost-hack-live-dark-new-warning-for-14-million-aussies/live-coverage/579dc6641edef8808f20726aa633993d",
-     "source": "news.com.au",
-     "time": "2026-12-09T12:40:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Live coverage of Australian cyberattacks warning 14 million people."
-    },
-    {
-     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-     "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-     "source": "BBC World",
-     "time": "2026-12-08T12:18:11.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Pentagon plans to pull Europe troops and halt Ukraine aid if shutdown."
-    },
-    {
-     "title": "Navy aircraft carrier groups report 124 suicide attempts, 14 deaths this year",
-     "link": "https://www.yahoo.com/news/us/articles/navy-aircraft-carrier-groups-report-104155137.html",
-     "source": "Yahoo",
-     "time": "2026-12-09T02:41:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Navy carrier groups report 14 suicides and 124 attempts during the Iran war."
-    },
-    {
-     "title": "These Documents Are Missing From the Epstein Files",
-     "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-     "source": "The New York Times",
-     "time": "2026-12-09T11:03:00.000Z",
-     "desk": "politics",
-     "tag": "sus",
-     "score": 8,
-     "why": "Times analysis finds Epstein files missing FBI interviews and a Trump tip."
-    },
-    {
-     "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-     "source": "Al Jazeera",
-     "time": "2026-12-09T21:00:51.000Z",
-     "desk": "politics",
-     "tag": "sus",
-     "score": 8,
-     "why": "Trump's cyber director pick bought Oracle shares before a $7bn deal."
-    },
-    {
-     "title": "Home sales fall to lowest level in 16 years",
-     "link": "https://www.washingtonpost.com/business/2026/12/09/home-sales-fall-lowest-level-16-years/",
-     "source": "The Washington Post",
-     "time": "2026-12-09T14:00:00.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 8,
-     "why": "Home sales fall to lowest level in 16 years, a hard uncomfortable number."
-    },
-    {
-     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-     "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
-     "source": "BBC World",
-     "time": "2026-12-09T21:02:37.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 7,
-     "why": "Fed hikes despite Trump, and signals further rises likely in 2027."
-    },
-    {
-     "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
-     "link": "https://www.msn.com/en-us/news/other/iconic-kingdom-tower-skyscraper-in-saudi-capital-damaged-in-suspected-houthi-attack/ar-AA2j9BvJ",
-     "source": "CNN on MSN",
-     "time": "2026-12-09T02:19:37.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Houthi strike damages Riyadh's Kingdom Tower, injuring 13 people."
-    },
-    {
-     "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-     "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
-     "source": "BBC World",
-     "time": "2026-12-09T14:14:29.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Amadeus outage cancels flights across Japan, affecting 14,000 travellers."
-    },
-    {
-     "title": "The Emergency Prep Gear You Want is Probably Out of Stock. Here’s What to Do Now.",
-     "link": "https://www.nytimes.com/wirecutter/advice/emergency-prep-gear-out-of-stock/",
-     "source": "The New York Times",
-     "time": "2026-12-08T16:01:00.000Z",
-     "desk": "anomaly",
-     "tag": "",
-     "score": 7,
-     "why": "Emergency prep gear sold out; time to stock supplies now."
-    },
-    {
-     "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
-     "link": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay",
-     "source": "Al Jazeera",
-     "time": "2026-12-09T09:57:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 6,
-     "why": "Paraguay thunderstorm kills 11 and leaves 800,000 without drinking water."
-    },
-    {
-     "title": "Alaska Airlines Flight ‘Struck by Lightning’ Shortly After Takeoff, Forced to Return to Airport for Inspection",
-     "link": "https://people.com/alaska-airlines-flight-turns-around-after-getting-struck-by-lightning-shortly-after-takeoff-12360574",
-     "source": "People",
-     "time": "2026-12-09T10:12:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 6,
-     "why": "Alaska Airlines jet struck by lightning after takeoff, forced back to Seattle."
     }
    ]
   }
