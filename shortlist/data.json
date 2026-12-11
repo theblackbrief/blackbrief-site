@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T22:09:48.822Z",
+   "looked_at": 585,
+   "items": [
+    {
+     "title": "Burnham: I’m stockpiling dog food and water",
+     "link": "https://www.yahoo.com/news/politics/articles/burnham-m-stockpiling-dog-food-203115614.html",
+     "source": "Yahoo",
+     "time": "2026-12-11T12:31:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "UK PM stockpiling water and dog food for cyber and emergency threats."
+    },
+    {
+     "title": "‘Never seen this before’: Cyberattacks expected to get worse",
+     "link": "https://www.nbcnews.com/politics/national-security/never-seen-cyberattacks-expected-get-worse-rcna614116",
+     "source": "NBC News",
+     "time": "2026-12-11T12:34:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "Chinese-linked hackers penetrated multiple federal agencies in three weeks."
+    },
+    {
+     "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
+     "link": "https://www.ocregister.com/2026/12/11/russian-strike-ukraine-bus/",
+     "source": "Orange County Register",
+     "time": "2026-12-11T07:00:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Kyiv car bomb kills senior Ukrainian military commander, possible targeted assassination."
+    },
+    {
+     "title": "U.S. Reportedly Offered to Facilitate Aid to Iran Amid a Flu Outbreak. Tehran Said No.",
+     "link": "https://www.yahoo.com/news/world/articles/u-reportedly-offered-facilitate-aid-211644038.html",
+     "source": "Yahoo",
+     "time": "2026-12-11T13:16:00.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Tehran reportedly rejected US aid offer amid flu outbreak and fuel shortages."
+    },
+    {
+     "title": "New UFO files reveal alleged encounter with alien bodies at US military base",
+     "link": "https://www.thenews.com.pk/latest/1427343-new-ufo-files-reveal-alleged-encounter-with-alien-bodies-at-us-military-base",
+     "source": "The News International",
+     "time": "2026-12-11T10:59:00.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "New Pentagon UFO files allege alien bodies recovered at a US military base."
+    },
+    {
+     "title": "Norway rations UK electricity supply",
+     "link": "https://www.yahoo.com/news/world/articles/norway-rations-uk-electricity-supply-185110727.html",
+     "source": "Yahoo",
+     "time": "2026-12-11T10:51:00.000Z",
+     "desk": "money",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Norway restricts power exports to Britain, grid strain this winter."
+    },
+    {
+     "title": "Highly contagious: 2026 measles cases triple that of 2025 as virus runs rampant in the US",
+     "link": "https://www.mlive.com/news/2026/12/highly-contagious-2026-measles-cases-triple-that-of-2025-as-virus-runs-rampant-in-the-us.html",
+     "source": "mlive",
+     "time": "2026-12-11T03:29:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 8,
+     "why": "US measles cases nearly 7,000 in 2026, tripling 2025, elimination status lost."
+    },
+    {
+     "title": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
+     "link": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
+     "source": "militarnyi",
+     "time": "2026-12-11T12:12:00.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 7,
+     "why": "Russian drones kill 25 in Zaporizhzhia bus attacks, civilian casualties."
+    },
+    {
+     "title": "Illinois Scrambles To Restore Main Payments System After \"Suspicious Activity\" Triggers Shutdown",
+     "link": "https://www.zerohedge.com/technology/illinois-scrambles-restore-main-payments-system-after-suspicious-activity-triggers",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T19:25:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Illinois payments system shut down over suspicious activity, scrambling to restore."
+    },
+    {
+     "title": "Czech government shuts down IT systems to contain cyberattack",
+     "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "source": "BleepingComputer",
+     "time": "2026-12-11T18:20:25.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Czech government takes IT systems offline after serious cyberattack."
+    },
+    {
+     "title": "Russia's 'Doomsday Radio' broadcasts 23 mysterious messages with a weapon of war buried in the code",
+     "link": "https://www.dailymail.com/sciencetech/article-16362687/russia-doomsday-radio-secret-messages.html",
+     "source": "Daily Mail",
+     "time": "2026-12-11T09:59:00.000Z",
+     "desk": "world",
+     "tag": "sus",
+     "score": 7,
+     "why": "Russia's mysterious radio sends coded messages with weapon hidden in code."
+    },
+    {
+     "title": "Texas Buys $500 Million Of Gold Bars With Rainy Day Fund As Comptroller Says \"I Don't Trust US Fiat Currency\"",
+     "link": "https://www.zerohedge.com/markets/texas-buys-500-million-gold-bars-rainy-day-fund-comptroller-says-i-dont-trust-us-fiat",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T17:55:00.000Z",
+     "desk": "money",
+     "tag": "huh",
+     "score": 7,
+     "why": "Texas buys $500M gold bars, comptroller says he doesn't trust fiat."
+    },
+    {
+     "title": "Redfin flags 5 U.S. metros where home prices fall as much as 11.5%",
+     "link": "https://www.thestreet.com/real-estate/redfin-city-metros-biggest-home-price-drops",
+     "source": "TheStreet",
+     "time": "2026-12-11T06:03:00.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 7,
+     "why": "Redfin flags five metros where home prices fall up to 11.5%."
+    },
+    {
+     "title": "Newsom Just Ordered California To Prepare A Kill Switch For 'Rogue AI' - Here's What Spooked Him",
+     "link": "https://www.zerohedge.com/political/california-wants-state-minders-every-big-ai-lab-anthropic-broadly-happy",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T19:14:25.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Newsom orders California to prepare kill switch for rogue AI."
+    },
+    {
+     "title": "Two Days After Hiking, Warsh's Fed Restarts \"Not QE\" With $10 Billion In Bill Purchases",
+     "link": "https://www.zerohedge.com/markets/two-days-after-hiking-warshs-fed-restarts-not-qe-10-billion-bill-purchases",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T20:35:47.000Z",
+     "desk": "money",
+     "tag": "huh",
+     "score": 7,
+     "why": "Two days after hiking, Fed restarts bill purchases, calling it not QE."
+    }
+   ]
+  },
+  {
    "at": "2026-12-11T12:52:47.608Z",
    "looked_at": 616,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "urgent",
      "score": 6,
      "why": "Turkish Airlines flight returns to LAX over passenger's bomb claim."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-09T22:52:58.749Z",
-   "looked_at": 598,
-   "items": [
-    {
-     "title": "Dragos says Iran's water utility malware was simple and likely AI-written",
-     "link": "https://startupfortune.com/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
-     "source": "Startup Fortune",
-     "time": "2026-12-09T09:54:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Iran-linked AI-written malware hit over a hundred US water utilities."
-    },
-    {
-     "title": "Insurance giant Munich Re faces disruptive attack, shuts down all internet-facing systems, impacting up to 35 million customers",
-     "link": "https://www.msn.com/en-gb/money/other/insurance-giant-munich-re-faces-disruptive-attack-shuts-down-all-internet-facing-systems-impacting-up-to-35-million-customers/ar-AA2je5wR",
-     "source": "TechRadar on MSN",
-     "time": "2026-12-09T12:00:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Munich Re shut internet-facing systems, affecting up to 35 million customers."
-    },
-    {
-     "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-     "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-     "source": "Al Jazeera",
-     "time": "2026-12-09T19:48:54.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 9,
-     "why": "Nipah outbreak kills five in India; nearly 700 quarantined."
-    },
-    {
-     "title": "NYT Finds Missing Epstein Files Include Tip About Trump, Bannon Interviews, FBI and DEA Probe Files",
-     "link": "https://www.msn.com/en-us/news/other/nyt-finds-missing-epstein-files-include-tip-about-trump-bannon-interviews-fbi-and-dea-probe-files/ar-AA2jbDD7",
-     "source": "Mediaite on MSN",
-     "time": "2026-12-09T05:20:53.000Z",
-     "desk": "politics",
-     "tag": "headline",
-     "score": 9,
-     "why": "NYT finds missing Epstein files, including a tip about Trump."
-    },
-    {
-     "title": "Hargreaves Lansdown customer data stolen in AI attack: Investment giant managing £172bn is targeted",
-     "link": "https://www.msn.com/en-au/news/other/hargreaves-lansdown-customer-data-stolen-in-ai-attack-investment-giant-managing-172bn-is-targeted/ar-AA2jclBM",
-     "source": "This is Money on MSN",
-     "time": "2026-12-09T14:29:51.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Hargreaves Lansdown client data reportedly stolen through its AI chatbot system."
-    },
-    {
-     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-     "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-     "source": "BBC World",
-     "time": "2026-12-08T11:35:44.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Woolworths and Australia Post hit; five million people's data compromised."
-    },
-    {
-     "title": "Airbus Urged To Replace Faulty Fire Switches That Can \"Self-Activate\" And Shut Down Engines Mid-flight",
-     "link": "https://www.zerohedge.com/technology/airbus-urged-replace-faulty-fire-switches-can-self-activate-and-shut-down-engines-mid",
-     "source": "ZeroHedge",
-     "time": "2026-12-09T20:05:00.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Airbus fire switches can self-activate and shut down engines mid-flight."
-    },
-    {
-     "title": "Projectile hits Kingdom Tower skyscraper in Riyadh, injuring 13 — AeroTime",
-     "link": "https://ua.news/en/dovkolo-svitu/v-er-riiadi-snariad-uraziv-khmarochos-kingdom-tower-poraneno-13-liudei-aerotime",
-     "source": "UA.NEWS",
-     "time": "2026-12-09T01:27:00.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Projectile strikes Riyadh's Kingdom Tower, injuring 13 after Houthi warning."
-    },
-    {
-     "title": "Nestlé faces an $80 million crypto ransom demand from hackers",
-     "link": "https://www.thestreet.com/retail/nestle-faces-an-80-million-crypto-ransom-demand-from-hackers",
-     "source": "TheStreet",
-     "time": "2026-12-09T08:46:00.000Z",
-     "desk": "tech",
-     "tag": "wtf",
-     "score": 7,
-     "why": "Nestle hit with $80M crypto ransom demand over KitKat data theft."
-    },
-    {
-     "title": "Relentless blackouts hit US Virgin Islands as residents demand emergency declaration",
-     "link": "https://apnews.com/article/us-virgin-islands-power-blackouts-wapa-bryan-dba8cbbf923bcaed565bd2753e04b3a5",
-     "source": "Associated Press News",
-     "time": "2026-12-09T09:08:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Daily blackouts in US Virgin Islands; residents demand emergency declaration."
-    },
-    {
-     "title": "Storms tear through Paraguay's capital, killing at least 11 and cutting power to most of the city",
-     "link": "https://www.sfgate.com/news/world/article/storms-tear-through-paraguay-s-capital-killing-22572466.php",
-     "source": "SFGATE",
-     "time": "2026-12-09T03:13:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "El Nino storms kill at least 11 and cut power across Paraguay's capital."
-    },
-    {
-     "title": "Austria extends compulsory military service amid Russia-Ukraine war",
-     "link": "https://www.euronews.com/2026/12/09/austria-extends-compulsory-military-service-amid-russia-ukraine-war",
-     "source": "Euronews",
-     "time": "2026-12-09T12:24:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 7,
-     "why": "Austria extends compulsory military service from six to nine months."
-    },
-    {
-     "title": "Declassified FBI report: Agents monitored Michael Flynn’s calls during White House tenure",
-     "link": "https://flvoicenews.com/declassified-fbi-report-agents-monitored-michael-flynns-calls-during-white-house-tenure/",
-     "source": "Florida’s Voice",
-     "time": "2026-12-09T09:41:00.000Z",
-     "desk": "politics",
-     "tag": "huh",
-     "score": 7,
-     "why": "Declassified FBI records show agents monitored Michael Flynn's calls."
-    },
-    {
-     "title": "Rubio says Iranian ayatollah still alive and ‘calling the shots’ despite no proof of life",
-     "link": "https://www.washingtonexaminer.com/news/world/4828522/rubio-iran-ayatollah-alive-calling-the-shots",
-     "source": "Washington Examiner",
-     "time": "2026-12-09T12:53:00.000Z",
-     "desk": "world",
-     "tag": "huh",
-     "score": 7,
-     "why": "Rubio says Iran's ayatollah is alive and calling shots, with no proof."
-    },
-    {
-     "title": "North Korea Turns to Crowdfunding for Warship Construction Program",
-     "link": "https://www.military.com/north-korea-turns-to-crowdfunding-for-warship-construction-program",
-     "source": "Military.com",
-     "time": "2026-12-09T04:51:00.000Z",
-     "desk": "world",
-     "tag": "lol",
-     "score": 6,
-     "why": "North Korea crowdfunds warship construction through a state-TV donation app."
     }
    ]
   }

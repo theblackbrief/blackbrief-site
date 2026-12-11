@@ -1168,5 +1168,95 @@
   "source": "CNBC",
   "desk": "money",
   "at": "2026-12-11T12:52:47.608Z"
+ },
+ "yahoo.com/news/politics/articles/burnham-m-stockpiling-dog-food-203115614.html": {
+  "title": "Burnham: I’m stockpiling dog food and water",
+  "source": "Yahoo",
+  "desk": "world",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "nbcnews.com/politics/national-security/never-seen-cyberattacks-expected-get-worse-rcna614116": {
+  "title": "‘Never seen this before’: Cyberattacks expected to get worse",
+  "source": "NBC News",
+  "desk": "tech",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "ocregister.com/2026/12/11/russian-strike-ukraine-bus": {
+  "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
+  "source": "Orange County Register",
+  "desk": "world",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "yahoo.com/news/world/articles/u-reportedly-offered-facilitate-aid-211644038.html": {
+  "title": "U.S. Reportedly Offered to Facilitate Aid to Iran Amid a Flu Outbreak. Tehran Said No.",
+  "source": "Yahoo",
+  "desk": "world",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "thenews.com.pk/latest/1427343-new-ufo-files-reveal-alleged-encounter-with-alien-bodies-at-us-military-base": {
+  "title": "New UFO files reveal alleged encounter with alien bodies at US military base",
+  "source": "The News International",
+  "desk": "anomaly",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "yahoo.com/news/world/articles/norway-rations-uk-electricity-supply-185110727.html": {
+  "title": "Norway rations UK electricity supply",
+  "source": "Yahoo",
+  "desk": "money",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "mlive.com/news/2026/12/highly-contagious-2026-measles-cases-triple-that-of-2025-as-virus-runs-rampant-in-the-us.html": {
+  "title": "Highly contagious: 2026 measles cases triple that of 2025 as virus runs rampant in the US",
+  "source": "mlive",
+  "desk": "anomaly",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia": {
+  "title": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
+  "source": "militarnyi",
+  "desk": "world",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "zerohedge.com/technology/illinois-scrambles-restore-main-payments-system-after-suspicious-activity-triggers": {
+  "title": "Illinois Scrambles To Restore Main Payments System After \"Suspicious Activity\" Triggers Shutdown",
+  "source": "ZeroHedge",
+  "desk": "tech",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack": {
+  "title": "Czech government shuts down IT systems to contain cyberattack",
+  "source": "BleepingComputer",
+  "desk": "tech",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "dailymail.com/sciencetech/article-16362687/russia-doomsday-radio-secret-messages.html": {
+  "title": "Russia's 'Doomsday Radio' broadcasts 23 mysterious messages with a weapon of war buried in the code",
+  "source": "Daily Mail",
+  "desk": "world",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "zerohedge.com/markets/texas-buys-500-million-gold-bars-rainy-day-fund-comptroller-says-i-dont-trust-us-fiat": {
+  "title": "Texas Buys $500 Million Of Gold Bars With Rainy Day Fund As Comptroller Says \"I Don't Trust US Fiat Currency\"",
+  "source": "ZeroHedge",
+  "desk": "money",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "thestreet.com/real-estate/redfin-city-metros-biggest-home-price-drops": {
+  "title": "Redfin flags 5 U.S. metros where home prices fall as much as 11.5%",
+  "source": "TheStreet",
+  "desk": "money",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "zerohedge.com/political/california-wants-state-minders-every-big-ai-lab-anthropic-broadly-happy": {
+  "title": "Newsom Just Ordered California To Prepare A Kill Switch For 'Rogue AI' - Here's What Spooked Him",
+  "source": "ZeroHedge",
+  "desk": "tech",
+  "at": "2026-12-11T22:09:48.822Z"
+ },
+ "zerohedge.com/markets/two-days-after-hiking-warshs-fed-restarts-not-qe-10-billion-bill-purchases": {
+  "title": "Two Days After Hiking, Warsh's Fed Restarts \"Not QE\" With $10 Billion In Bill Purchases",
+  "source": "ZeroHedge",
+  "desk": "money",
+  "at": "2026-12-11T22:09:48.822Z"
  }
 }
