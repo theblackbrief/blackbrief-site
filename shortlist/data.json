@@ -1,6 +1,162 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T04:34:50.175Z",
+   "looked_at": 610,
+   "items": [
+    {
+     "title": "Declassified US Navy submarine records describe an underwater object moving faster than sound past the USS Hampton",
+     "link": "https://www.msn.com/en-us/news/other/declassified-us-navy-submarine-records-describe-an-underwater-object-moving-faster-than-sound-past-the-uss-hampton/vi-AA2jja1Q",
+     "source": "The Unseen Realm on MSN",
+     "time": "2026-12-10T15:48:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 9,
+     "why": "Declassified Navy records describe an underwater object outrunning sound; pure UAP territory."
+    },
+    {
+     "title": "\"God Mode\" At The Border: Researcher Finds Security Flaws The Exposed Passports Of World Leaders, Bill Gates, Sam Altman",
+     "link": "https://www.zerohedge.com/technology/god-mode-border-researcher-finds-security-flaws-exposed-passports-world-leaders-bill",
+     "source": "ZeroHedge",
+     "time": "2026-12-10T23:20:00.000Z",
+     "desk": "tech",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Exposed passports of world leaders and Bill Gates via border security flaw."
+    },
+    {
+     "title": "Labour Party ‘hit by cyber attack’ with systems taken offline as fears grow over stolen personal data",
+     "link": "https://www.thesun.co.uk/news/41334048/labour-party-hit-by-cyber-attack/",
+     "source": "The Sun",
+     "time": "2026-12-10T00:58:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Labour Party cyber incident takes systems offline, member data at risk."
+    },
+    {
+     "title": "DNI warns of potential intelligence blackout as House fails to advance FISA renewal",
+     "link": "https://www.foxnews.com/video/6409531089112",
+     "source": "Fox News",
+     "time": "2026-12-09T22:52:00.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 8,
+     "why": "DNI warns of possible intelligence blackout as FISA renewal stalls."
+    },
+    {
+     "title": "Democratic Rep. Raskin Demands Kash Patel Testify Over Alleged FBI Cyberattack Cover-Up",
+     "link": "https://www.ibtimes.com/raskin-accuses-patel-concealing-fbi-cyberattacks-3810740",
+     "source": "International Business Times",
+     "time": "2026-12-10T16:45:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 8,
+     "why": "Raskin says Patel told FBI staff not to document cyberattack investigation."
+    },
+    {
+     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "source": "BleepingComputer",
+     "time": "2026-12-09T23:05:10.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "HashiCorp suspends Terraform cloud after attackers gained unauthorized access."
+    },
+    {
+     "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+     "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+     "source": "BleepingComputer",
+     "time": "2026-12-10T21:38:10.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 7,
+     "why": "TurnTag ICS malware altering settings at US water utilities; system sabotage."
+    },
+    {
+     "title": "New cyber incidents targeted Defense Department systems, sources say",
+     "link": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+     "source": "NBC News",
+     "time": "2026-12-10T08:32:00.000Z",
+     "desk": "tech",
+     "tag": "sus",
+     "score": 7,
+     "why": "Hackers accessed two Cyber Command networks, targeting Pentagon software platforms."
+    },
+    {
+     "title": "UK warned we must 'prepare for war' and combat Putin's cyberattack blackouts",
+     "link": "https://www.mirror.co.uk/news/world-news/military-homing-pigeons-russia-war-37962233",
+     "source": "The Mirror",
+     "time": "2026-12-09T22:07:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "UK told to prepare for war and Putin-linked cyberattack blackouts."
+    },
+    {
+     "title": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait",
+     "link": "https://www.twincities.com/2026/12/10/iran-us-port-shuaiba-attack-hearing/",
+     "source": "Pioneer Press",
+     "time": "2026-12-10T14:20:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "Lawmakers grill Army over review of Iranian drone strike killing six soldiers."
+    },
+    {
+     "title": "US Pressures Shipowners To Take More Risk, Increase Oil Shipments Through Strait Of Hormuz",
+     "link": "https://www.zerohedge.com/energy/us-pressures-shipowners-take-more-risk-increase-oil-shipments-through-strait-hormuz",
+     "source": "ZeroHedge",
+     "time": "2026-12-11T04:20:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "US pressuring shipowners to take more risk running Hormuz oil shipments."
+    },
+    {
+     "title": "US CDC Reports 13 Measles-Related Deaths in 2026 as Nationwide Outbreak Surges",
+     "link": "https://www.usnews.com/news/us/articles/2026-12-10/us-cdc-reports-13-measles-related-deaths-in-2026-as-nationwide-outbreak-surges",
+     "source": "U.S. News & World Report",
+     "time": "2026-12-10T13:58:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 7,
+     "why": "CDC counts 13 measles deaths as nationwide outbreak surges."
+    },
+    {
+     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+     "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+     "source": "CNBC",
+     "time": "2026-12-10T19:51:51.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 6,
+     "why": "Deficit up 28% year over year, over half a trillion in two months."
+    },
+    {
+     "title": "Dow plunges nearly 1,600 points, and one strategist says the market looks a lot like 2018. Here's what investors should do now",
+     "link": "https://www.msn.com/en-us/money/top-stocks/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/ar-AA2jiUJ8",
+     "source": "The Motley Fool on MSN",
+     "time": "2026-12-10T14:32:04.000Z",
+     "desk": "money",
+     "tag": "urgent",
+     "score": 6,
+     "why": "Dow plunges nearly 1,600 points on rate-hike fears and AI selloff."
+    },
+    {
+     "title": "Flight passengers trap unruly flyer in plane bathroom for 3 hours before smoke seeps out",
+     "link": "https://www.foxnews.com/travel/passengers-trap-unruly-flyer-plane-bathroom-3-hours-smoke-seeps",
+     "source": "Fox News",
+     "time": "2026-12-10T16:42:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 6,
+     "why": "Passengers barricade unruly flyer in a plane bathroom for three hours."
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T22:53:00.438Z",
    "looked_at": 606,
    "items": [
@@ -777,162 +933,6 @@
      "tag": "huh",
      "score": 6,
      "why": "Alaska Airlines jet struck by lightning after takeoff, forced back to Seattle."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-09T12:52:54.561Z",
-   "looked_at": 591,
-   "items": [
-    {
-     "title": "US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosion at Russian nuclear research centre",
-     "link": "https://www.dailymail.com/news/article-16356341/US-nuke-sniffer-plane-scrambled-Arctic-days-arriving-Britain-following-mystery-explosion-Russian-nuclear-research-centre.html",
-     "source": "Daily Mail",
-     "time": "2026-12-09T11:05:01.000Z",
-     "desk": "world",
-     "tag": "wtf",
-     "score": 9,
-     "why": "US nuke-sniffer jet scrambled to Arctic after Russian nuclear site blast"
-    },
-    {
-     "title": "House Intelligence Committee report slams CIA over Havana Syndrome",
-     "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4822339/house-intelligence-committee-report-slams-cia-havana-syndrome/",
-     "source": "Washington Examiner",
-     "time": "2026-12-08T08:00:00.000Z",
-     "desk": "politics",
-     "tag": "headline",
-     "score": 9,
-     "why": "Declassified House report accuses CIA of covering up Havana Syndrome"
-    },
-    {
-     "title": "War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British troops arrive to dig miles of trenches",
-     "link": "https://www.dailymail.com/news/article-16356193/war-russia-2028-estonia-warns-british-troops-dig-trenches.html",
-     "source": "Daily Mail",
-     "time": "2026-12-09T12:40:52.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 9,
-     "why": "Estonia warns of Russian war by 2028 as British trenches go in"
-    },
-    {
-     "title": "Nasa probe detects a mysterious structure at the edge of the solar system - and scientists cannot fully explain what it is",
-     "link": "https://www.dailymail.com/sciencetech/article-16356111/Nasa-probe-mysterious-structure-edge-solar.html",
-     "source": "Daily Mail",
-     "time": "2026-12-09T11:15:42.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 8,
-     "why": "NASA probe finds mysterious structure scientists cannot explain"
-    },
-    {
-     "title": "The New JFK Files Reveal a Chilling Secret About the CIA’s Knowledge of Lee Harvey Oswald",
-     "link": "https://www.popularmechanics.com/science/a74577395/jfk-cia-secret-files/",
-     "source": "Popular Mechanics",
-     "time": "2026-12-08T06:31:00.000Z",
-     "desk": "politics",
-     "tag": "sus",
-     "score": 8,
-     "why": "Declassified JFK files raise questions about CIA knowledge of Oswald"
-    },
-    {
-     "title": "Report of explosion in Londonderry amid series of security alerts in the city",
-     "link": "https://www.shropshirestar.com/uk-news/report-of-explosion-in-londonderry-amid-series-of-security-alerts-in-the-city-9494868",
-     "source": "Shropshire Star",
-     "time": "2026-12-09T04:35:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Londonderry explosion and series of security alerts, homes evacuated"
-    },
-    {
-     "title": "44-year-old dad drives truck into Texas elementary school, claiming he was trying to expose an underground strip club",
-     "link": "https://www.msn.com/en-ca/news/other/44-year-old-dad-drives-truck-into-texas-elementary-school-claiming-he-was-trying-to-expose-an-underground-strip-club/ar-AA2jcgLv",
-     "source": "People on MSN",
-     "time": "2026-12-09T04:08:04.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Man drives truck into Texas elementary school over alleged strip club"
-    },
-    {
-     "title": "Online orders refunded as Woolworths cyberattack forces it offline for second day",
-     "link": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
-     "source": "ABC (Australian Broadcasting Corporation)",
-     "time": "2026-12-08T09:10:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Australia's biggest grocer offline for second day after cyberattack"
-    },
-    {
-     "title": "Cyberattacks Hit Several Munich Re Group Companies",
-     "link": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-     "source": "SecurityWeek",
-     "time": "2026-12-09T02:54:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Munich Re forces worldwide internet shutdown after cyberattacks on group firms"
-    },
-    {
-     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-     "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-     "source": "CNBC",
-     "time": "2026-12-08T15:16:12.000Z",
-     "desk": "money",
-     "tag": "sus",
-     "score": 8,
-     "why": "Trump faced up to $104M Nvidia-linked stock losses before Huang reinstatement"
-    },
-    {
-     "title": "India quarantines over 400 people after Nipah outbreak deaths",
-     "link": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
-     "source": "Al Jazeera",
-     "time": "2026-12-09T08:35:14.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "India quarantines 400 people after Nipah deaths, testing scaled up"
-    },
-    {
-     "title": "Texas Workforce Commission systems remain offline following account takeover reports",
-     "link": "https://www.scworld.com/brief/texas-workforce-commission-systems-remain-offline-following-account-takeover-reports",
-     "source": "SC Media",
-     "time": "2026-12-08T17:30:00.000Z",
-     "desk": "tech",
-     "tag": "sus",
-     "score": 7,
-     "why": "Texas Workforce Commission systems offline after account takeover reports"
-    },
-    {
-     "title": "'Whack-A-Mole With No End': CENTCOM Ordered To Draft 'Victory' Plans 10 Months Into Iran War",
-     "link": "https://www.zerohedge.com/geopolitical/whack-mole-has-no-end-centcom-ordered-draft-victory-plans-10-months-iran-war",
-     "source": "ZeroHedge",
-     "time": "2026-12-09T00:40:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 7,
-     "why": "CENTCOM ordered to draft victory plans ten months into Iran war"
-    },
-    {
-     "title": "77% Of French Say The State Can't Protect Them, And Are Taking Matters Into Their Own Hands",
-     "link": "https://www.zerohedge.com/geopolitical/77-french-say-state-cant-protect-them-and-are-taking-matters-their-own-hands",
-     "source": "ZeroHedge",
-     "time": "2026-12-09T07:00:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 7,
-     "why": "77% of French say state cannot protect them, taking matters themselves"
-    },
-    {
-     "title": "Home Prices Fall at Fastest Rate in Years: Why Buyers Are Still Paying More",
-     "link": "https://www.newsweek.com/home-prices-fall-at-fastest-rate-in-years-why-buyers-are-still-paying-more-12803495",
-     "source": "Newsweek",
-     "time": "2026-12-08T07:36:00.000Z",
-     "desk": "money",
-     "tag": "",
-     "score": 6,
-     "why": "Home prices falling at fastest rate in years, buyers still overpaying"
     }
    ]
   }
