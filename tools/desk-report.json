@@ -5,8 +5,8 @@
   "politics": 7,
   "world": 13,
   "money": 6,
-  "tech": 11,
-  "anomaly": 11
+  "tech": 12,
+  "anomaly": 10
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon",
   "/anomaly (words)  Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
   "/politics (words)  @newswire_us: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027",
   "/tech (words)  @9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy",
@@ -38,8 +39,7 @@
   "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
   "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident",
   "/world (words)  Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-  "/anomaly (words)  What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout p…",
-  "/world (words)  U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began"
+  "/anomaly (words)  What is a ‘Black Sky Event’ and how do I prepare? Everything you need to know about UK’s emergency blackout p…"
  ],
  "accounts_without_a_desk": [
   {
@@ -132,13 +132,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@mattvanswol",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
    ]
   },
   {
