@@ -1,4 +1,13 @@
 {
+ "1fpkx82": {
+  "tries": 1,
+  "done": true,
+  "title": "@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.",
+  "image": "",
+  "media": "",
+  "desk": "anomaly",
+  "img": "16fx7ow"
+ },
  "l1dm88": {
   "tries": 1,
   "done": true,
@@ -414,14 +423,5 @@
   "media": "",
   "desk": "politics",
   "img": "18sjf2j"
- },
- "1o6oqnn": {
-  "tries": 1,
-  "done": true,
-  "title": "@Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten five states",
-  "image": "",
-  "media": "image",
-  "desk": "anomaly",
-  "img": "zi592n"
  }
 }
