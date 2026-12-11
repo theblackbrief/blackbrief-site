@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 19:12:29 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 22:22:02 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.</title>
+   <link>https://theblackbrief.com/p/1fpkx82/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1fpkx82/</guid>
+   <pubDate>Fri, 11 Dec 2026 22:22:02 GMT</pubDate>
+   <category>anomaly</category>
+   <category>ai</category>
+   <description>&lt;p&gt;@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.&lt;/p&gt;&lt;p&gt;/anomaly // #ai // &lt;a href=&quot;https://x.com/dougamacgregor/status/2131501278211797180?a=cJ_S7cwzEqU_O_MapjI&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1fpkx82/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI</title>
    <link>https://theblackbrief.com/p/l1dm88/</link>
@@ -411,14 +420,6 @@
    <pubDate>Wed, 18 Nov 2026 20:07:12 GMT</pubDate>
    <category>politics</category>
    <description>&lt;p&gt;@TousiTVOfficial: 🇺🇸 BREAKING: Trump administration confirms recent cyber incidents were in fact attacks by the Islamic Republic of Iran and more attacks to be expected across the United States&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/TousiTVOfficial/status/2123079298189857170?a=cTVSPXc2KjzGqh2nxbI&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/ip4ig2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten five states</title>
-   <link>https://theblackbrief.com/p/1o6oqnn/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1o6oqnn/</guid>
-   <pubDate>Wed, 18 Nov 2026 20:03:10 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;@Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten five states&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/Daily_MailUS/status/2123116513154486391?a=XqXkHjaBDRoRTfTB6XE&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o6oqnn/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
