@@ -1,4 +1,12 @@
 {
+ "c984w8": {
+  "tries": 1,
+  "done": true,
+  "title": "Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
+  "image": "",
+  "desk": "anomaly",
+  "img": "l2nbqj"
+ },
  "deeq4r": {
   "tries": 1,
   "done": true,
@@ -417,14 +425,5 @@
   "media": "video",
   "desk": "anomaly",
   "img": "1jfm6j"
- },
- "1dpt5lx": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market & focused on preserving capital because he’s \"never had less clarity\" about the year ahead.",
-  "image": "",
-  "media": "",
-  "desk": "money",
-  "img": "p2dqk1"
  }
 }
