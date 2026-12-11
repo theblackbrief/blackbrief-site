@@ -1,4 +1,12 @@
 {
+ "l1dm88": {
+  "tries": 1,
+  "done": true,
+  "title": "Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
+  "image": "",
+  "desk": "tech",
+  "img": "hrycad"
+ },
  "2zu02m": {
   "tries": 1,
   "done": true,
@@ -415,14 +423,5 @@
   "media": "image",
   "desk": "anomaly",
   "img": "zi592n"
- },
- "6r2xgk": {
-  "tries": 1,
-  "done": true,
-  "title": "@TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government infrastructure.@grok can you confirm",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "17zpqa3"
  }
 }
