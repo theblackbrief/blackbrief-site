@@ -6,13 +6,29 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 04:21:42 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 17:25:10 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>bleepingcomputer.com</title>
+   <link>https://theblackbrief.com/p/2zu02m/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/2zu02m/</guid>
+   <pubDate>Fri, 11 Dec 2026 17:25:10 GMT</pubDate>
+   <category>urgent</category>
+   <description>&lt;p&gt;bleepingcomputer.com&lt;/p&gt;&lt;p&gt;#urgent // &lt;a href=&quot;https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/&quot;&gt;read on bleepingcomputer.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/2zu02m/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say</title>
+   <link>https://theblackbrief.com/p/c984w8/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/c984w8/</guid>
+   <pubDate>Fri, 11 Dec 2026 17:24:55 GMT</pubDate>
+   <category>anomaly</category>
+   <description>&lt;p&gt;Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.yahoo.com/news/world/articles/ebola-outbreak-congo-tops-13-124048597.html&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/c984w8/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@NewsWire_US: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027</title>
    <link>https://theblackbrief.com/p/deeq4r/</link>
@@ -409,14 +425,6 @@
    <pubDate>Wed, 18 Nov 2026 19:06:15 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;@mattvanswol: 🚨 #BREAKING: Nearly 240,000 people in South Carolina have just been told to BOIL THEIR WATER after a yet-unexplained “power blip” knocked out water pressure across the ENTIRE main system at Spartanburg Water. Not one neighborhood... the WHOLE system. Several Spartanburg County…&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/mattvanswol/status/2123116034760818802?a=4OgEbylXkXXukVcOFE8&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/11ixkfm/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market &amp; focused on preserving capital because he’s &quot;never had less clarity&quot; about th…</title>
-   <link>https://theblackbrief.com/p/1dpt5lx/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1dpt5lx/</guid>
-   <pubDate>Wed, 18 Nov 2026 04:32:28 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;@Polymarket: JUST IN: Stanley Druckenmiller reveals he's out of the stock market &amp;amp; focused on preserving capital because he’s &amp;quot;never had less clarity&amp;quot; about the year ahead.&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/Polymarket/status/2122759307586421019?a=uIIJtRVHMAGPuEE3exU&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1dpt5lx/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
