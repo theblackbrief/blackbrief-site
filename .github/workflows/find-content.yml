@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "blackbrief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add shortlist/data.json tools/finder-seen.json
+          git add shortlist/data.json tools/finder-seen.json tools/finder-history.json
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "content finder"
           for i in 1 2 3; do

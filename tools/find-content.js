@@ -11,6 +11,12 @@
 // Stories already on the site, or already shown on the shortlist in the last
 // week, are skipped (tools/finder-seen.json).
 //
+// Learning from the shortlist (Dec 11, 2026): every pick is remembered in
+// tools/finder-history.json for 30 days. Picks Ryan posted go to Claude as
+// "more like these"; picks still unposted a day later go as "fewer like these"
+// (only when he posted something else that day, so a day off teaches nothing,
+// and not when he posted another version of the same story).
+//
 // Claude: needs the repo secret ANTHROPIC_API_KEY. Without it the run still
 // gathers stories and prints what it found, but picks nothing (a dry run).
 // Run by .github/workflows/find-content.yml. Node 20+, no other files needed
@@ -25,6 +31,7 @@ const SEEN = path.join(__dirname, 'finder-seen.json');
 const CACHE = path.join(__dirname, 'share-cache.json');
 const POSTS = path.join(ROOT, 'posts.txt');
 const OUT = path.join(ROOT, 'shortlist', 'data.json');
+const HISTORY = path.join(__dirname, 'finder-history.json');
 
 const MODEL = 'claude-haiku-5-5'; // cheap; 'claude-opus-5-5' judges better at ~$8/month
 const PICKS = 15;                 // stories per run
@@ -32,6 +39,10 @@ const MAX_AGE_H = 36;             // ignore anything older
 const MAX_CANDIDATES = 800;       // stories sent to Claude per run (about 40,000 words' worth of tokens)
 const KEEP_RUNS = 6;              // runs kept on the page (3 days)
 const SEEN_DAYS = 7;
+const HISTORY_DAYS = 30;          // how long picks are remembered for learning
+const SKIP_AFTER_H = 24;          // a pick unposted this long counts as passed on
+const MAX_LIKED = 30;             // most posted picks shown to Claude
+const MAX_SKIPPED = 60;           // most passed-on picks shown to Claude
 const UA = 'Mozilla/5.0 (compatible; blackbrief-finder/1.0; +https://theblackbrief.com)';
 
 const FEEDS = [
@@ -248,6 +259,69 @@ function postedTitles() {
   } catch (e) { return []; }
 }
 
+// when each post went up (the "@2026-12-10T07:08:04-07:00" at the end of a line)
+function postTimes() {
+  const out = [];
+  for (const f of [POSTS, path.join(ROOT, 'old-posts.txt')]) {
+    if (!fs.existsSync(f)) continue;
+    for (const m of fs.readFileSync(f, 'utf8').matchAll(/\s@(\d{4}-\d\d-\d\dT[\d:]+(?:Z|[+-]\d\d:\d\d)?)/g)) {
+      const t = Date.parse(m[1]);
+      if (isFinite(t)) out.push(t);
+    }
+  }
+  return out;
+}
+
+// ---------- learning from the shortlist ----------
+
+const STOP = new Set('that this with from after over into their about have will what says said amid more than were been they them just your when where which while could would should after before under year years first last news live'.split(' '));
+
+function words(t) {
+  return new Set(String(t).toLowerCase().replace(/[’']s\b/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !STOP.has(w)).map(w => w.replace(/s$/, '')));
+}
+
+// two headlines about the same event share most of their main words
+function sameStory(a, b) {
+  let n = 0;
+  for (const w of a) if (b.has(w)) n++;
+  return n >= 4 || (n >= 3 && n >= Math.min(a.size, b.size) / 2);
+}
+
+// every pick ever shown, keyed by normUrl: { title, source, desk, at }
+function loadHistory() {
+  if (fs.existsSync(HISTORY)) return JSON.parse(fs.readFileSync(HISTORY, 'utf8'));
+  // first run: start from the picks still on the page
+  const h = {};
+  try {
+    const d = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+    for (const r of [...d.runs].reverse()) for (const it of r.items) remember(h, it, r.at);
+  } catch (e) {}
+  return h;
+}
+
+function remember(h, it, at) {
+  const u = normUrl(it.link);
+  if (!h[u]) h[u] = { title: it.title, source: it.source, desk: it.desk, at };
+}
+
+// which picks Ryan posted (more of this) and which he passed on (less of this)
+function lessons(history, posted, times, recentTitles, now) {
+  const all = Object.entries(history).sort((x, y) => y[1].at.localeCompare(x[1].at));
+  const liked = all.filter(([u]) => posted.has(u)).map(([, v]) => v);
+  const coveredBy = [...liked.map(v => v.title), ...recentTitles].map(words);
+  const skipped = [];
+  for (const [u, v] of all) {
+    if (posted.has(u)) continue;
+    const at = Date.parse(v.at);
+    if (now - at < SKIP_AFTER_H * 36e5) continue;          // still fresh on the page
+    if (!times.some(t => t >= at && t - at < SKIP_AFTER_H * 36e5)) continue; // he posted nothing that day
+    const w = words(v.title);
+    if (coveredBy.some(c => sameStory(w, c))) continue;    // he posted the story from elsewhere
+    skipped.push(v);
+  }
+  return { liked: liked.slice(0, MAX_LIKED), skipped: skipped.slice(0, MAX_SKIPPED) };
+}
+
 // ---------- Claude ----------
 
 const SYSTEM = `You pick stories for The Black Brief, a one-person news feed run by Ryan.
@@ -270,6 +344,9 @@ anomaly (disasters, emergencies, outbreaks, UFOs, the bizarre).
 Pick the ${PICKS} stories from the list that Ryan would most likely post. Prefer stories
 that are new, specific and surprising. Never pick two stories about the same event:
 choose the best version of it. Skip anything that repeats one of his recent posts.
+You will also see earlier shortlist picks he posted and ones he passed on. Lean toward
+the kinds of stories and sources he posted and away from the kinds he passed on. Judge
+by kind, not by exact topic: a story he passed on may simply have been covered already.
 For each pick give: its number, the desk, a suggested tag (headline for a big story,
 urgent for breaking danger, lol / wtf / huh / sus for the odd ones, or none), a score
 from 1 to 10 for how well it fits, and a reason of at most 12 words.`;
@@ -297,7 +374,9 @@ const SCHEMA = {
   additionalProperties: false
 };
 
-async function rank(cands, recent) {
+const line = v => `- [${v.source}, ${v.desk}] ${v.title}`;
+
+async function rank(cands, recent, learn) {
   const Anthropic = require('@anthropic-ai/sdk');
   const client = new Anthropic();
   const list = cands.map((c, i) =>
@@ -305,6 +384,8 @@ async function rank(cands, recent) {
   ).join('\n');
   const user = `Ryan's recent posts (for his taste, and to avoid repeats):\n` +
     recent.map(t => '- ' + t).join('\n') +
+    (learn.liked.length ? `\n\nEarlier shortlist picks he posted (more like these):\n` + learn.liked.map(line).join('\n') : '') +
+    (learn.skipped.length ? `\n\nEarlier shortlist picks he passed on (fewer like these):\n` + learn.skipped.map(line).join('\n') : '') +
     `\n\nToday's stories:\n${list}`;
   const res = await client.messages.create({
     model: MODEL,
@@ -333,6 +414,9 @@ async function main() {
   const now = Date.now();
   for (const k of Object.keys(seen)) if (now - seen[k] > SEEN_DAYS * 864e5) delete seen[k];
   const posted = postedUrls();
+  const history = loadHistory();
+  for (const k of Object.keys(history)) if (now - Date.parse(history[k].at) > HISTORY_DAYS * 864e5) delete history[k];
+  const learn = lessons(history, posted, postTimes(), postedTitles(), now);
 
   const byUrl = new Set(), byTitle = new Set();
   const cands = [];
@@ -355,15 +439,20 @@ async function main() {
   console.log('SOURCES');
   for (const [k, v] of report) console.log('  ' + k + ': ' + v);
   console.log(`found ${raw.length}; ${old} too old, ${done} already posted or shown, ${dup} duplicates; ${pool.length} sent to Claude`);
+  console.log(`learning: ${learn.liked.length} picks posted, ${learn.skipped.length} passed on (of ${Object.keys(history).length} remembered)`);
 
   if (!process.env.ANTHROPIC_API_KEY) {
+    if (process.env.SHOW_LESSONS) {
+      console.log('POSTED:\n' + learn.liked.map(line).join('\n'));
+      console.log('PASSED ON:\n' + learn.skipped.map(line).join('\n'));
+    }
     console.log('DRY RUN: no ANTHROPIC_API_KEY, so nothing is picked. Newest 20 found:');
     pool.slice(0, 20).forEach(c => console.log('  - [' + (c.source || hostOf(c.link)) + '] ' + c.title + '  ' + c.link));
     return;
   }
   if (!pool.length) { console.log('nothing new to pick from'); return; }
 
-  const picks = await rank(pool, postedTitles());
+  const picks = await rank(pool, postedTitles(), learn);
   const items = [];
   const used = new Set();
   for (const p of picks.sort((x, y) => y.score - x.score)) {
@@ -375,6 +464,7 @@ async function main() {
       title: c.title, link: cleanLink(c.link), source: c.source || hostOf(c.link), time: c.time,
       desk: p.desk, tag: p.tag === 'none' ? '' : p.tag, score: p.score, why: p.why
     });
+    remember(history, items[items.length - 1], new Date(now).toISOString());
   }
 
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
@@ -383,6 +473,7 @@ async function main() {
   data.runs = data.runs.slice(0, KEEP_RUNS);
   fs.writeFileSync(OUT, JSON.stringify(data, null, 1) + '\n');
   fs.writeFileSync(SEEN, JSON.stringify(seen) + '\n');
+  fs.writeFileSync(HISTORY, JSON.stringify(history, null, 1) + '\n');
   console.log(`picked ${items.length}`);
 }
 
