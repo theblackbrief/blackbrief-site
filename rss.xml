@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 11 Dec 2026 17:25:10 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 19:12:29 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI</title>
+   <link>https://theblackbrief.com/p/l1dm88/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/l1dm88/</guid>
+   <pubDate>Fri, 11 Dec 2026 19:12:29 GMT</pubDate>
+   <category>tech</category>
+   <category>wtf</category>
+   <description>&lt;p&gt;Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI&lt;/p&gt;&lt;p&gt;/tech // #wtf // &lt;a href=&quot;https://www.yahoo.com/news/us/articles/malware-used-iran-hack-u-150532280.html&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/l1dm88/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Hackers reportedly breach US Cyber Command, target Pentagon</title>
    <link>https://theblackbrief.com/p/2zu02m/</link>
@@ -410,14 +419,6 @@
    <pubDate>Wed, 18 Nov 2026 20:03:10 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;@Daily_MailUS: Americans urged to charge phones and gather emergency supplies now as power outages threaten five states&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/Daily_MailUS/status/2123116513154486391?a=XqXkHjaBDRoRTfTB6XE&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o6oqnn/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government infrastructure.@grok can you confirm</title>
-   <link>https://theblackbrief.com/p/6r2xgk/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/6r2xgk/</guid>
-   <pubDate>Wed, 18 Nov 2026 19:35:23 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;@TUCO187187: This isn’t good DHS warns Iran-linked hackers are targeting U.S. energy, water, and government infrastructure.@grok can you confirm&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/TUCO187187/status/2123095345018372304?a=k6op5h3smhaNV3wt-kQ&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/6r2xgk/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
