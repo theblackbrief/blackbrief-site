@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 2,
-  "politics": 7,
+  "politics": 6,
   "world": 13,
   "money": 6,
   "tech": 11,
-  "anomaly": 11
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/anomaly (words)  A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
   "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
   "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…",
   "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises",
   "/money (words)  Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you…",
   "/money (words)  @rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the afterm…",
-  "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
-  "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report"
+  "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began."
  ],
  "accounts_without_a_desk": [
   {
@@ -106,13 +106,6 @@
    "posts": 1,
    "filed_by_words": [
     "world"
-   ]
-  },
-  {
-   "handle": "@azcentral",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
    ]
   },
   {
