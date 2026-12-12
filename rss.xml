@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 12 Dec 2026 15:11:45 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 15:12:18 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Trump signs national security memo requiring upgrades to federal cyber networks</title>
+   <link>https://theblackbrief.com/p/1ba8ugi/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1ba8ugi/</guid>
+   <pubDate>Sat, 12 Dec 2026 15:12:18 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;Trump signs national security memo requiring upgrades to federal cyber networks&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080&quot;&gt;read on politico.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ba8ugi/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000</title>
    <link>https://theblackbrief.com/p/1x4l1iz/</link>
@@ -413,14 +421,6 @@
    <pubDate>Tue, 24 Nov 2026 17:02:24 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;@Polymarket: BREAKING: Microsoft declares “Code Red,” its highest emergency alert, after a historic 24-hour global outage. — Reuters&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/polymarket/status/2125265616693080108?a=seWEHr_euIqMOtgYOo8&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/150xvi/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@BreannaMorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations in fiscal year 2025, despite the administration p…</title>
-   <link>https://theblackbrief.com/p/7q5u9v/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/7q5u9v/</guid>
-   <pubDate>Tue, 24 Nov 2026 14:04:50 GMT</pubDate>
-   <category>politics</category>
-   <description>&lt;p&gt;@BreannaMorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations in fiscal year 2025, despite the administration publicly reporting more than 442,000. The Oversight Project obtained the data in a lawsuit and claims there's questionable numbers…&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/breannamorello/status/2125004858361253925?a=YNSp-A9VCOEBOACoaWA&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/7q5u9v/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
