@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 12 Dec 2026 00:23:30 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 15:11:45 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000</title>
+   <link>https://theblackbrief.com/p/1x4l1iz/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1x4l1iz/</guid>
+   <pubDate>Sat, 12 Dec 2026 15:11:45 GMT</pubDate>
+   <category>anomaly</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000&lt;/p&gt;&lt;p&gt;/anomaly // #urgent // &lt;a href=&quot;https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d&quot;&gt;read on apnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1x4l1iz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say</title>
    <link>https://theblackbrief.com/p/1g43lti/</link>
@@ -412,14 +421,6 @@
    <pubDate>Tue, 24 Nov 2026 14:04:50 GMT</pubDate>
    <category>politics</category>
    <description>&lt;p&gt;@BreannaMorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations in fiscal year 2025, despite the administration publicly reporting more than 442,000. The Oversight Project obtained the data in a lawsuit and claims there's questionable numbers…&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/breannamorello/status/2125004858361253925?a=YNSp-A9VCOEBOACoaWA&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/7q5u9v/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the bench becoming more politicized?</title>
-   <link>https://theblackbrief.com/p/g08xkc/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/g08xkc/</guid>
-   <pubDate>Fri, 20 Nov 2026 18:03:26 GMT</pubDate>
-   <category>politics</category>
-   <description>&lt;p&gt;@azcentral: Gov. Katie Hobbs will replace 3 judges appointed by her Republican predecessor. Are spots on the bench becoming more politicized?&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/azcentral/status/2123752002043723805?a=mjaOJjh-OVo6xTjCwn4&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/g08xkc/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
