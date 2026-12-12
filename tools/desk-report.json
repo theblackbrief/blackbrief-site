@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 3,
   "politics": 6,
-  "world": 14,
+  "world": 15,
   "money": 6,
   "tech": 9,
-  "anomaly": 12
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
-  "account": 3,
-  "words": 44,
+  "account": 2,
+  "words": 45,
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
   "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
   "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
   "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks",
@@ -38,8 +39,7 @@
   "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
   "/world (words)  War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British tro…",
   "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…",
-  "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…",
-  "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises"
+  "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…"
  ],
  "accounts_without_a_desk": [
   {
