@@ -1,4 +1,12 @@
 {
+ "1ba8ugi": {
+  "tries": 1,
+  "done": true,
+  "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
+  "image": "",
+  "desk": "politics",
+  "img": "1mx3q5a"
+ },
  "1x4l1iz": {
   "tries": 1,
   "done": true,
@@ -412,14 +420,5 @@
   "media": "",
   "desk": "tech",
   "img": "r6vxa7"
- },
- "7q5u9v": {
-  "tries": 1,
-  "done": true,
-  "title": "@BreannaMorello: 🚨BREAKING NEWS🚨 ICE records show the agency can ONLY account for about 60,000 deportations in fiscal year 2025, despite the administration publicly reporting more than 442,000. The Oversight Project obtained the data in a lawsuit and claims there's questionable numbers…",
-  "image": "",
-  "media": "image",
-  "desk": "politics",
-  "img": "kv9qkq"
  }
 }
