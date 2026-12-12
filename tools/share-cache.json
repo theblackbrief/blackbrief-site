@@ -1,4 +1,12 @@
 {
+ "1g43lti": {
+  "tries": 1,
+  "done": true,
+  "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
+  "image": "",
+  "desk": "tech",
+  "img": "fb92p6"
+ },
  "1ok4vt7": {
   "tries": 1,
   "done": true,
@@ -414,14 +422,5 @@
   "media": "",
   "desk": "politics",
   "img": "7sh8p5"
- },
- "15rhmji": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybersecurity incident.”",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "dza38m"
  }
 }

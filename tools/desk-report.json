@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
   "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…",
   "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…",
   "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
@@ -38,8 +39,7 @@
   "/money (words)  Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you…",
   "/money (words)  @rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the afterm…",
   "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
-  "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
-  "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November"
+  "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report"
  ],
  "accounts_without_a_desk": [
   {
@@ -51,18 +51,18 @@
    ]
   },
   {
-   "handle": "@polymarket",
-   "posts": 3,
-   "filed_by_words": [
-    "world",
-    "tech"
-   ]
-  },
-  {
    "handle": "@leadingreport",
    "posts": 2,
    "filed_by_words": [
     "anomaly"
+   ]
+  },
+  {
+   "handle": "@polymarket",
+   "posts": 2,
+   "filed_by_words": [
+    "world",
+    "tech"
    ]
   },
   {
