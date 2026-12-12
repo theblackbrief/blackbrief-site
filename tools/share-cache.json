@@ -1,4 +1,13 @@
 {
+ "1ok4vt7": {
+  "tries": 1,
+  "done": true,
+  "title": "@AP: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community Friday, police said.",
+  "image": "",
+  "media": "video",
+  "desk": "world",
+  "img": "z5pyrd"
+ },
  "1bl3h6r": {
   "tries": 1,
   "done": true,
@@ -414,14 +423,5 @@
   "media": "",
   "desk": "tech",
   "img": "dza38m"
- },
- "1t1ml52": {
-  "tries": 1,
-  "done": true,
-  "title": "@disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "td45cu"
  }
 }

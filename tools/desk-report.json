@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 2,
   "politics": 7,
-  "world": 12,
+  "world": 13,
   "money": 6,
-  "tech": 12,
+  "tech": 11,
   "anomaly": 11
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…",
   "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…",
   "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
   "/anomaly (words)  @dougamacgregor: BREAKING: State of Emergency declared in Maryland.",
@@ -38,13 +39,12 @@
   "/money (words)  @rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the afterm…",
   "unfiled (-)  @disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.",
   "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
-  "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November",
-  "/money (account)  @unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew…"
+  "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@disclosetv",
-   "posts": 5,
+   "posts": 4,
    "filed_by_words": [
     "tech",
     "politics"
@@ -99,6 +99,13 @@
    "posts": 1,
    "filed_by_words": [
     "anomaly"
+   ]
+  },
+  {
+   "handle": "@ap",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   },
   {
