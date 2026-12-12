@@ -1,6 +1,102 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T18:52:36.413Z",
+   "looked_at": 478,
+   "items": [
+    {
+     "title": "Why 'building a wall around the welfare state' won't stop massive immigrant cost exposed by new study: expert",
+     "link": "https://www.yahoo.com/news/us/articles/why-building-wall-around-welfare-100042590.html",
+     "source": "Yahoo",
+     "time": "2026-12-12T02:00:00.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 9,
+     "why": "Foreign-born workers gained 903,000 jobs as native-born lost 976,000"
+    },
+    {
+     "title": "Woolworths Cyberattack Empties Australian Shelves as Supplier Deliveries Slashed 50%",
+     "link": "https://aiweekly.co/alerts/woolworths-cyberattack-empties-australian-shelves-as-supplier-deliveries",
+     "source": "aiweekly",
+     "time": "2026-12-12T01:30:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Woolworths cyberattack empties shelves, supplier deliveries slashed 50%, systems offline"
+    },
+    {
+     "title": "Deadly sickness sweeping California has killed nearly 400 — as doctors reveal terrifying trend",
+     "link": "https://nypost.com/2026/12/12/us-news/california-flu-deaths-hit-nearly-400-amid-bay-area-sacramento-surges/",
+     "source": "New York Post",
+     "time": "2026-12-12T18:42:28.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Unusual sickness wave in California killed nearly 400, hospitalized over 15,300"
+    },
+    {
+     "title": "Pentagon Withheld Scale Of Casualties From Iranian Strike On US Base In Kuwait",
+     "link": "https://www.zerohedge.com/geopolitical/pentagon-withheld-scale-casualties-iranian-strike-us-base",
+     "source": "ZeroHedge",
+     "time": "2026-12-12T16:30:00.000Z",
+     "desk": "world",
+     "tag": "sus",
+     "score": 8,
+     "why": "Pentagon allegedly withheld casualty scale from Iranian strike on Kuwait base"
+    },
+    {
+     "title": "'Worse Than The Cold War': Medvedev Tells Visiting MEPs Russia Could Answer Mass Conventional Strikes With Nukes",
+     "link": "https://www.zerohedge.com/geopolitical/worse-cold-war-medvedev-tells-visiting-meps-russia-could-answer-mass-conventional",
+     "source": "ZeroHedge",
+     "time": "2026-12-12T08:30:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Medvedev says Russia could answer mass conventional strikes with nukes"
+    },
+    {
+     "title": "Early morning inferno destroys historic 170-year-old Sacramento-area train station",
+     "link": "https://nypost.com/2026/12/12/us-news/fire-guts-historic-170-year-old-sacramento-area-train-depot/",
+     "source": "New York Post",
+     "time": "2026-12-12T18:38:28.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 8,
+     "why": "Declassified files reportedly show CIA hid potential cancer cure"
+    },
+    {
+     "title": "Trump's Christian coalition disintegrates as ex-porn star and glamorous influencer leave Charlie Kirk 'rolling in his grave'",
+     "link": "https://www.dailymail.com/news/article-16357021/donald-trump-christian-coalition-maga-tpusa-emily-wilson-nayla-ray.html",
+     "source": "Daily Mail",
+     "time": "2026-12-12T18:40:07.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Los Angeles state of emergency with multiple evacuation orders issued"
+    },
+    {
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+     "source": "BBC World",
+     "time": "2026-12-11T18:56:18.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 6,
+     "why": "Eritreans fleeing to mountains as military call-up intensifies, targeting school dropouts"
+    },
+    {
+     "title": "Alien Body at Minot Air Force Base? Newly Released UFO Email Revives 1960s Crash Claim",
+     "link": "https://www.ibtimes.sg/alien-body-minot-air-force-base-newly-released-ufo-email-revives-1960s-crash-claim-97429",
+     "source": "International Business Times Singapore",
+     "time": "2026-12-12T01:09:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 6,
+     "why": "Newly released UFO email revives Minot Air Force Base alien body claim"
+    }
+   ]
+  },
+  {
    "at": "2026-12-12T15:52:43.790Z",
    "looked_at": 457,
    "items": [
