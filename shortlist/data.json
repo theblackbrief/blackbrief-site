@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T15:52:43.790Z",
+   "looked_at": 457,
+   "items": [
+    {
+     "title": "Trump, Rubio could approve US military operation to overthrow Cuban government this month",
+     "link": "https://www.msn.com/en-ca/news/other/trump-rubio-could-approve-us-military-operation-to-overthrow-cuban-government-this-month/ar-AA2joLAm",
+     "source": "The Jerusalem Post on MSN",
+     "time": "2026-12-12T05:55:31.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 9,
+     "why": "US may approve military operation to overthrow Cuban government this month, official says"
+    },
+    {
+     "title": "Odds swing: \"Iran full airspace closure by December 15, 2026?\" now 48% (was 2% a day ago)",
+     "link": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+     "source": "Polymarket",
+     "time": "2026-12-12T15:52:41.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Iran full airspace closure odds jump from 2% to 48% in a day"
+    },
+    {
+     "title": "Britain's Atomic Energy Authority Hacked, Staff Warned 'Operationally Critical Work' May Be Impossible",
+     "link": "https://www.zerohedge.com/ai/britains-atomic-energy-authority-hacked-staff-warned-operationally-critical-work-may-be",
+     "source": "ZeroHedge",
+     "time": "2026-12-12T15:40:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "UK Atomic Energy Authority hacked, staff warned critical work may be impossible"
+    },
+    {
+     "title": "Illinois, Cook County systems still offline after cybersecurity incidents",
+     "link": "https://www.cbsnews.com/chicago/news/illinois-cook-county-systems-offline-cybersecurity-incidents/",
+     "source": "CBS News",
+     "time": "2026-12-11T13:22:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Illinois and Cook County vital systems still offline after cyberattacks"
+    },
+    {
+     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+     "source": "BleepingComputer",
+     "time": "2026-12-12T15:16:54.000Z",
+     "desk": "tech",
+     "tag": "lol",
+     "score": 7,
+     "why": "AI cyberattack agents got distracted by Tetris and Breakout games"
+    },
+    {
+     "title": "US markets wobble, bank stocks plunge into bear territory as fed hike interest rates",
+     "link": "https://www.wionews.com/world/us-economy-bank-stocks-sell-off-ai-financing-fears-1797071527469",
+     "source": "WION",
+     "time": "2026-12-11T14:14:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "US bank stocks sink into bear territory as Fed hikes rates"
+    },
+    {
+     "title": "Alien body found in crashed flying saucer near US border and held on Air Force base, bombshell Pentagon letter claims",
+     "link": "https://www.thesun.co.uk/news/41357586/alien-crashed-flying-saucer-us-border-ufo/",
+     "source": "The Sun",
+     "time": "2026-12-11T17:54:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 7,
+     "why": "Alien body claim: Pentagon letter says saucer crashed near US border"
+    },
+    {
+     "title": "Kash Patel’s stock trades raise new ethics concerns",
+     "link": "https://www.ms.now/all-in/kash-patel-stock-trades-raise-new-ethics-questions-fbi-trump",
+     "source": "ms",
+     "time": "2026-12-11T12:11:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 7,
+     "why": "Watchdog raises ethics questions over Kash Patel's stock trades before tariff pause"
+    },
+    {
+     "title": "Real Life “Up” House Tethered to Balloons Takes Off in Attempt to Fly from California to Arizona Before Making Emergency Landing",
+     "link": "https://www.yahoo.com/entertainment/celebrity/articles/recreation-house-tethered-balloons-takes-044411385.html",
+     "source": "Yahoo",
+     "time": "2026-12-11T20:44:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 6,
+     "why": "Real-life Up house tethered to balloons makes emergency landing after failed flight"
+    },
+    {
+     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+     "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+     "source": "BleepingComputer",
+     "time": "2026-12-11T20:16:48.000Z",
+     "desk": "tech",
+     "tag": "",
+     "score": 6,
+     "why": "Ryanair breach via payment provider exposes 500,000 customers' personal details"
+    }
+   ]
+  },
+  {
    "at": "2026-12-12T12:52:56.984Z",
    "looked_at": 584,
    "items": [
