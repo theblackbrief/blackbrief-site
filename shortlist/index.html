@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#000000"/>
 <title>shortlist // the black brief</title>
 <!-- SHORTLIST (Dec 2026): stories already posted are hidden (see POSTED STORIES below). Ryan's private list of story suggestions, written
-     twice a day by tools/find-content.js into shortlist/data.json. Not linked
+     every 3 hours by tools/find-content.js into shortlist/data.json. Not linked
      from the site and hidden from search engines. Nothing here posts by
      itself: "post" hands the link to Ryan's own Shortcut (the/blackbrief). -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -90,7 +90,7 @@ r.items.forEach(function(it){if(posted[same(it.link)]){used++;return;}shown++;ca
 if(cards)html+='<h2>'+esc(when(r.at))+' // from '+r.looked_at+' stories</h2>'+cards;
 });
 if(!runs.length)html='<div class="empty">no picks yet. the first run fills this page.</div>';
-else if(!shown)html='<div class="empty">all caught up. new picks arrive around 6 am and 4 pm.</div>';
+else if(!shown)html='<div class="empty">all caught up. new picks arrive every 3 hours, 6 am to 9 pm.</div>';
 document.getElementById('list').innerHTML=html;
 document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+' // '+shown+' waiting'+(used?', '+used+' already posted':'')+'. tap post to send a story through your Shortcut.':'';
 }

@@ -1,4 +1,4 @@
-// CONTENT FINDER (Dec 2026): twice a day, gathers fresh stories on the topics
+// CONTENT FINDER (Dec 2026): every 3 hours from 6 am to 9 pm Arizona time, gathers fresh stories on the topics
 // in tools/finder-topics.txt, asks Claude which ones fit The Black Brief, and
 // writes the picks to shortlist/data.json for the page theblackbrief.com/shortlist/.
 // Nothing is ever posted: Ryan taps "post" on the page and his own Shortcut
@@ -34,10 +34,10 @@ const OUT = path.join(ROOT, 'shortlist', 'data.json');
 const HISTORY = path.join(__dirname, 'finder-history.json');
 
 const MODEL = 'claude-haiku-5-5'; // cheap; 'claude-opus-5-5' judges better at ~$8/month
-const PICKS = 15;                 // stories per run
+const PICKS = 10;                 // stories per run (every 3 hours since Dec 12, 2026)
 const MAX_AGE_H = 36;             // ignore anything older
 const MAX_CANDIDATES = 800;       // stories sent to Claude per run (about 40,000 words' worth of tokens)
-const KEEP_RUNS = 6;              // runs kept on the page (3 days)
+const KEEP_RUNS = 12;             // runs kept on the page (about 2 days)
 const SEEN_DAYS = 7;
 const HISTORY_DAYS = 30;          // how long picks are remembered for learning
 const SKIP_AFTER_H = 24;          // a pick unposted this long counts as passed on
@@ -344,6 +344,8 @@ anomaly (disasters, emergencies, outbreaks, UFOs, the bizarre).
 Pick the ${PICKS} stories from the list that Ryan would most likely post. Prefer stories
 that are new, specific and surprising. Never pick two stories about the same event:
 choose the best version of it. Skip anything that repeats one of his recent posts.
+Give him a good mix: spread the picks across the desks rather than filling the list
+with one subject, unless one story is truly dominating the day.
 You will also see earlier shortlist picks he posted and ones he passed on. Lean toward
 the kinds of stories and sources he posted and away from the kinds he passed on. Judge
 by kind, not by exact topic: a story he passed on may simply have been covered already.
