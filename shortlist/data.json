@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T12:52:56.984Z",
+   "looked_at": 584,
+   "items": [
+    {
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
+     "link": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+     "source": "Associated Press News",
+     "time": "2026-12-11T22:26:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 9,
+     "why": "Huge explosives factory blast near Belgrade, over 1,000 injured, fatalities expected."
+    },
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+     "source": "BBC World",
+     "time": "2026-12-12T11:14:55.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Ryanair and Jet2 data breach exposes 575,000 passengers' personal data."
+    },
+    {
+     "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+     "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+     "source": "CNBC",
+     "time": "2026-12-11T20:23:20.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Naval blockade could trigger Mideast escalation as Iran runs out of oil revenue."
+    },
+    {
+     "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
+     "link": "https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080",
+     "source": "Politico",
+     "time": "2026-12-11T16:13:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Trump signs national security memo ordering federal and state cyber network upgrades."
+    },
+    {
+     "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+     "link": "https://www.msn.com/en-us/news/other/trump-offers-iran-300m-medical-lifeline-amid-wartime-shortages-looming-shutdown-report/ar-AA2jnq3r",
+     "source": "Fox News on MSN",
+     "time": "2026-12-11T16:53:12.000Z",
+     "desk": "world",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Iran's IRGC rejects $300M US medicine offer amid wartime shortages and shutdown fears."
+    },
+    {
+     "title": "Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
+     "link": "https://www.aol.co.uk/articles/andy-burnham-refuses-rule-conscription-114100000.html",
+     "source": "AOL.co.uk",
+     "time": "2026-12-12T04:22:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "UK PM won't rule out conscription as Brits told to get ready for WW3."
+    },
+    {
+     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+     "source": "CNBC",
+     "time": "2026-12-11T19:52:02.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 6,
+     "why": "Fed's Goolsbee says inflation getting worse; Waller pushes for more hikes."
+    },
+    {
+     "title": "\"We've already seen three million pages\": Trump dismisses new Epstein bill as 'wasted time' despite near-unanimous House and Senate approval",
+     "link": "https://www.primetimer.com/features/weve-already-seen-three-million-pages-trump-dismisses-new-epstein-bill-as-wasted-time-despite-near-unanimous-house-and-senate-approval",
+     "source": "PRIMETIMER",
+     "time": "2026-12-11T23:01:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 6,
+     "why": "Trump calls new Epstein files bill 'a lot of time wasted' despite near-unanimous passage."
+    },
+    {
+     "title": "Bird Flu Suspected in North Dakota, Detected in Oklahoma",
+     "link": "https://ijr.com/discover/health-2026-12-09-preliminary-tests-detect-flu-grand-lake-birds-06bff6fa",
+     "source": "Independent Journal Review",
+     "time": "2026-12-12T00:52:00.000Z",
+     "desk": "anomaly",
+     "tag": "",
+     "score": 6,
+     "why": "Bird flu suspected in North Dakota and confirmed in Oklahoma cormorants, outbreak signs."
+    },
+    {
+     "title": "Musk to build 64-foot wall around Mississippi data center to block out noise",
+     "link": "https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/",
+     "source": "The Hill",
+     "time": "2026-12-11T12:39:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 5,
+     "why": "Musk building a 64-foot wall around a Mississippi data center to block noise."
+    }
+   ]
+  },
+  {
    "at": "2026-12-11T22:52:48.359Z",
    "looked_at": 577,
    "items": [

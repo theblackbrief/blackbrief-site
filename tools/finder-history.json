@@ -1348,5 +1348,65 @@
   "source": "Chicago Tribune",
   "desk": "money",
   "at": "2026-12-11T22:52:48.359Z"
+ },
+ "apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d": {
+  "title": "A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
+  "source": "Associated Press News",
+  "desk": "anomaly",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "bbc.co.uk/news/articles/cwgkl47djn35o": {
+  "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+  "source": "BBC World",
+  "desk": "tech",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html": {
+  "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+  "source": "CNBC",
+  "desk": "world",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080": {
+  "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
+  "source": "Politico",
+  "desk": "tech",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "msn.com/en-us/news/other/trump-offers-iran-300m-medical-lifeline-amid-wartime-shortages-looming-shutdown-report/ar-aa2jnq3r": {
+  "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+  "source": "Fox News on MSN",
+  "desk": "world",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "aol.co.uk/articles/andy-burnham-refuses-rule-conscription-114100000.html": {
+  "title": "Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
+  "source": "AOL.co.uk",
+  "desk": "world",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html": {
+  "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+  "source": "CNBC",
+  "desk": "money",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "primetimer.com/features/weve-already-seen-three-million-pages-trump-dismisses-new-epstein-bill-as-wasted-time-despite-near-unanimous-house-and-senate-approval": {
+  "title": "\"We've already seen three million pages\": Trump dismisses new Epstein bill as 'wasted time' despite near-unanimous House and Senate approval",
+  "source": "PRIMETIMER",
+  "desk": "politics",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "ijr.com/discover/health-2026-12-09-preliminary-tests-detect-flu-grand-lake-birds-06bff6fa": {
+  "title": "Bird Flu Suspected in North Dakota, Detected in Oklahoma",
+  "source": "Independent Journal Review",
+  "desk": "anomaly",
+  "at": "2026-12-12T12:52:56.984Z"
+ },
+ "thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall": {
+  "title": "Musk to build 64-foot wall around Mississippi data center to block out noise",
+  "source": "The Hill",
+  "desk": "anomaly",
+  "at": "2026-12-12T12:52:56.984Z"
  }
 }
