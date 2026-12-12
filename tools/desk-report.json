@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 2,
-  "politics": 7,
+  "politics": 6,
   "world": 13,
   "money": 6,
   "tech": 12,
-  "anomaly": 10
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
   "/anomaly (words)  @dougamacgregor: BREAKING: State of Emergency declared in Maryland.",
   "/tech (words)  Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
   "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report",
   "/money (words)  Total bankruptcy filings in United States jump 8% year over year in November",
   "/money (account)  @unusual_whales: Islam is projected to overtake Christianity as the world's largest religion by 2035, per Pew…",
-  "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…",
-  "/tech (words)  401(k) Giant Struggles to Restore Access After Cyber Incident"
+  "/tech (words)  @disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot und…"
  ],
  "accounts_without_a_desk": [
   {
@@ -135,6 +135,13 @@
    ]
   },
   {
+   "handle": "@marionawfal",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
+   ]
+  },
+  {
    "handle": "@newswire_us",
    "posts": 1,
    "filed_by_words": [
@@ -143,13 +150,6 @@
   },
   {
    "handle": "@nypost",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
-   ]
-  },
-  {
-   "handle": "@tousitvofficial",
    "posts": 1,
    "filed_by_words": [
     "politics"
