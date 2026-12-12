@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 12 Dec 2026 00:20:55 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 00:21:30 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@AP: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a M…</title>
+   <link>https://theblackbrief.com/p/1ok4vt7/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1ok4vt7/</guid>
+   <pubDate>Sat, 12 Dec 2026 00:21:30 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@AP: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community Friday, police said.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/ap/status/2131527660450783434?a=vqaKa_PBSaZIJEAld4w&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ok4vt7/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@ImBreckWorsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking about. People have NO CONSCIENCE left in them. Som…</title>
    <link>https://theblackbrief.com/p/1bl3h6r/</link>
@@ -412,14 +420,6 @@
    <pubDate>Fri, 20 Nov 2026 02:23:59 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;@Polymarket: BREAKING: U.S. Department of Agriculture takes multiple systems offline in response to a “cybersecurity incident.”&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/Polymarket/status/2123572623087198478?a=3ZSDCmGh6GhEQ3fdcx8&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/15rhmji/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios</title>
-   <link>https://theblackbrief.com/p/1t1ml52/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1t1ml52/</guid>
-   <pubDate>Fri, 20 Nov 2026 00:36:36 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;@disclosetv: JUST IN - U.S. national cyber director is stepping down — Axios&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/disclosetv/status/2123542024934785495?a=Whh5-XRe727M5w_HtOI&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1t1ml52/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
