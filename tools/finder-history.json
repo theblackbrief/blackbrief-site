@@ -1522,5 +1522,65 @@
   "source": "International Business Times Singapore",
   "desk": "anomaly",
   "at": "2026-12-12T18:52:36.413Z"
+ },
+ "cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html": {
+  "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+  "source": "CNBC",
+  "desk": "tech",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt": {
+  "title": "Tesla, GM battery supplier resumes after cyberattack halted production at every factory worldwide",
+  "source": "The Cool Down",
+  "desk": "tech",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "msn.com/en-us/news/other/declassified-faa-radar-records-from-2008-confirm-an-unexplained-fast-object-chased-by-military-jets-over-stephenville-texas/vi-aa2jq8bp": {
+  "title": "Declassified FAA radar records from 2008 confirm an unexplained fast object chased by military jets over Stephenville Texas",
+  "source": "The Unseen Realm on MSN",
+  "desk": "anomaly",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "zerohedge.com/ai/who-wrote-times-fawning-amodei-cover-reporter-tied-anthropics-billionaire-backers": {
+  "title": "Who Wrote TIME's Fawning Amodei Cover? A Reporter Tied To Anthropic's Billionaire Backers",
+  "source": "ZeroHedge",
+  "desk": "world",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "motherjones.com/politics/2026/12/us-boat-strikes-caribbean-eastern-pacific-narcoterrorism-laws-of-war": {
+  "title": "Who Is the US Killing at Sea?",
+  "source": "Mother Jones",
+  "desk": "world",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare": {
+  "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+  "source": "The Record",
+  "desk": "tech",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "nypost.com/2026/12/12/us-news/arizona-school-bus-driver-arrested-for-dui-after-terrifying-video-shows-him-swerving-with-kids-aboard": {
+  "title": "Wild video shows school bus driver swerving across road with kids on board before DUI arrest",
+  "source": "New York Post",
+  "desk": "anomaly",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "msn.com/en-us/news/other/new-ufo-files-describe-a-shadowless-smoke-like-object-at-a-us-site/ar-aa2jq3e0": {
+  "title": "New UFO files describe a shadowless smoke-like object at a US site",
+  "source": "Clownfish TV on MSN",
+  "desk": "anomaly",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "usatoday.com/story/news/nation/2026/12/12/virgin-islands-power-problems-emergency/93053118007": {
+  "title": "Trouble in paradise: Power outages plague US Virgin Islands",
+  "source": "USA TODAY",
+  "desk": "anomaly",
+  "at": "2026-12-12T21:53:01.975Z"
+ },
+ "nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html": {
+  "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+  "source": "The New York Times",
+  "desk": "money",
+  "at": "2026-12-12T21:53:01.975Z"
  }
 }
