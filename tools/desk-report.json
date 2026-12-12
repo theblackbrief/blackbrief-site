@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 3,
   "politics": 6,
-  "world": 13,
+  "world": 14,
   "money": 6,
-  "tech": 10,
+  "tech": 9,
   "anomaly": 12
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
   "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
   "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks",
   "/anomaly (words)  A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
@@ -38,13 +39,12 @@
   "/world (words)  War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British tro…",
   "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…",
   "/tech (words)  @rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses C…",
-  "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises",
-  "/money (words)  Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you…"
+  "/anomaly (words)  Iran on lockdown after blockade triggers fuel and vaccine crises"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@disclosetv",
-   "posts": 4,
+   "posts": 3,
    "filed_by_words": [
     "tech",
     "politics"
@@ -55,6 +55,13 @@
    "posts": 2,
    "filed_by_words": [
     "anomaly"
+   ]
+  },
+  {
+   "handle": "@polymarket",
+   "posts": 2,
+   "filed_by_words": [
+    "world"
    ]
   },
   {
@@ -138,13 +145,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@polymarket",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   },
   {
