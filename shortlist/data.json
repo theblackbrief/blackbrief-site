@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T03:52:43.885Z",
+   "looked_at": 545,
+   "items": [
+    {
+     "title": "Kansas coach Bill Self leads Jayhawks to hard-fought loss against UConn after returning from fourth hospitalization with heart issues",
+     "link": "https://www.dailymail.com/sport/college-basketball/article-16365515/uconn-kansas-basketball-bill-self-health.html",
+     "source": "Daily Mail",
+     "time": "2026-12-13T03:47:57.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Fresh Iran tanker strike and Trump weighing new strikes; escalating war risk"
+    },
+    {
+     "title": "PA mom allegedly stashed disabled daughter’s skeletal remains in storage unit",
+     "link": "https://nypost.com/2026/12/12/us-news/pa-mom-arrested-after-disabled-daughters-skeletal-remains-found-in-storage-unit-cops/",
+     "source": "New York Post",
+     "time": "2026-12-13T03:47:26.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Hack emptied Woolworths shelves; supply-chain cyber disruption with shortages"
+    },
+    {
+     "title": "Porn star Chantal Danielle dead at 31",
+     "link": "https://nypost.com/2026/12/12/us-news/porn-star-chantal-danielle-dead-at-31/",
+     "source": "New York Post",
+     "time": "2026-12-13T03:44:13.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "Hard jobs numbers: foreign-born workers gain while native-born lose jobs"
+    },
+    {
+     "title": "Republicans win pair of House seats in Louisiana runoff elections following midterms shellacking",
+     "link": "https://nypost.com/2026/12/12/us-news/republicans-win-pair-of-house-seats-in-louisiana-runoff-elections-following-midterms-shellacking/",
+     "source": "New York Post",
+     "time": "2026-12-13T03:46:01.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Cyberattack on CGI contractor takes Alaska and other state payment systems offline"
+    },
+    {
+     "title": "Trump says Putin will join G20 via Zoom",
+     "link": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+     "source": "The Hill",
+     "time": "2026-12-13T03:37:17.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 7,
+     "why": "Uncomfortable welfare figures on immigrant households, specific and numerical"
+    },
+    {
+     "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+     "link": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+     "source": "Fox News",
+     "time": "2026-12-13T03:36:44.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Declassified letter claims a US agent guarded an alien body at Minot"
+    },
+    {
+     "title": "Inside the 'world's worst place to live': Toxic Peruvian mining shanty town with 'swamps of faeces', rampant prostitution and life-expectancy of 35",
+     "link": "https://www.dailymail.com/news/article-16354169/Inside-worlds-worst-place-live-Toxic-Peruvian-mining-shantytown-swamps-faeces-rampant-prostitution-life-expectancy-35.html",
+     "source": "Daily Mail",
+     "time": "2026-12-13T03:36:23.000Z",
+     "desk": "world",
+     "tag": "huh",
+     "score": 6,
+     "why": "Bangladesh claims it shot down an unidentified object amid airspace row"
+    },
+    {
+     "title": "Prince Harry hits the town with aristocrat 'who played Cupid' to bring him and Meghan Markle together",
+     "link": "https://www.dailymail.com/news/royals/article-16365405/Prince-Harry-aristocrat-Cupid-Meghan-Markle.html",
+     "source": "Daily Mail",
+     "time": "2026-12-13T03:34:09.000Z",
+     "desk": "politics",
+     "tag": "lol",
+     "score": 6,
+     "why": "Trump putting Putin on a Zoom feed at the G20 is absurd enough"
+    },
+    {
+     "title": "Off-duty border patrol agent fatally shoots mother-of-two during road rage incident in San Francisco",
+     "link": "https://www.dailymail.com/news/article-16365601/border-patrol-shoots-road-rage-San-Francisco.html",
+     "source": "Daily Mail",
+     "time": "2026-12-13T03:32:49.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 5,
+     "why": "Belgian prime minister resigns after failed budget talks; surprising political collapse"
+    },
+    {
+     "title": "Nithya Raman city council replacement revealed as DSA mayor-elect gets ready to be sworn in",
+     "link": "https://nypost.com/2026/12/12/us-news/traci-park-tapped-to-oversee-nithya-ramans-vacant-la-city-council-seat/",
+     "source": "New York Post",
+     "time": "2026-12-13T03:32:43.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 5,
+     "why": "Poll shows near 80% of German youths uninterested in Bundeswehr service"
+    }
+   ]
+  },
+  {
    "at": "2026-12-13T00:53:00.765Z",
    "looked_at": 553,
    "items": [
