@@ -6,15 +6,16 @@
   "world": 15,
   "money": 7,
   "tech": 10,
-  "anomaly": 10
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 46,
+  "words": 47,
   "words_over_account": 0
  },
  "newest": [
+  "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
   "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
   "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
@@ -38,8 +39,7 @@
   "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
   "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
-  "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
-  "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang"
+  "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War"
  ],
  "accounts_without_a_desk": [
   {
@@ -52,8 +52,9 @@
   },
   {
    "handle": "@polymarket",
-   "posts": 2,
+   "posts": 3,
    "filed_by_words": [
+    "anomaly",
     "world"
    ]
   },
