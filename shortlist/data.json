@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T15:52:51.107Z",
+   "looked_at": 535,
+   "items": [
+    {
+     "title": "One Contractor, Five States: Cyberattack Knocks Government Payment Systems Offline",
+     "link": "https://redstate.com/wardclark/2026/12/12/one-contractor-multiple-states-cyberattack-forces-alaska-to-shut-down-payment-system-n2210420",
+     "source": "RedState",
+     "time": "2026-12-12T08:20:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Single contractor breach knocks payment systems offline across five states"
+    },
+    {
+     "title": "New UFO Files Reveal Close Calls With Aircraft",
+     "link": "https://www.newsmax.com/newsfront/uap-ufo-pentagon/2026/12/12/id/1279340/",
+     "source": "Newsmax",
+     "time": "2026-12-12T08:42:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Object passed 10 feet below a jet's wing at 20,000 feet"
+    },
+    {
+     "title": "WW3 fears explode as veterans over 70 told ‘prepare for war' by MoD",
+     "link": "https://www.aol.co.uk/articles/ww3-fears-veterans-70s-told-071600000.html",
+     "source": "AOL.co.uk",
+     "time": "2026-12-12T23:16:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "UK veterans in their 70s may be called up amid war fears"
+    },
+    {
+     "title": "Australia cyberattacks: Woolworths, banks and what's still down",
+     "link": "https://applescoop.org/story/australia-cyberattacks-december-2026-woolworths-banks-whats-down",
+     "source": "applescoop.org",
+     "time": "2026-12-12T10:45:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Second Woolworths cyberattack keeps websites, rewards and gift cards offline"
+    },
+    {
+     "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+     "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+     "source": "Hacker News",
+     "time": "2026-12-13T13:10:05.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 7,
+     "why": "Healthcare CEOs took $4.3B while Americans struggle with medical bills"
+    },
+    {
+     "title": "These AI Agents Were Sent to Hack an AWS System; Then, Video Games Made Them Forget Their Mission",
+     "link": "https://www.ibtimes.sg/these-ai-agents-were-sent-hack-aws-system-then-video-games-made-them-forget-their-mission-97441",
+     "source": "International Business Times Singapore",
+     "time": "2026-12-13T07:03:00.000Z",
+     "desk": "tech",
+     "tag": "huh",
+     "score": 6,
+     "why": "AI hacking agents got distracted by video games, slowing simulated attacks"
+    },
+    {
+     "title": "Ashtabula County at 76 measles cases as CDC puts out health advisory",
+     "link": "https://www.yahoo.com/news/us/articles/ashtabula-county-76-measles-cases-045900241.html",
+     "source": "Yahoo",
+     "time": "2026-12-12T20:59:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 6,
+     "why": "Ashtabula measles count hits 76 as CDC issues health advisory"
+    },
+    {
+     "title": "Pilots Request Police After Man Dressed As Pilot On Boston-Bound 737 Insists He's \"In Charge\"",
+     "link": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
+     "source": "Simple Flying",
+     "time": "2026-12-13T06:29:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 6,
+     "why": "Fake pilot insisting he's in charge on a Boston-bound flight"
+    },
+    {
+     "title": "Fowl Play? Owl Suspect Dies In Custody As 'Serial Swooper' Strikes Again",
+     "link": "https://www.zerohedge.com/political/fowl-play-owl-suspect-dies-custody-serial-swooper-strikes-again",
+     "source": "ZeroHedge",
+     "time": "2026-12-13T11:30:00.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 6,
+     "why": "Fowl play: barred owl suspect dies in custody during a swooping case"
+    },
+    {
+     "title": "Texas metro home prices jump 10.5% as thousands arrive to build massive AI data center",
+     "link": "https://www.thecooldown.com/green-home/abilene-home-prices-data-center-boom/",
+     "source": "The Cool Down",
+     "time": "2026-12-13T03:23:00.000Z",
+     "desk": "money",
+     "tag": "huh",
+     "score": 6,
+     "why": "Abilene home prices up 10.5% as AI data center workers pour in"
+    }
+   ]
+  },
+  {
    "at": "2026-12-13T12:52:49.145Z",
    "looked_at": 516,
    "items": [
@@ -1353,162 +1459,6 @@
      "tag": "lol",
      "score": 6,
      "why": "Passengers barricade unruly flyer in a plane bathroom for three hours."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-10T22:53:00.438Z",
-   "looked_at": 606,
-   "items": [
-    {
-     "title": "House passes war powers resolution directing Trump to pull out of Iran",
-     "link": "https://nypost.com/2026/12/10/us-news/house-passes-war-powers-resolution-directing-trump-to-pull-out-of-iran/",
-     "source": "New York Post",
-     "time": "2026-12-10T22:50:33.000Z",
-     "desk": "politics",
-     "tag": "headline",
-     "score": 9,
-     "why": "House votes 213-208 to direct Trump to pull out of Iran."
-    },
-    {
-     "title": "US Cyber Command Hacked, Air Force Discovers Chinese Code in Platform",
-     "link": "https://www.newsweek.com/cyber-command-hack-cyberattack-ai-military-pentagon-hegseth-12813537",
-     "source": "Newsweek",
-     "time": "2026-12-10T12:35:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Foreign adversary breached Cyber Command; Chinese code found in Air Force platform."
-    },
-    {
-     "title": "Iran reports 87 alcohol-related deaths, 1,300+ poisonings in recent wave of contaminations",
-     "link": "https://www.msn.com/en-us/news/other/iran-reports-87-alcohol-related-deaths-1-300-poisonings-in-recent-wave-of-contaminations/ar-AA2jiS6n",
-     "source": "The Daily Pour on MSN",
-     "time": "2026-12-10T14:24:49.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 9,
-     "why": "Iran alcohol contamination wave: 87 dead, 1,325 poisoned."
-    },
-    {
-     "title": "Declassified 1973 Army Reserve helicopter logs describe a green beam pulling a military chopper upward over Ohio",
-     "link": "https://www.msn.com/en-us/news/other/declassified-1973-army-reserve-helicopter-logs-describe-a-green-beam-pulling-a-military-chopper-upward-over-ohio/vi-AA2jiCDz",
-     "source": "The Unseen Realm on MSN",
-     "time": "2026-12-10T13:48:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 9,
-     "why": "Declassified 1973 logs: green beam lifted military helicopter over Ohio."
-    },
-    {
-     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-     "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "time": "2026-12-10T09:44:22.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Actively exploited Cisco zero-day gives attackers root command execution."
-    },
-    {
-     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-     "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "time": "2026-12-10T07:35:31.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Critical NemesIIS ASP.NET flaw widely exploited hours after patch."
-    },
-    {
-     "title": "City of Watonga under mandatory boil water order",
-     "link": "https://www.yahoo.com/news/articles/city-watonga-under-mandatory-boil-174135587.html",
-     "source": "Yahoo",
-     "time": "2026-12-10T09:41:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Watonga residents under mandatory boil-water order until further notice."
-    },
-    {
-     "title": "Indian state races to fight spread of deadly Nipah virus",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o",
-     "source": "BBC World",
-     "time": "2026-12-10T07:08:53.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Nipah virus: five dead, nearly 700 quarantined in Telangana."
-    },
-    {
-     "title": "North Korea Fires Ballistic Missiles Into Sea for Second Straight Day",
-     "link": "https://www.military.com/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day",
-     "source": "Military.com",
-     "time": "2026-12-10T06:25:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "North Korea fires ballistic missiles into sea for second straight day."
-    },
-    {
-     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-     "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-     "source": "BleepingComputer",
-     "time": "2026-12-10T19:39:59.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 7,
-     "why": "ShinyHunters FBI breach exposed data of at least 100,000 people."
-    },
-    {
-     "title": "Colorado payment system is taken offline after vendor detects ‘suspicious activity’ affecting states’ websites",
-     "link": "https://www.denverpost.com/2026/12/10/colorado-cyberattack-payment-system-cgi/",
-     "source": "The Denver Post",
-     "time": "2026-12-10T07:34:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Colorado state payment system offline after vendor flags suspicious activity."
-    },
-    {
-     "title": "280,000 Paraguayans still without power after deadly storm",
-     "link": "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/280-000-paraguayans-still-without-power-after-deadly-storm",
-     "source": "Free Malaysia Today",
-     "time": "2026-12-09T18:19:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "280,000 Paraguayans still without power after deadly storm."
-    },
-    {
-     "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-     "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-     "source": "CNBC",
-     "time": "2026-12-10T13:25:18.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 7,
-     "why": "Putin says seizing all of Donbas will happen imminently."
-    },
-    {
-     "title": "Owl captured after viciously attacking nearly 40 people in Mass. — but then the maulings kept happening",
-     "link": "https://nypost.com/2026/12/10/us-news/owl-captured-after-viciously-attacking-nearly-40-people-in-mass-but-then-the-maulings-kept-happening/",
-     "source": "New York Post",
-     "time": "2026-12-10T21:14:46.000Z",
-     "desk": "anomaly",
-     "tag": "lol",
-     "score": 7,
-     "why": "Owl attacks nearly 40 people in Massachusetts, maulings keep happening."
-    },
-    {
-     "title": "US Muslim group demands federal probe after emailed threats sent to mosques",
-     "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
-     "source": "Al Jazeera",
-     "time": "2026-12-10T21:36:58.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Synchronized threat emails hit mosques across multiple states; federal probe demanded."
     }
    ]
   }
