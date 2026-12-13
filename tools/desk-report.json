@@ -6,15 +6,16 @@
   "world": 16,
   "money": 7,
   "tech": 10,
-  "anomaly": 11
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 47,
+  "words": 48,
   "words_over_account": 0
  },
  "newest": [
+  "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
   "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…",
   "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
   "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
@@ -38,8 +39,7 @@
   "/tech (words)  Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack",
   "/money (words)  Fallout after Fed raises interest rates, defying Trump",
   "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
-  "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-  "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown"
+  "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says"
  ],
  "accounts_without_a_desk": [
   {
