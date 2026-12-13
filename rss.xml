@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 13 Dec 2026 00:58:30 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 04:10:06 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.</title>
+   <link>https://theblackbrief.com/p/1w36zw6/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1w36zw6/</guid>
+   <pubDate>Sun, 13 Dec 2026 04:10:06 GMT</pubDate>
+   <category>anomaly</category>
+   <description>&lt;p&gt;@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/polymarket/status/2131940610000970042?a=8FujUoL8GiPFuF4_fgw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1w36zw6/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows</title>
    <link>https://theblackbrief.com/p/aeo33t/</link>
