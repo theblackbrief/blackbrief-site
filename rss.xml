@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 12 Dec 2026 16:04:35 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 00:57:47 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity</title>
+   <link>https://theblackbrief.com/p/1sefj1j/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1sefj1j/</guid>
+   <pubDate>Sun, 13 Dec 2026 00:57:47 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/&quot;&gt;read on thehill.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1sefj1j/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Trump, Rubio could approve US military operation to overthrow Cuban government this month</title>
    <link>https://theblackbrief.com/p/i1pqaj/</link>
@@ -413,14 +421,6 @@
    <pubDate>Mon, 30 Nov 2026 15:31:14 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;@wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [2010] Link:&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/wikileaks/status/1429188218424078338?a=HbkgHtETdrzUvAC0Au0&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1vogs5z/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@LeadingReport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer diagnosis blunder, per Daily Mail.</title>
-   <link>https://theblackbrief.com/p/euou9j/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/euou9j/</guid>
-   <pubDate>Sat, 28 Nov 2026 00:28:49 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;@LeadingReport: Hospital misdiagnosis leads to man having penıs, prostate and bladder removed after cancer diagnosis blunder, per Daily Mail.&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/leadingreport/status/2126424565253362091?a=HvaO6mhW5cp5Ru42hJw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/euou9j/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
