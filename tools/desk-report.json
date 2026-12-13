@@ -4,17 +4,18 @@
   "unfiled": 4,
   "politics": 6,
   "world": 15,
-  "money": 6,
+  "money": 7,
   "tech": 10,
   "anomaly": 10
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 45,
+  "words": 46,
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
   "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
   "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
@@ -38,8 +39,7 @@
   "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
   "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
-  "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-  "/world (words)  War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British tro…"
+  "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang"
  ],
  "accounts_without_a_desk": [
   {
