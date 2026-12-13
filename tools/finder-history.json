@@ -1822,5 +1822,65 @@
   "source": "The Cool Down",
   "desk": "money",
   "at": "2026-12-13T15:52:51.107Z"
+ },
+ "charlotteobserver.com/news/state/north-carolina/article318534386.html": {
+  "title": "Fish mysteriously falls from sky, hits power pole and causes outage on NC coast",
+  "source": "Charlotte Observer",
+  "desk": "anomaly",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "msn.com/en-us/news/other/declassified-1952-washington-dc-radar-logs-record-dozens-of-unknown-objects-swarming-restricted-airspace/vi-aa2jsz6s": {
+  "title": "Declassified 1952 Washington DC radar logs record dozens of unknown objects swarming restricted airspace",
+  "source": "The Unseen Realm on MSN",
+  "desk": "anomaly",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "yahoo.com/news/politics/articles/ice-declares-now-investigating-own-121518742.html": {
+  "title": "ICE Declares It Will Now Be Investigating Its Own Shootings of Unarmed People",
+  "source": "Yahoo",
+  "desk": "politics",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "ua.news/en/ukraine/ukrenergo-zaprovadilo-do-3-5-cherg-vidkliuchen-na-14-grudnia": {
+  "title": "Ukrenergo has implemented up to 3.5 rounds of power outages for December 14",
+  "source": "UA.NEWS",
+  "desk": "world",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2": {
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "source": "BleepingComputer",
+  "desk": "tech",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html": {
+  "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+  "source": "CNBC",
+  "desk": "money",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "zerohedge.com/personal-finance/ordinary-people-you-and-me-wont-be-affected-russia-unleashes-taxman-personal-bank": {
+  "title": "\"Ordinary People Like You And Me Won't Be Affected\": Russia Unleashes Taxman On Personal Bank Transfers",
+  "source": "ZeroHedge",
+  "desk": "money",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border": {
+  "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+  "source": "Al Jazeera",
+  "desk": "world",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "simpleflying.com/american-airlines-boeing-737-aborted-takeoff-chicago-ohare-vehicles-runway": {
+  "title": "\"Stop, Stop\": American Airlines Boeing 737 Aborts O'Hare Takeoff With Vehicles On Runway",
+  "source": "Simple Flying",
+  "desk": "anomaly",
+  "at": "2026-12-13T18:52:41.303Z"
+ },
+ "washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says": {
+  "title": "Putin will join G-20 on Zoom, Trump says",
+  "source": "The Washington Post",
+  "desk": "world",
+  "at": "2026-12-13T18:52:41.303Z"
  }
 }
