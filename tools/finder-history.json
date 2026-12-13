@@ -1702,5 +1702,65 @@
   "source": "New York Post",
   "desk": "world",
   "at": "2026-12-13T03:52:43.885Z"
+ },
+ "apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930": {
+  "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+  "source": "Associated Press News",
+  "desk": "tech",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "afr.com/companies/retail/cyberattacks-spark-run-on-cash-as-woolworths-shortages-continue-20261213-p61m2o": {
+  "title": "Cyberattacks spark run on cash, as Woolworths shortages spread",
+  "source": "Australian Financial Review",
+  "desk": "money",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "aol.com/articles/fiery-14-vehicle-crash-collapses-003400000.html": {
+  "title": "Fiery 14-vehicle crash collapses Nevada tunnel, sparks emergency",
+  "source": "AOL",
+  "desk": "anomaly",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow": {
+  "title": "Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
+  "source": "FOX Weather",
+  "desk": "anomaly",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "azfamily.com/2026/12/12/arizona-appears-pentagons-ufo-files-first-time": {
+  "title": "Arizona appears in Pentagon’s UFO files for the first time",
+  "source": "AZ Family",
+  "desk": "anomaly",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure": {
+  "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure",
+  "source": "The Kyiv Independent",
+  "desk": "world",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "interestingengineering.com/military/north-korea-japan-missile-threat": {
+  "title": "North Korea threatens Japan’s missile sites as Tokyo unveils $411 billion defense plan",
+  "source": "Interesting Engineering",
+  "desk": "world",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "finance.yahoo.com/markets/stocks/articles/private-equity-32-000-stranded-095047893.html": {
+  "title": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits",
+  "source": "Yahoo Finance",
+  "desk": "money",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "yahoo.com/news/us/articles/diamondback-inmates-doused-pepper-spray-041209516.html": {
+  "title": "Diamondback inmates doused with pepper spray during boil water notice",
+  "source": "Yahoo",
+  "desk": "anomaly",
+  "at": "2026-12-13T12:52:49.145Z"
+ },
+ "msn.com/en-us/news/other/dc-circuit-sides-with-mark-kelly-in-pentagon-speech-fight/ar-aa2js8cx": {
+  "title": "DC Circuit sides with Mark Kelly in Pentagon speech fight",
+  "source": "Idaho Learning News on MSN",
+  "desk": "politics",
+  "at": "2026-12-13T12:52:49.145Z"
  }
 }

@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T12:52:49.145Z",
+   "looked_at": 516,
+   "items": [
+    {
+     "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+     "link": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930",
+     "source": "Associated Press News",
+     "time": "2026-12-12T12:25:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Cyberattacks force Social Security to cut state connections; fits systems-failing and unemployment-system pattern."
+    },
+    {
+     "title": "Cyberattacks spark run on cash, as Woolworths shortages spread",
+     "link": "https://www.afr.com/companies/retail/cyberattacks-spark-run-on-cash-as-woolworths-shortages-continue-20261213-p61m2o",
+     "source": "Australian Financial Review",
+     "time": "2026-12-12T19:20:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "Cyberattacks drive cash runs and shortages; matches his ATM cash-withdrawal post."
+    },
+    {
+     "title": "Fiery 14-vehicle crash collapses Nevada tunnel, sparks emergency",
+     "link": "https://www.aol.com/articles/fiery-14-vehicle-crash-collapses-003400000.html",
+     "source": "AOL",
+     "time": "2026-12-12T16:34:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Fiery 14-vehicle crash collapses Nevada tunnel, state of emergency declared."
+    },
+    {
+     "title": "Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
+     "link": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow",
+     "source": "FOX Weather",
+     "time": "2026-12-13T01:52:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 7,
+     "why": "Super El Niño storm threatens 210 million across 25 states; big, specific danger."
+    },
+    {
+     "title": "Arizona appears in Pentagon’s UFO files for the first time",
+     "link": "https://www.azfamily.com/2026/12/12/arizona-appears-pentagons-ufo-files-first-time/",
+     "source": "AZ Family",
+     "time": "2026-12-12T08:21:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 7,
+     "why": "Arizona appears in Pentagon UFO files for first time; fresh declassified UAP news."
+    },
+    {
+     "title": "Ukraine faces widespread power outages as Russia continues targeting energy infrastructure",
+     "link": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/",
+     "source": "The Kyiv Independent",
+     "time": "2026-12-13T03:50:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Ukraine faces widespread power outages as Russia targets energy infrastructure."
+    },
+    {
+     "title": "North Korea threatens Japan’s missile sites as Tokyo unveils $411 billion defense plan",
+     "link": "https://interestingengineering.com/military/north-korea-japan-missile-threat",
+     "source": "Interesting Engineering",
+     "time": "2026-12-13T03:30:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 6,
+     "why": "North Korea threatens Japan's missile sites as Tokyo unveils record defense plan."
+    },
+    {
+     "title": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/private-equity-32-000-stranded-095047893.html",
+     "source": "Yahoo Finance",
+     "time": "2026-12-13T01:49:00.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 6,
+     "why": "Private equity's 32,000 stranded companies worth $3.8 trillion; hard uncomfortable numbers."
+    },
+    {
+     "title": "Diamondback inmates doused with pepper spray during boil water notice",
+     "link": "https://www.yahoo.com/news/us/articles/diamondback-inmates-doused-pepper-spray-041209516.html",
+     "source": "Yahoo",
+     "time": "2026-12-12T20:13:00.000Z",
+     "desk": "anomaly",
+     "tag": "sus",
+     "score": 6,
+     "why": "Inmates pepper-sprayed during boil water notice; systems failing and official sounding off."
+    },
+    {
+     "title": "DC Circuit sides with Mark Kelly in Pentagon speech fight",
+     "link": "https://www.msn.com/en-us/news/other/dc-circuit-sides-with-mark-kelly-in-pentagon-speech-fight/ar-AA2js8Cx",
+     "source": "Idaho Learning News on MSN",
+     "time": "2026-12-13T02:47:16.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 5,
+     "why": "Appeals court rules Hegseth can't punish Mark Kelly; official overreach story."
+    }
+   ]
+  },
+  {
    "at": "2026-12-13T03:52:43.885Z",
    "looked_at": 545,
    "items": [
@@ -1403,162 +1509,6 @@
      "tag": "urgent",
      "score": 7,
      "why": "Synchronized threat emails hit mosques across multiple states; federal probe demanded."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-10T12:52:52.835Z",
-   "looked_at": 591,
-   "items": [
-    {
-     "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-     "link": "https://www.yahoo.com/news/us/articles/cyberattacks-hit-least-17-states-010055138.html",
-     "source": "Yahoo",
-     "time": "2026-12-09T17:00:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "AI attacks hit unemployment systems in 17 states; several portals offline."
-    },
-    {
-     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-     "source": "BBC World",
-     "time": "2026-12-09T10:33:42.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 9,
-     "why": "Houthi projectile hits Riyadh's Kingdom Tower, injuring at least 13."
-    },
-    {
-     "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-     "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-     "source": "BBC World",
-     "time": "2026-12-10T11:25:53.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Changi Airport hack exposes data of 1.7 million passengers."
-    },
-    {
-     "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
-     "link": "https://www.yahoo.com/news/world/articles/australia-warns-era-cyberattacks-11-063913567.html",
-     "source": "Yahoo",
-     "time": "2026-12-09T16:00:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Australia warns of new cyberattack era; Woolworths site still down."
-    },
-    {
-     "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
-     "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
-     "source": "BBC World",
-     "time": "2026-12-10T11:18:16.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Nairobi warns of Day Zero water shortage by April 2027."
-    },
-    {
-     "title": "Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
-     "link": "https://www.zerohedge.com/energy/germany-urges-customers-cut-back-power-amid-grid-stress",
-     "source": "ZeroHedge",
-     "time": "2026-12-10T12:35:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Germany urges power cuts as grid shows strain."
-    },
-    {
-     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-     "link": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-     "source": "CNBC",
-     "time": "2026-12-10T07:55:47.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Nipah virus kills five in India; nearly 700 quarantined."
-    },
-    {
-     "title": "EU to sanction Iran over supermarket fridge attacks",
-     "link": "https://www.politico.eu/article/eu-sanctions-iran-over-supermarket-fridge-attacks/",
-     "source": "Politico Europe",
-     "time": "2026-12-09T08:15:00.000Z",
-     "desk": "tech",
-     "tag": "wtf",
-     "score": 8,
-     "why": "EU sanctions Iran over supermarket fridge hacks; the story is absurd."
-    },
-    {
-     "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-     "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o",
-     "source": "BBC World",
-     "time": "2026-12-10T10:18:59.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Ecuadorean gang allegedly fed bodies to crocodiles; grim and bizarre."
-    },
-    {
-     "title": "Largest great white shark ever recorded in the Atlantic suddenly appears off US East Coast",
-     "link": "https://www.dailymail.com/sciencetech/article-16357897/white-shark-north-carolina-magnus-ocearch.html",
-     "source": "Daily Mail",
-     "time": "2026-12-10T10:20:24.000Z",
-     "desk": "anomaly",
-     "tag": "lol",
-     "score": 7,
-     "why": "Record 16-foot great white shark named Magnus appears off East Coast."
-    },
-    {
-     "title": "Fallout after Fed raises interest rates, defying Trump",
-     "link": "https://abcnews.com/video/138811796/",
-     "source": "ABC News",
-     "time": "2026-12-09T16:00:00.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 7,
-     "why": "Fed hikes rates defying Trump; fallout and inflation worries."
-    },
-    {
-     "title": "Principal outage: What to know as some customers can't access funds",
-     "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-     "source": "CNBC",
-     "time": "2026-12-09T22:06:30.000Z",
-     "desk": "money",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Principal Financial outage leaves customers locked out of funds."
-    },
-    {
-     "title": "Labour Party investigating potential hack of members' details",
-     "link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?amp;at_campaign=rss",
-     "source": "BBC",
-     "time": "2026-12-09T12:25:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Labour Party investigates potential hack of members' personal details."
-    },
-    {
-     "title": "Harvard University bomb threat: Lamont Library on its Cambridge campus evacuated",
-     "link": "https://www.hindustantimes.com/world-news/us-news/harvard-university-bomb-threat-lamont-library-on-its-cambridge-campus-evacuated-101796844695033.html",
-     "source": "Hindustan Times",
-     "time": "2026-12-09T16:01:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Harvard's Lamont Library evacuated after bomb threat alert."
-    },
-    {
-     "title": "Russian attack against western Ukraine's Ternopil damages critical infrastructure, causing blackout",
-     "link": "https://www.yahoo.com/news/world/articles/russian-attack-against-western-ukraines-034001896.html",
-     "source": "Yahoo",
-     "time": "2026-12-09T16:00:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Russian strike on Ternopil knocks out power and water overnight."
     }
    ]
   }
