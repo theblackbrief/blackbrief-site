@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 13 Dec 2026 15:42:15 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 15:43:03 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Social Security Administration cuts off some computer connections from states amid cyberattacks</title>
+   <link>https://theblackbrief.com/p/rd5v63/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/rd5v63/</guid>
+   <pubDate>Sun, 13 Dec 2026 15:43:03 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;Social Security Administration cuts off some computer connections from states amid cyberattacks&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930&quot;&gt;read on apnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/rd5v63/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow</title>
    <link>https://theblackbrief.com/p/4rad16/</link>
