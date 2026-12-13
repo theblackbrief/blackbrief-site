@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T00:53:00.765Z",
+   "looked_at": 553,
+   "items": [
+    {
+     "title": "Bangladesh shoots down a mystery flying object at 22,000 feet",
+     "link": "https://www.msn.com/en-us/news/other/bangladesh-shoots-down-a-mystery-flying-object-at-22000-feet/ar-AA2jqDn6",
+     "source": "Clownfish TV on MSN",
+     "time": "2026-12-12T13:50:34.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 9,
+     "why": "Mystery object shot down at 22,000 feet; unexplained and specific."
+    },
+    {
+     "title": "‘Grandad’s army’: MoD asks MPs in their 70s to prepare for call-up",
+     "link": "https://www.telegraph.co.uk/news/2026/12/12/mod-asks-elderly-mps-call-up-army/",
+     "source": "The Telegraph",
+     "time": "2026-12-12T09:07:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "UK asking MPs in their 70s to prepare for call-up."
+    },
+    {
+     "title": "Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
+     "link": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+     "source": "The Hill",
+     "time": "2026-12-12T08:32:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Multiple states' health insurance marketplaces taken offline by cyber activity."
+    },
+    {
+     "title": "Fiery 14-vehicle crash collapses Nevada tunnel, sparks emergency",
+     "link": "https://www.newsnationnow.com/us-news/west/fiery-multi-car-crash-collapses-nevada-tunnel/",
+     "source": "NewsNation",
+     "time": "2026-12-12T16:34:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Fiery 14-vehicle crash collapses Nevada tunnel; state of emergency declared."
+    },
+    {
+     "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners",
+     "link": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
+     "source": "Fox Business",
+     "time": "2026-12-12T10:01:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "Half a million airline passengers' data exposed in cyberattack on budget carriers."
+    },
+    {
+     "title": "Exclusive: Iraq’s Al-Zaidi Sends Envoy to Quds Force Chief After Strikes on Saudi Arabia",
+     "link": "https://alhurra.com/en/61517",
+     "source": "Alhurra",
+     "time": "2026-12-12T14:50:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "Strikes on Saudi Arabia launched from Iraqi territory; exclusive reporting."
+    },
+    {
+     "title": "Houthis say at least 41 killed in Saudi strike on prison run by the Iran-backed rebels in north Yemen",
+     "link": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
+     "source": "The Times of Israel",
+     "time": "2026-12-12T03:11:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Saudi strike on Houthi prison reportedly kills at least 41 people."
+    },
+    {
+     "title": "Chilling mystery as SoCal police find human remains boxed up in stolen U-Haul",
+     "link": "https://nypost.com/2026/12/12/us-news/human-remains-found-inside-stolen-u-haul-in-torrance-alley/",
+     "source": "New York Post",
+     "time": "2026-12-12T23:37:13.000Z",
+     "desk": "anomaly",
+     "tag": "wtf",
+     "score": 7,
+     "why": "Human remains boxed in stolen U-Haul; unsettling, unusual neighborhood link."
+    },
+    {
+     "title": "Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
+     "link": "https://www.sfgate.com/travel/article/airfare-big-squeeze-22574707.php",
+     "source": "SFGATE",
+     "time": "2026-12-12T04:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "Airline group predicts jet fuel prices will double; costs squeezing travelers."
+    },
+    {
+     "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+     "link": "https://www.msn.com/en-us/news/other/trump-s-approval-rating-on-inflation-just-hit-a-new-all-time-low-cnbc-survey-shows/ar-AA2joQH4",
+     "source": "CNBC on MSN",
+     "time": "2026-12-12T05:01:01.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 5,
+     "why": "Trump's inflation approval hits record low in CNBC survey; hard numbers."
+    }
+   ]
+  },
+  {
    "at": "2026-12-12T21:53:01.975Z",
    "looked_at": 558,
    "items": [
