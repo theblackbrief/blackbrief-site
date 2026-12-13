@@ -1,7 +1,7 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 3,
+  "unfiled": 4,
   "politics": 6,
   "world": 15,
   "money": 6,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
   "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
   "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
@@ -38,8 +39,7 @@
   "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
   "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
   "/money (words)  Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-  "/world (words)  War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British tro…",
-  "/world (words)  US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosio…"
+  "/world (words)  War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British tro…"
  ],
  "accounts_without_a_desk": [
   {
