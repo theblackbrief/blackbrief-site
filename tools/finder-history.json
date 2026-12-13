@@ -1882,5 +1882,65 @@
   "source": "The Washington Post",
   "desk": "world",
   "at": "2026-12-13T18:52:41.303Z"
+ },
+ "dailypress.com/2026/12/13/fish-mysteriously-falls-from-sky": {
+  "title": "Fish mysteriously falls from sky, hits power pole and causes outage on NC coast",
+  "source": "Daily Press",
+  "desk": "anomaly",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "beinsure.com/news/rbnz-urges-new-zealanders-to-use-two-banks": {
+  "title": "RBNZ advises New Zealanders to use two banks to mitigate outage risks",
+  "source": "beinsure",
+  "desk": "tech",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "yahoo.com/news/us/articles/federal-cybersecurity-agency-skipped-testing-223210759.html": {
+  "title": "Federal cybersecurity agency skipped testing, potentially putting 96 agencies at risk",
+  "source": "Yahoo",
+  "desk": "tech",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "nypost.com/2026/12/13/world-news/trump-tells-zelensky-not-to-expect-more-us-interceptors-as-missiles-sit-idle-in-europe-report": {
+  "title": "Trump tells Zelensky not to expect more Patriot interceptors, despite stockpiles in Europe: report",
+  "source": "New York Post",
+  "desk": "world",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "msn.com/en-us/news/other/gold-star-family-wants-answers-on-iran-attack-that-hit-strategic-us-position/ar-aa2jte4n": {
+  "title": "Gold Star family wants answers on Iran attack that hit strategic US position",
+  "source": "CBS News on MSN",
+  "desk": "world",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7": {
+  "title": "Chip-backed AI debt deals surpass $200bn",
+  "source": "Financial Times",
+  "desk": "money",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "zerohedge.com/political/watch-oklahoma-towns-entire-police-force-quits-after-cop-pepper-sprays-tases-70-year-old": {
+  "title": "Watch: Oklahoma Town's Entire Police Force Quits After Cop Pepper-Sprays, Tases 70-Year-Old Woman",
+  "source": "ZeroHedge",
+  "desk": "anomaly",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "yahoo.com/news/politics/articles/ice-posts-christmas-themed-message-180337118.html": {
+  "title": "ICE posts Christmas-themed message for how illegal immigrants can get on the ‘Nice List’",
+  "source": "Yahoo",
+  "desk": "politics",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "outbreaknewstoday.substack.com/p/ohio-measles-tally-nears-500": {
+  "title": "Ohio measles tally nears 500",
+  "source": "outbreaknewstoday.substack.com",
+  "desk": "anomaly",
+  "at": "2026-12-13T21:53:08.312Z"
+ },
+ "dailymail.com/news/article-16339301/wild-turkey-revenge-taking-cities-cambridge.html": {
+  "title": "Revenge of the Wild Turkeys: Woman jumps into stranger's car to escape flock bully gobblers that are taking over American cities",
+  "source": "Daily Mail",
+  "desk": "anomaly",
+  "at": "2026-12-13T21:53:08.312Z"
  }
 }
