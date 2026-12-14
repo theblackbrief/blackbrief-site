@@ -2242,5 +2242,65 @@
   "source": "East Bay Times",
   "desk": "world",
   "at": "2026-12-14T18:52:43.326Z"
+ },
+ "nypost.com/2026/12/14/tech/california-bans-popular-toys-ahead-of-christmas-due-to-ai-concerns": {
+  "title": "Popular toys suddenly banned across California just days before Christmas after creepy discovery",
+  "source": "New York Post",
+  "desk": "politics",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20": {
+  "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+  "source": "Fox News",
+  "desk": "tech",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html": {
+  "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+  "source": "Daily Mail",
+  "desk": "anomaly",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "thesun.co.uk/news/41389673/nato-russian-uk-china": {
+  "title": "Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
+  "source": "The Sun",
+  "desk": "world",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage": {
+  "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
+  "source": "Euronews",
+  "desk": "anomaly",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "msn.com/en-us/news/other/deadly-54-magnitude-earthquake-in-freezing-northwest-china-kills-more-than-60/ar-aa2jumzw": {
+  "title": "Deadly 5.4-magnitude earthquake in freezing northwest China kills more than 60",
+  "source": "CNN on MSN",
+  "desk": "anomaly",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "newsweek.com/home-sale-cancellations-spike-nationwide-map-shows-areas-worst-hit-12821678": {
+  "title": "Home Sale Cancellations Spike Nationwide. Map Shows Areas Worst Hit",
+  "source": "Newsweek",
+  "desk": "money",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman": {
+  "title": "India says sailors missing after attack on UAE boat near Oman",
+  "source": "Al Jazeera",
+  "desk": "world",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20": {
+  "title": "Finnish president warns of ‘AI catastrophe’ at G20",
+  "source": "Al Jazeera",
+  "desk": "tech",
+  "at": "2026-12-14T21:52:56.464Z"
+ },
+ "dailymail.com/news/article-16368709/eric-trump-crypto-crash-fortune.html": {
+  "title": "Eric Trump loses $1 billion in crypto crash - 80 percent of his fortune",
+  "source": "Daily Mail",
+  "desk": "money",
+  "at": "2026-12-14T21:52:56.464Z"
  }
 }

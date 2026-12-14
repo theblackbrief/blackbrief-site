@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T21:52:56.464Z",
+   "looked_at": 456,
+   "items": [
+    {
+     "title": "Popular toys suddenly banned across California just days before Christmas after creepy discovery",
+     "link": "https://nypost.com/2026/12/14/tech/california-bans-popular-toys-ahead-of-christmas-due-to-ai-concerns/",
+     "source": "New York Post",
+     "time": "2026-12-14T21:51:21.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 9,
+     "why": "Hard jobs numbers showing foreign-born gains against native-born losses, fits his immigration angle."
+    },
+    {
+     "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+     "link": "https://www.foxnews.com/world/burnham-warns-putin-first-of-its-kind-cyberattack-defends-ukraine-war-g20",
+     "source": "Fox News",
+     "time": "2026-12-14T20:25:31.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 9,
+     "why": "UK blames Russia's FSB for first state cyberattack on its energy sector."
+    },
+    {
+     "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+     "link": "https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html",
+     "source": "Daily Mail",
+     "time": "2026-12-14T21:41:57.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Viral claim the internet shuts down tomorrow; millions bracing, odd and unsettling."
+    },
+    {
+     "title": "Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
+     "link": "https://www.thesun.co.uk/news/41389673/nato-russian-uk-china/",
+     "source": "The Sun",
+     "time": "2026-12-14T10:38:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 8,
+     "why": "NATO orders forces to prepare for Russian attack as UK defences hit low."
+    },
+    {
+     "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
+     "link": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
+     "source": "Euronews",
+     "time": "2026-12-13T23:08:00.000Z",
+     "desk": "anomaly",
+     "tag": "headline",
+     "score": 7,
+     "why": "Ecuador declares 90-day national emergency over record El Niño storm damage."
+    },
+    {
+     "title": "Deadly 5.4-magnitude earthquake in freezing northwest China kills more than 60",
+     "link": "https://www.msn.com/en-us/news/other/deadly-54-magnitude-earthquake-in-freezing-northwest-china-kills-more-than-60/ar-AA2juMZw",
+     "source": "CNN on MSN",
+     "time": "2026-12-14T11:55:47.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Deadly northwest China quake kills 62 in freezing conditions, rescue ongoing."
+    },
+    {
+     "title": "Home Sale Cancellations Spike Nationwide. Map Shows Areas Worst Hit",
+     "link": "https://www.newsweek.com/home-sale-cancellations-spike-nationwide-map-shows-areas-worst-hit-12821678",
+     "source": "Newsweek",
+     "time": "2026-12-14T04:25:00.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 7,
+     "why": "Home-sale cancellations spike nationwide; buyers forcing sellers to cut prices."
+    },
+    {
+     "title": "India says sailors missing after attack on UAE boat near Oman",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-14T16:42:25.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 6,
+     "why": "India says sailors missing after attack on UAE-flagged boat off Oman."
+    },
+    {
+     "title": "Finnish president warns of ‘AI catastrophe’ at G20",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-14T21:09:00.000Z",
+     "desk": "tech",
+     "tag": "huh",
+     "score": 6,
+     "why": "Finnish president warns of an AI catastrophe within six months at G20."
+    },
+    {
+     "title": "Eric Trump loses $1 billion in crypto crash - 80 percent of his fortune",
+     "link": "https://www.dailymail.com/news/article-16368709/eric-trump-crypto-crash-fortune.html",
+     "source": "Daily Mail",
+     "time": "2026-12-14T20:36:35.000Z",
+     "desk": "money",
+     "tag": "lol",
+     "score": 6,
+     "why": "Eric Trump loses $1 billion in crypto crash, most of his fortune."
+    }
+   ]
+  },
+  {
    "at": "2026-12-14T18:52:43.326Z",
    "looked_at": 578,
    "items": [
@@ -1163,112 +1269,6 @@
      "tag": "",
      "score": 5,
      "why": "Trump's inflation approval hits record low in CNBC survey; hard numbers."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-12T21:53:01.975Z",
-   "looked_at": 558,
-   "items": [
-    {
-     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-     "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-     "source": "CNBC",
-     "time": "2026-12-12T16:28:45.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Health insurance marketplaces offline in multiple states over unusual cyber activity."
-    },
-    {
-     "title": "Tesla, GM battery supplier resumes after cyberattack halted production at every factory worldwide",
-     "link": "https://www.thecooldown.com/green-business/lg-energy-solution-cyberattack-production-halt/",
-     "source": "The Cool Down",
-     "time": "2026-12-12T00:50:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Cyberattack halted LG Energy battery production at all 15 factories worldwide."
-    },
-    {
-     "title": "Declassified FAA radar records from 2008 confirm an unexplained fast object chased by military jets over Stephenville Texas",
-     "link": "https://www.msn.com/en-us/news/other/declassified-faa-radar-records-from-2008-confirm-an-unexplained-fast-object-chased-by-military-jets-over-stephenville-texas/vi-AA2jq8bP",
-     "source": "The Unseen Realm on MSN",
-     "time": "2026-12-12T10:12:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 7,
-     "why": "Hawaii's most active volcano building a summit shield, first time in centuries."
-    },
-    {
-     "title": "Who Wrote TIME's Fawning Amodei Cover? A Reporter Tied To Anthropic's Billionaire Backers",
-     "link": "https://www.zerohedge.com/ai/who-wrote-times-fawning-amodei-cover-reporter-tied-anthropics-billionaire-backers",
-     "source": "ZeroHedge",
-     "time": "2026-12-12T20:00:00.000Z",
-     "desk": "world",
-     "tag": "huh",
-     "score": 7,
-     "why": "Bangladesh says air force shot down unidentified object amid India airspace row."
-    },
-    {
-     "title": "Who Is the US Killing at Sea?",
-     "link": "https://www.motherjones.com/politics/2026/12/us-boat-strikes-caribbean-eastern-pacific-narcoterrorism-laws-of-war/",
-     "source": "Mother Jones",
-     "time": "2026-12-12T00:00:00.000Z",
-     "desk": "world",
-     "tag": "sus",
-     "score": 7,
-     "why": "US military blowing up boats for over a year with no names, no proof."
-    },
-    {
-     "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-     "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-     "source": "The Record",
-     "time": "2026-12-11T16:28:00.000Z",
-     "desk": "tech",
-     "tag": "huh",
-     "score": 6,
-     "why": "Researcher breached six countries' passport systems; exposed records include ex-PMs."
-    },
-    {
-     "title": "Wild video shows school bus driver swerving across road with kids on board before DUI arrest",
-     "link": "https://nypost.com/2026/12/12/us-news/arizona-school-bus-driver-arrested-for-dui-after-terrifying-video-shows-him-swerving-with-kids-aboard/",
-     "source": "New York Post",
-     "time": "2026-12-12T21:42:08.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 6,
-     "why": "Woman accused of freeing herself from jail by impersonating daughter, now missing."
-    },
-    {
-     "title": "New UFO files describe a shadowless smoke-like object at a US site",
-     "link": "https://www.msn.com/en-us/news/other/new-ufo-files-describe-a-shadowless-smoke-like-object-at-a-us-site/ar-AA2jq3E0",
-     "source": "Clownfish TV on MSN",
-     "time": "2026-12-12T12:20:31.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 6,
-     "why": "Latest Pentagon UFO batch: shadowless smoky object gliding across a parking lot."
-    },
-    {
-     "title": "Trouble in paradise: Power outages plague US Virgin Islands",
-     "link": "https://www.usatoday.com/story/news/nation/2026/12/12/virgin-islands-power-problems-emergency/93053118007/",
-     "source": "USA TODAY",
-     "time": "2026-12-12T03:01:00.000Z",
-     "desk": "anomaly",
-     "tag": "",
-     "score": 6,
-     "why": "Hurricane-wrecked US Virgin Islands grid leaves 84,000 Americans struggling with power."
-    },
-    {
-     "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-     "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-     "source": "The New York Times",
-     "time": "2026-12-12T02:01:00.000Z",
-     "desk": "money",
-     "tag": "",
-     "score": 5,
-     "why": "Gundlach sees credit stress building after latest Fed rate hike."
     }
    ]
   }
