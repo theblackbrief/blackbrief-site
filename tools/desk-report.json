@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 4,
   "politics": 8,
-  "world": 16,
+  "world": 15,
   "money": 8,
-  "tech": 11,
+  "tech": 12,
   "anomaly": 12
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
   "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
   "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
   "/money (words)  Bond market closest in two years to triggering recession indicator",
@@ -38,8 +39,7 @@
   "/tech (words)  Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
   "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon",
   "/anomaly (words)  Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
-  "/politics (words)  @newswire_us: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027",
-  "/tech (words)  @9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy"
+  "/politics (words)  @newswire_us: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027"
  ],
  "accounts_without_a_desk": [
   {
@@ -146,13 +146,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@wikileaks",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   }
  ]
