@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 21:58:48 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 22:00:42 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Ecuador declares 90-day national emergency over El Niño-related storm damage</title>
+   <link>https://theblackbrief.com/p/grtp43/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/grtp43/</guid>
+   <pubDate>Mon, 14 Dec 2026 22:00:42 GMT</pubDate>
+   <category>anomaly</category>
+   <description>&lt;p&gt;Ecuador declares 90-day national emergency over El Niño-related storm damage&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage&quot;&gt;read on euronews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/grtp43/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades</title>
    <link>https://theblackbrief.com/p/1x5x0lp/</link>
