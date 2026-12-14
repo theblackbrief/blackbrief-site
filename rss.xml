@@ -6,13 +6,28 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 13 Dec 2026 15:43:03 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 14:03:13 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>cnbc.com</title>
+   <link>https://theblackbrief.com/p/1o276ix/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1o276ix/</guid>
+   <pubDate>Mon, 14 Dec 2026 14:03:13 GMT</pubDate>
+   <description>&lt;p&gt;cnbc.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o276ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>Bond market closest in two years to triggering recession indicator</title>
+   <link>https://theblackbrief.com/p/17g7jy5/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/17g7jy5/</guid>
+   <pubDate>Mon, 14 Dec 2026 14:02:58 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;Bond market closest in two years to triggering recession indicator&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/bond-market-closest-in-two-years-to-triggering-recession-indicator-bCfjvdfBwPe3e8UhZxM8&quot;&gt;read on marketwatch.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/17g7jy5/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Social Security Administration cuts off some computer connections from states amid cyberattacks</title>
    <link>https://theblackbrief.com/p/rd5v63/</link>
