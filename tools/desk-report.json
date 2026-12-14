@@ -4,17 +4,18 @@
   "unfiled": 4,
   "politics": 7,
   "world": 16,
-  "money": 7,
+  "money": 8,
   "tech": 10,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 49,
+  "words": 50,
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  Bond market closest in two years to triggering recession indicator",
   "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks",
   "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
   "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…",
@@ -38,8 +39,7 @@
   "/politics (words)  @newswire_us: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027",
   "/tech (words)  @9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy",
   "/tech (words)  Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack",
-  "/money (words)  Fallout after Fed raises interest rates, defying Trump",
-  "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress"
+  "/money (words)  Fallout after Fed raises interest rates, defying Trump"
  ],
  "accounts_without_a_desk": [
   {
