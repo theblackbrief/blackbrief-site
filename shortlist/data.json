@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T12:52:47.184Z",
+   "looked_at": 545,
+   "items": [
+    {
+     "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+     "source": "Al Jazeera",
+     "time": "2026-12-14T09:06:21.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 9,
+     "why": "IRGC drone and missile strikes on a US base in Kuwait, active military escalation."
+    },
+    {
+     "title": "Bond market closest in two years to triggering recession indicator",
+     "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/bond-market-closest-in-two-years-to-triggering-recession-indicator-bCfjvdfBwPe3e8UhZxM8",
+     "source": "MarketWatch",
+     "time": "2026-12-14T00:31:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 8,
+     "why": "Bond market nears recession signal, hard numbers that unsettle investors."
+    },
+    {
+     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+     "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+     "source": "CNBC",
+     "time": "2026-12-14T04:25:20.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 8,
+     "why": "Trump floats going on the offensive against Iran in tenth month."
+    },
+    {
+     "title": "Race to find survivors as dozens feared trapped in India coal mine",
+     "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+     "source": "BBC World",
+     "time": "2026-12-14T06:57:45.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Methane explosion at West Bengal coal mine, around 50 workers trapped."
+    },
+    {
+     "title": "Military Sensor Recorded 'Area of Contrast Resembling a Six-Pointed Star' Over Yellow Sea in 2025 UAP Files",
+     "link": "https://www.ibtimes.co.uk/pentagon-footage-six-pointed-shape-yellow-sea-1838497",
+     "source": "International Business Times UK",
+     "time": "2026-12-14T03:12:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Pentagon UAP files show military sensor tracking six-pointed star anomaly."
+    },
+    {
+     "title": "ABC Bank Becomes Kenya’s First Bank Failure in a Decade. Which Others Since 1990?",
+     "link": "https://kenyanwallstreet.com/abc-bank-becomes-kenyas-first-bank-failure-in-a-decade-which-others-since-1990",
+     "source": "Kenyan Wall Street",
+     "time": "2026-12-14T02:51:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "Kenya's first bank failure in a decade, a fresh financial system failure."
+    },
+    {
+     "title": "Lessons from the Iran war: Home Front Command revises civil defense policy",
+     "link": "https://www.israelnationalnews.com/news/438585",
+     "source": "Israel National News",
+     "time": "2026-12-13T23:59:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "Israel's Home Front Command revises civil defense rules after Iran war lessons."
+    },
+    {
+     "title": "UK accuses Russia of cyber-attack on its energy sector, but Moscow says claims 'groundless'",
+     "link": "https://www.bbc.com/news/live/c6n0lj42850qt",
+     "source": "BBC",
+     "time": "2026-12-13T22:59:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 7,
+     "why": "UK accuses Russian FSB of cyberattack on energy sector, sanctions unit."
+    },
+    {
+     "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+     "link": "https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk",
+     "source": "CNN",
+     "time": "2026-12-13T22:33:00.000Z",
+     "desk": "tech",
+     "tag": "",
+     "score": 6,
+     "why": "Meta and Microsoft outages hit Instagram, Facebook, WhatsApp, Office services."
+    },
+    {
+     "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+     "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o",
+     "source": "BBC US",
+     "time": "2026-12-13T04:13:21.000Z",
+     "desk": "politics",
+     "tag": "",
+     "score": 6,
+     "why": "Cuban migrant deported to Central African Republic, third-country deportation fallout."
+    }
+   ]
+  },
+  {
    "at": "2026-12-14T03:53:25.686Z",
    "looked_at": 490,
    "items": [
@@ -1153,112 +1259,6 @@
      "tag": "",
      "score": 6,
      "why": "Ryanair breach via payment provider exposes 500,000 customers' personal details"
-    }
-   ]
-  },
-  {
-   "at": "2026-12-12T12:52:56.984Z",
-   "looked_at": 584,
-   "items": [
-    {
-     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
-     "link": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
-     "source": "Associated Press News",
-     "time": "2026-12-11T22:26:00.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 9,
-     "why": "Huge explosives factory blast near Belgrade, over 1,000 injured, fatalities expected."
-    },
-    {
-     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
-     "source": "BBC World",
-     "time": "2026-12-12T11:14:55.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 8,
-     "why": "Ryanair and Jet2 data breach exposes 575,000 passengers' personal data."
-    },
-    {
-     "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-     "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-     "source": "CNBC",
-     "time": "2026-12-11T20:23:20.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Naval blockade could trigger Mideast escalation as Iran runs out of oil revenue."
-    },
-    {
-     "title": "Trump signs national security memo requiring upgrades to federal cyber networks",
-     "link": "https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080",
-     "source": "Politico",
-     "time": "2026-12-11T16:13:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 7,
-     "why": "Trump signs national security memo ordering federal and state cyber network upgrades."
-    },
-    {
-     "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-     "link": "https://www.msn.com/en-us/news/other/trump-offers-iran-300m-medical-lifeline-amid-wartime-shortages-looming-shutdown-report/ar-AA2jnq3r",
-     "source": "Fox News on MSN",
-     "time": "2026-12-11T16:53:12.000Z",
-     "desk": "world",
-     "tag": "wtf",
-     "score": 7,
-     "why": "Iran's IRGC rejects $300M US medicine offer amid wartime shortages and shutdown fears."
-    },
-    {
-     "title": "Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
-     "link": "https://www.aol.co.uk/articles/andy-burnham-refuses-rule-conscription-114100000.html",
-     "source": "AOL.co.uk",
-     "time": "2026-12-12T04:22:00.000Z",
-     "desk": "world",
-     "tag": "urgent",
-     "score": 7,
-     "why": "UK PM won't rule out conscription as Brits told to get ready for WW3."
-    },
-    {
-     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-     "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-     "source": "CNBC",
-     "time": "2026-12-11T19:52:02.000Z",
-     "desk": "money",
-     "tag": "headline",
-     "score": 6,
-     "why": "Fed's Goolsbee says inflation getting worse; Waller pushes for more hikes."
-    },
-    {
-     "title": "\"We've already seen three million pages\": Trump dismisses new Epstein bill as 'wasted time' despite near-unanimous House and Senate approval",
-     "link": "https://www.primetimer.com/features/weve-already-seen-three-million-pages-trump-dismisses-new-epstein-bill-as-wasted-time-despite-near-unanimous-house-and-senate-approval",
-     "source": "PRIMETIMER",
-     "time": "2026-12-11T23:01:00.000Z",
-     "desk": "politics",
-     "tag": "sus",
-     "score": 6,
-     "why": "Trump calls new Epstein files bill 'a lot of time wasted' despite near-unanimous passage."
-    },
-    {
-     "title": "Bird Flu Suspected in North Dakota, Detected in Oklahoma",
-     "link": "https://ijr.com/discover/health-2026-12-09-preliminary-tests-detect-flu-grand-lake-birds-06bff6fa",
-     "source": "Independent Journal Review",
-     "time": "2026-12-12T00:52:00.000Z",
-     "desk": "anomaly",
-     "tag": "",
-     "score": 6,
-     "why": "Bird flu suspected in North Dakota and confirmed in Oklahoma cormorants, outbreak signs."
-    },
-    {
-     "title": "Musk to build 64-foot wall around Mississippi data center to block out noise",
-     "link": "https://thehill.com/policy/technology/6275575-musk-builds-ai-data-center-wall/",
-     "source": "The Hill",
-     "time": "2026-12-11T12:39:00.000Z",
-     "desk": "anomaly",
-     "tag": "lol",
-     "score": 5,
-     "why": "Musk building a 64-foot wall around a Mississippi data center to block noise."
     }
    ]
   }

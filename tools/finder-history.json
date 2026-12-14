@@ -2062,5 +2062,65 @@
   "source": "Yahoo News Australia",
   "desk": "tech",
   "at": "2026-12-14T03:53:25.686Z"
+ },
+ "aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant": {
+  "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+  "source": "Al Jazeera",
+  "desk": "world",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/bond-market-closest-in-two-years-to-triggering-recession-indicator-bcfjvdfbwpe3e8uhzxm8": {
+  "title": "Bond market closest in two years to triggering recession indicator",
+  "source": "MarketWatch",
+  "desk": "money",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html": {
+  "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+  "source": "CNBC",
+  "desk": "world",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "bbc.co.uk/news/articles/c32l5875vrpqo": {
+  "title": "Race to find survivors as dozens feared trapped in India coal mine",
+  "source": "BBC World",
+  "desk": "anomaly",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "ibtimes.co.uk/pentagon-footage-six-pointed-shape-yellow-sea-1838497": {
+  "title": "Military Sensor Recorded 'Area of Contrast Resembling a Six-Pointed Star' Over Yellow Sea in 2025 UAP Files",
+  "source": "International Business Times UK",
+  "desk": "anomaly",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "kenyanwallstreet.com/abc-bank-becomes-kenyas-first-bank-failure-in-a-decade-which-others-since-1990": {
+  "title": "ABC Bank Becomes Kenya’s First Bank Failure in a Decade. Which Others Since 1990?",
+  "source": "Kenyan Wall Street",
+  "desk": "money",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "israelnationalnews.com/news/438585": {
+  "title": "Lessons from the Iran war: Home Front Command revises civil defense policy",
+  "source": "Israel National News",
+  "desk": "world",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "bbc.com/news/live/c6n0lj42850qt": {
+  "title": "UK accuses Russia of cyber-attack on its energy sector, but Moscow says claims 'groundless'",
+  "source": "BBC",
+  "desk": "tech",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk": {
+  "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+  "source": "CNN",
+  "desk": "tech",
+  "at": "2026-12-14T12:52:47.184Z"
+ },
+ "bbc.co.uk/news/videos/cq4gn63p2d35o": {
+  "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+  "source": "BBC US",
+  "desk": "politics",
+  "at": "2026-12-14T12:52:47.184Z"
  }
 }
