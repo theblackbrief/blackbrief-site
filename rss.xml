@@ -6,7 +6,7 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 14:03:13 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 14:03:45 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
@@ -14,11 +14,20 @@
    <link>https://theblackbrief.com/</link>
   </image>
   <item>
-   <title>cnbc.com</title>
+   <title>Microsoft and Meta products, including Instagram and WhatsApp, suffer outages</title>
+   <link>https://theblackbrief.com/p/p1fnb0/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/p1fnb0/</guid>
+   <pubDate>Mon, 14 Dec 2026 14:03:45 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;Microsoft and Meta products, including Instagram and WhatsApp, suffer outages&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk&quot;&gt;read on cnn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/p1fnb0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran</title>
    <link>https://theblackbrief.com/p/1o276ix/</link>
    <guid isPermaLink="true">https://theblackbrief.com/p/1o276ix/</guid>
    <pubDate>Mon, 14 Dec 2026 14:03:13 GMT</pubDate>
-   <description>&lt;p&gt;cnbc.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o276ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+   <category>politics</category>
+   <description>&lt;p&gt;'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o276ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
    <title>Bond market closest in two years to triggering recession indicator</title>
