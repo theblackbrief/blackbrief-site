@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T00:52:49.886Z",
+   "looked_at": 529,
+   "items": [
+    {
+     "title": "Woolworths’ offshore expansion under scrutiny as cyber crisis threatens Christmas",
+     "link": "https://tickernews.co/woolworths-offshore-expansion-under-scrutiny-as-cyber-crisis-threatens-christmas/",
+     "source": "Ticker News",
+     "time": "2026-12-13T11:59:00.000Z",
+     "desk": "tech",
+     "tag": "headline",
+     "score": 8,
+     "why": "Woolworths cyber crisis threatens Christmas, with daily losses and locked-out customers."
+    },
+    {
+     "title": "Microsoft works to restore Azure Storage after global outage",
+     "link": "https://tickernews.co/microsoft-works-to-restore-azure-storage-after-global-outage/",
+     "source": "Ticker News",
+     "time": "2026-12-13T12:21:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "Global Azure Storage outage hits multiple regions, showing major infrastructure failing."
+    },
+    {
+     "title": "IRGC claims it shot down 21st US MQ-1 drone - state media",
+     "link": "https://www.iranintl.com/en/202612131289",
+     "source": "Iran International",
+     "time": "2026-12-13T15:07:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 7,
+     "why": "IRGC claims it downed a 21st US drone, adding to the war's escalation."
+    },
+    {
+     "title": "Feds Found Nearly 6,000 Ineligible Noncitizens In Federal Housing. A Boston Judge Just Blocked The Fix",
+     "link": "https://www.zerohedge.com/political/feds-found-nearly-6000-ineligible-noncitizens-federal-housing-boston-judge-just-blocked",
+     "source": "ZeroHedge",
+     "time": "2026-12-13T22:50:00.000Z",
+     "desk": "politics",
+     "tag": "sus",
+     "score": 7,
+     "why": "Nearly 6,000 ineligible noncitizens found in federal housing, then blocked by judge."
+    },
+    {
+     "title": "UK house prices slashed in biggest monthly fall for over a decade",
+     "link": "https://www.aol.com/articles/uk-house-prices-slashed-biggest-000112000.html",
+     "source": "AOL",
+     "time": "2026-12-13T16:00:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 7,
+     "why": "UK house prices fall at biggest monthly rate in over a decade."
+    },
+    {
+     "title": "Russia set to step up hybrid attacks on NATO, UK spies say",
+     "link": "https://ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say/",
+     "source": "UK Defence Journal",
+     "time": "2026-12-13T16:30:00.000Z",
+     "desk": "world",
+     "tag": "headline",
+     "score": 6,
+     "why": "UK spies warn Russia will step up hybrid attacks on NATO states."
+    },
+    {
+     "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
+     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/13/why-does-trump-media-keep-sending-bitcoin-to-binance-is-it-selling-to-cover-debt/",
+     "source": "24/7 Wall St.",
+     "time": "2026-12-13T10:01:00.000Z",
+     "desk": "money",
+     "tag": "sus",
+     "score": 6,
+     "why": "Trump Media keeps moving bitcoin to Binance, raising debt-pressure questions."
+    },
+    {
+     "title": "Monash IVF says stolen patient data published online",
+     "link": "https://www.afr.com/companies/healthcare-and-fitness/monash-iv-says-stolen-patient-data-published-online-20261214-p61m6g",
+     "source": "Australian Financial Review",
+     "time": "2026-12-13T14:28:00.000Z",
+     "desk": "tech",
+     "tag": "",
+     "score": 6,
+     "why": "Monash IVF says stolen patient data was published online, a disturbing breach."
+    },
+    {
+     "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
+     "link": "https://www.foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs",
+     "source": "Fox News",
+     "time": "2026-12-13T03:00:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 6,
+     "why": "Lawmakers launch UFO probe over egg-shaped objects and exotic materials."
+    },
+    {
+     "title": "Escaped tiger recaptured alive in India after a week on loose",
+     "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+     "source": "BBC World",
+     "time": "2026-12-13T02:25:54.000Z",
+     "desk": "anomaly",
+     "tag": "lol",
+     "score": 6,
+     "why": "Escaped tiger recaptured alive after a week on the loose, using goats and drones."
+    }
+   ]
+  },
+  {
    "at": "2026-12-13T21:53:08.312Z",
    "looked_at": 525,
    "items": [
@@ -1203,162 +1309,6 @@
      "tag": "headline",
      "score": 5,
      "why": "Chicago Fed warns inflation worsening in disturbing ways."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-11T22:09:48.822Z",
-   "looked_at": 585,
-   "items": [
-    {
-     "title": "Burnham: I’m stockpiling dog food and water",
-     "link": "https://www.yahoo.com/news/politics/articles/burnham-m-stockpiling-dog-food-203115614.html",
-     "source": "Yahoo",
-     "time": "2026-12-11T12:31:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 9,
-     "why": "UK PM stockpiling water and dog food for cyber and emergency threats."
-    },
-    {
-     "title": "‘Never seen this before’: Cyberattacks expected to get worse",
-     "link": "https://www.nbcnews.com/politics/national-security/never-seen-cyberattacks-expected-get-worse-rcna614116",
-     "source": "NBC News",
-     "time": "2026-12-11T12:34:00.000Z",
-     "desk": "tech",
-     "tag": "headline",
-     "score": 9,
-     "why": "Chinese-linked hackers penetrated multiple federal agencies in three weeks."
-    },
-    {
-     "title": "Car bomb in central Kyiv kills 4, including a senior Ukrainian military commander",
-     "link": "https://www.ocregister.com/2026/12/11/russian-strike-ukraine-bus/",
-     "source": "Orange County Register",
-     "time": "2026-12-11T07:00:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Kyiv car bomb kills senior Ukrainian military commander, possible targeted assassination."
-    },
-    {
-     "title": "U.S. Reportedly Offered to Facilitate Aid to Iran Amid a Flu Outbreak. Tehran Said No.",
-     "link": "https://www.yahoo.com/news/world/articles/u-reportedly-offered-facilitate-aid-211644038.html",
-     "source": "Yahoo",
-     "time": "2026-12-11T13:16:00.000Z",
-     "desk": "world",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Tehran reportedly rejected US aid offer amid flu outbreak and fuel shortages."
-    },
-    {
-     "title": "New UFO files reveal alleged encounter with alien bodies at US military base",
-     "link": "https://www.thenews.com.pk/latest/1427343-new-ufo-files-reveal-alleged-encounter-with-alien-bodies-at-us-military-base",
-     "source": "The News International",
-     "time": "2026-12-11T10:59:00.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "New Pentagon UFO files allege alien bodies recovered at a US military base."
-    },
-    {
-     "title": "Norway rations UK electricity supply",
-     "link": "https://www.yahoo.com/news/world/articles/norway-rations-uk-electricity-supply-185110727.html",
-     "source": "Yahoo",
-     "time": "2026-12-11T10:51:00.000Z",
-     "desk": "money",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Norway restricts power exports to Britain, grid strain this winter."
-    },
-    {
-     "title": "Highly contagious: 2026 measles cases triple that of 2025 as virus runs rampant in the US",
-     "link": "https://www.mlive.com/news/2026/12/highly-contagious-2026-measles-cases-triple-that-of-2025-as-virus-runs-rampant-in-the-us.html",
-     "source": "mlive",
-     "time": "2026-12-11T03:29:00.000Z",
-     "desk": "anomaly",
-     "tag": "headline",
-     "score": 8,
-     "why": "US measles cases nearly 7,000 in 2026, tripling 2025, elimination status lost."
-    },
-    {
-     "title": "Russians Kill 25 People in Drone Attacks on Two Buses in Zaporizhzhia",
-     "link": "https://militarnyi.com/en/news/russians-kill-25-people-drone-attacks-buses-zaporizhzhia/",
-     "source": "militarnyi",
-     "time": "2026-12-11T12:12:00.000Z",
-     "desk": "world",
-     "tag": "",
-     "score": 7,
-     "why": "Russian drones kill 25 in Zaporizhzhia bus attacks, civilian casualties."
-    },
-    {
-     "title": "Illinois Scrambles To Restore Main Payments System After \"Suspicious Activity\" Triggers Shutdown",
-     "link": "https://www.zerohedge.com/technology/illinois-scrambles-restore-main-payments-system-after-suspicious-activity-triggers",
-     "source": "ZeroHedge",
-     "time": "2026-12-11T19:25:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Illinois payments system shut down over suspicious activity, scrambling to restore."
-    },
-    {
-     "title": "Czech government shuts down IT systems to contain cyberattack",
-     "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-     "source": "BleepingComputer",
-     "time": "2026-12-11T18:20:25.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 7,
-     "why": "Czech government takes IT systems offline after serious cyberattack."
-    },
-    {
-     "title": "Russia's 'Doomsday Radio' broadcasts 23 mysterious messages with a weapon of war buried in the code",
-     "link": "https://www.dailymail.com/sciencetech/article-16362687/russia-doomsday-radio-secret-messages.html",
-     "source": "Daily Mail",
-     "time": "2026-12-11T09:59:00.000Z",
-     "desk": "world",
-     "tag": "sus",
-     "score": 7,
-     "why": "Russia's mysterious radio sends coded messages with weapon hidden in code."
-    },
-    {
-     "title": "Texas Buys $500 Million Of Gold Bars With Rainy Day Fund As Comptroller Says \"I Don't Trust US Fiat Currency\"",
-     "link": "https://www.zerohedge.com/markets/texas-buys-500-million-gold-bars-rainy-day-fund-comptroller-says-i-dont-trust-us-fiat",
-     "source": "ZeroHedge",
-     "time": "2026-12-11T17:55:00.000Z",
-     "desk": "money",
-     "tag": "huh",
-     "score": 7,
-     "why": "Texas buys $500M gold bars, comptroller says he doesn't trust fiat."
-    },
-    {
-     "title": "Redfin flags 5 U.S. metros where home prices fall as much as 11.5%",
-     "link": "https://www.thestreet.com/real-estate/redfin-city-metros-biggest-home-price-drops",
-     "source": "TheStreet",
-     "time": "2026-12-11T06:03:00.000Z",
-     "desk": "money",
-     "tag": "",
-     "score": 7,
-     "why": "Redfin flags five metros where home prices fall up to 11.5%."
-    },
-    {
-     "title": "Newsom Just Ordered California To Prepare A Kill Switch For 'Rogue AI' - Here's What Spooked Him",
-     "link": "https://www.zerohedge.com/political/california-wants-state-minders-every-big-ai-lab-anthropic-broadly-happy",
-     "source": "ZeroHedge",
-     "time": "2026-12-11T19:14:25.000Z",
-     "desk": "tech",
-     "tag": "wtf",
-     "score": 7,
-     "why": "Newsom orders California to prepare kill switch for rogue AI."
-    },
-    {
-     "title": "Two Days After Hiking, Warsh's Fed Restarts \"Not QE\" With $10 Billion In Bill Purchases",
-     "link": "https://www.zerohedge.com/markets/two-days-after-hiking-warshs-fed-restarts-not-qe-10-billion-bill-purchases",
-     "source": "ZeroHedge",
-     "time": "2026-12-11T20:35:47.000Z",
-     "desk": "money",
-     "tag": "huh",
-     "score": 7,
-     "why": "Two days after hiking, Fed restarts bill purchases, calling it not QE."
     }
    ]
   }

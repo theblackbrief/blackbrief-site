@@ -1942,5 +1942,65 @@
   "source": "Daily Mail",
   "desk": "anomaly",
   "at": "2026-12-13T21:53:08.312Z"
+ },
+ "tickernews.co/woolworths-offshore-expansion-under-scrutiny-as-cyber-crisis-threatens-christmas": {
+  "title": "Woolworths’ offshore expansion under scrutiny as cyber crisis threatens Christmas",
+  "source": "Ticker News",
+  "desk": "tech",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "tickernews.co/microsoft-works-to-restore-azure-storage-after-global-outage": {
+  "title": "Microsoft works to restore Azure Storage after global outage",
+  "source": "Ticker News",
+  "desk": "tech",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "iranintl.com/en/202612131289": {
+  "title": "IRGC claims it shot down 21st US MQ-1 drone - state media",
+  "source": "Iran International",
+  "desk": "world",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "zerohedge.com/political/feds-found-nearly-6000-ineligible-noncitizens-federal-housing-boston-judge-just-blocked": {
+  "title": "Feds Found Nearly 6,000 Ineligible Noncitizens In Federal Housing. A Boston Judge Just Blocked The Fix",
+  "source": "ZeroHedge",
+  "desk": "politics",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "aol.com/articles/uk-house-prices-slashed-biggest-000112000.html": {
+  "title": "UK house prices slashed in biggest monthly fall for over a decade",
+  "source": "AOL",
+  "desk": "money",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say": {
+  "title": "Russia set to step up hybrid attacks on NATO, UK spies say",
+  "source": "UK Defence Journal",
+  "desk": "world",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "247wallst.com/investing/cryptocurrency/2026/12/13/why-does-trump-media-keep-sending-bitcoin-to-binance-is-it-selling-to-cover-debt": {
+  "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt?",
+  "source": "24/7 Wall St.",
+  "desk": "money",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "afr.com/companies/healthcare-and-fitness/monash-iv-says-stolen-patient-data-published-online-20261214-p61m6g": {
+  "title": "Monash IVF says stolen patient data published online",
+  "source": "Australian Financial Review",
+  "desk": "tech",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "foxnews.com/us/lawmakers-launch-ufo-probe-demand-answers-egg-shaped-objects-levitating-materials-amid-pentagon-docs": {
+  "title": "Lawmakers launch UFO probe to demand answers on egg-shaped objects, levitating materials amid Pentagon docs",
+  "source": "Fox News",
+  "desk": "anomaly",
+  "at": "2026-12-14T00:52:49.886Z"
+ },
+ "bbc.co.uk/news/articles/c6eq4ee2e997o": {
+  "title": "Escaped tiger recaptured alive in India after a week on loose",
+  "source": "BBC World",
+  "desk": "anomaly",
+  "at": "2026-12-14T00:52:49.886Z"
  }
 }
