@@ -2182,5 +2182,65 @@
   "source": "Daily Mail",
   "desk": "tech",
   "at": "2026-12-14T15:52:58.483Z"
+ },
+ "jsonline.com/story/money/real-estate/2026/12/14/phoenix-home-sales-november-2026-housing-market/93167102007": {
+  "title": "Metro Phoenix home sales plunge. Why experts aren't fearing a crash",
+  "source": "Milwaukee Journal Sentinel",
+  "desk": "money",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "ibtimes.co.uk/canada-uap-disclosure-bank-runs-oil-gas-1838604": {
+  "title": "MPs Vote 11-0 To Study Sky Canada UAP Report as Analyst Warns of Bank Runs and Oil-Sector Shocks",
+  "source": "International Business Times UK",
+  "desk": "anomaly",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html": {
+  "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+  "source": "CNBC",
+  "desk": "world",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "therecord.media/iran-cyberattacks-france-eu": {
+  "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+  "source": "The Record",
+  "desk": "world",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks": {
+  "title": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+  "source": "CNN",
+  "desk": "tech",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "zerohedge.com/political/most-ever-trump-team-yanks-400000-visas-9500-birth-tourists": {
+  "title": "\"The Most Ever\": Trump Team Yanks 400,000+ Visas, 9,500 From Birth-Tourists",
+  "source": "ZeroHedge",
+  "desk": "politics",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html": {
+  "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+  "source": "CNBC",
+  "desk": "money",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "bbc.co.uk/news/articles/c6p9d30727jro": {
+  "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+  "source": "BBC World",
+  "desk": "anomaly",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece": {
+  "title": "Ecuador declares 90-day national emergency over El Nino",
+  "source": "The Hindu",
+  "desk": "anomaly",
+  "at": "2026-12-14T18:52:43.326Z"
+ },
+ "eastbaytimes.com/2026/12/14/iran-drone-attack-kuwait-air-base-mideast-news": {
+  "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news",
+  "source": "East Bay Times",
+  "desk": "world",
+  "at": "2026-12-14T18:52:43.326Z"
  }
 }

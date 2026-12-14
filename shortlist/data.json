@@ -1,6 +1,112 @@
 {
  "runs": [
   {
+   "at": "2026-12-14T18:52:43.326Z",
+   "looked_at": 578,
+   "items": [
+    {
+     "title": "Metro Phoenix home sales plunge. Why experts aren't fearing a crash",
+     "link": "https://www.jsonline.com/story/money/real-estate/2026/12/14/phoenix-home-sales-november-2026-housing-market/93167102007/",
+     "source": "Milwaukee Journal Sentinel",
+     "time": "2026-12-14T05:16:00.000Z",
+     "desk": "money",
+     "tag": "headline",
+     "score": 9,
+     "why": "Existing home sales lowest since 2010; hard housing numbers Ryan wants."
+    },
+    {
+     "title": "MPs Vote 11-0 To Study Sky Canada UAP Report as Analyst Warns of Bank Runs and Oil-Sector Shocks",
+     "link": "https://www.ibtimes.co.uk/canada-uap-disclosure-bank-runs-oil-gas-1838604",
+     "source": "International Business Times UK",
+     "time": "2026-12-14T06:43:00.000Z",
+     "desk": "anomaly",
+     "tag": "huh",
+     "score": 8,
+     "why": "Canadian MPs studying UAP report; analyst warns of bank runs."
+    },
+    {
+     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+     "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+     "source": "CNBC",
+     "time": "2026-12-14T15:00:11.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 8,
+     "why": "UK officially blames Russia for energy-sector cyberattack; official statement."
+    },
+    {
+     "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+     "link": "https://therecord.media/iran-cyberattacks-france-eu",
+     "source": "The Record",
+     "time": "2026-12-14T14:30:00.000Z",
+     "desk": "world",
+     "tag": "",
+     "score": 8,
+     "why": "EU sanctions Iranian cyber unit over supermarket and fridge sabotage."
+    },
+    {
+     "title": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks",
+     "link": "https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks",
+     "source": "CNN",
+     "time": "2026-12-14T09:00:00.000Z",
+     "desk": "tech",
+     "tag": "urgent",
+     "score": 8,
+     "why": "FBI busts group behind cyberattacks on US schools, hospitals, banks."
+    },
+    {
+     "title": "\"The Most Ever\": Trump Team Yanks 400,000+ Visas, 9,500 From Birth-Tourists",
+     "link": "https://www.zerohedge.com/political/most-ever-trump-team-yanks-400000-visas-9500-birth-tourists",
+     "source": "ZeroHedge",
+     "time": "2026-12-14T18:45:00.000Z",
+     "desk": "politics",
+     "tag": "headline",
+     "score": 7,
+     "why": "400,000+ visas yanked, including 9,500 birth-tourist visas; hard immigration numbers."
+    },
+    {
+     "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+     "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+     "source": "CNBC",
+     "time": "2026-12-14T10:45:51.000Z",
+     "desk": "money",
+     "tag": "",
+     "score": 7,
+     "why": "Hedge fund bets against life insurers' private credit, echoing 2008."
+    },
+    {
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+     "source": "BBC World",
+     "time": "2026-12-14T15:03:43.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "China quake kills 61 as buildings collapse and survivors remain trapped."
+    },
+    {
+     "title": "Ecuador declares 90-day national emergency over El Nino",
+     "link": "https://www.thehindu.com/news/international/ecuador-declares-90-day-national-emergency-over-el-nino/article71812965.ece",
+     "source": "The Hindu",
+     "time": "2026-12-13T22:15:00.000Z",
+     "desk": "anomaly",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Ecuador declares 90-day national emergency over El Niño floods, $980M mobilized."
+    },
+    {
+     "title": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news",
+     "link": "https://www.eastbaytimes.com/2026/12/14/iran-drone-attack-kuwait-air-base-mideast-news/",
+     "source": "East Bay Times",
+     "time": "2026-12-14T09:04:00.000Z",
+     "desk": "world",
+     "tag": "urgent",
+     "score": 7,
+     "why": "Iran drone attack on Kuwait air base used by US forces; escalating strikes."
+    }
+   ]
+  },
+  {
    "at": "2026-12-14T15:52:58.483Z",
    "looked_at": 565,
    "items": [
@@ -1163,102 +1269,6 @@
      "tag": "",
      "score": 5,
      "why": "Gundlach sees credit stress building after latest Fed rate hike."
-    }
-   ]
-  },
-  {
-   "at": "2026-12-12T18:52:36.413Z",
-   "looked_at": 478,
-   "items": [
-    {
-     "title": "Why 'building a wall around the welfare state' won't stop massive immigrant cost exposed by new study: expert",
-     "link": "https://www.yahoo.com/news/us/articles/why-building-wall-around-welfare-100042590.html",
-     "source": "Yahoo",
-     "time": "2026-12-12T02:00:00.000Z",
-     "desk": "politics",
-     "tag": "headline",
-     "score": 9,
-     "why": "Foreign-born workers gained 903,000 jobs as native-born lost 976,000"
-    },
-    {
-     "title": "Woolworths Cyberattack Empties Australian Shelves as Supplier Deliveries Slashed 50%",
-     "link": "https://aiweekly.co/alerts/woolworths-cyberattack-empties-australian-shelves-as-supplier-deliveries",
-     "source": "aiweekly",
-     "time": "2026-12-12T01:30:00.000Z",
-     "desk": "tech",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Woolworths cyberattack empties shelves, supplier deliveries slashed 50%, systems offline"
-    },
-    {
-     "title": "Deadly sickness sweeping California has killed nearly 400 — as doctors reveal terrifying trend",
-     "link": "https://nypost.com/2026/12/12/us-news/california-flu-deaths-hit-nearly-400-amid-bay-area-sacramento-surges/",
-     "source": "New York Post",
-     "time": "2026-12-12T18:42:28.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Unusual sickness wave in California killed nearly 400, hospitalized over 15,300"
-    },
-    {
-     "title": "Pentagon Withheld Scale Of Casualties From Iranian Strike On US Base In Kuwait",
-     "link": "https://www.zerohedge.com/geopolitical/pentagon-withheld-scale-casualties-iranian-strike-us-base",
-     "source": "ZeroHedge",
-     "time": "2026-12-12T16:30:00.000Z",
-     "desk": "world",
-     "tag": "sus",
-     "score": 8,
-     "why": "Pentagon allegedly withheld casualty scale from Iranian strike on Kuwait base"
-    },
-    {
-     "title": "'Worse Than The Cold War': Medvedev Tells Visiting MEPs Russia Could Answer Mass Conventional Strikes With Nukes",
-     "link": "https://www.zerohedge.com/geopolitical/worse-cold-war-medvedev-tells-visiting-meps-russia-could-answer-mass-conventional",
-     "source": "ZeroHedge",
-     "time": "2026-12-12T08:30:00.000Z",
-     "desk": "world",
-     "tag": "headline",
-     "score": 8,
-     "why": "Medvedev says Russia could answer mass conventional strikes with nukes"
-    },
-    {
-     "title": "Early morning inferno destroys historic 170-year-old Sacramento-area train station",
-     "link": "https://nypost.com/2026/12/12/us-news/fire-guts-historic-170-year-old-sacramento-area-train-depot/",
-     "source": "New York Post",
-     "time": "2026-12-12T18:38:28.000Z",
-     "desk": "anomaly",
-     "tag": "wtf",
-     "score": 8,
-     "why": "Declassified files reportedly show CIA hid potential cancer cure"
-    },
-    {
-     "title": "Trump's Christian coalition disintegrates as ex-porn star and glamorous influencer leave Charlie Kirk 'rolling in his grave'",
-     "link": "https://www.dailymail.com/news/article-16357021/donald-trump-christian-coalition-maga-tpusa-emily-wilson-nayla-ray.html",
-     "source": "Daily Mail",
-     "time": "2026-12-12T18:40:07.000Z",
-     "desk": "anomaly",
-     "tag": "urgent",
-     "score": 8,
-     "why": "Los Angeles state of emergency with multiple evacuation orders issued"
-    },
-    {
-     "title": "Eritreans flee to the mountains as military call-up intensifies",
-     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-     "source": "BBC World",
-     "time": "2026-12-11T18:56:18.000Z",
-     "desk": "world",
-     "tag": "",
-     "score": 6,
-     "why": "Eritreans fleeing to mountains as military call-up intensifies, targeting school dropouts"
-    },
-    {
-     "title": "Alien Body at Minot Air Force Base? Newly Released UFO Email Revives 1960s Crash Claim",
-     "link": "https://www.ibtimes.sg/alien-body-minot-air-force-base-newly-released-ufo-email-revives-1960s-crash-claim-97429",
-     "source": "International Business Times Singapore",
-     "time": "2026-12-12T01:09:00.000Z",
-     "desk": "anomaly",
-     "tag": "huh",
-     "score": 6,
-     "why": "Newly released UFO email revives Minot Air Force Base alien body claim"
     }
    ]
   }
