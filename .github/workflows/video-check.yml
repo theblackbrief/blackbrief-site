@@ -1,0 +1,32 @@
+# TEMPORARY (Dec 2026): checks the video lookups in tools/video.js against the
+# real sites from GitHub's machines. Removed before the pull request merges.
+name: video lookup check
+on:
+  push:
+    branches: [claude/project-thread-oht538]
+    paths: [tools/video.js, .github/workflows/video-check.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: look up sample videos
+        run: |
+          node -e '
+          const v = require("./tools/video.js");
+          (async () => {
+            const urls = ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/jNQXAC9IVRw?t=5", "https://vimeo.com/76979871"];
+            try {
+              const h = await (await fetch("https://rumble.com/", { headers: { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15" } })).text();
+              const m = h.match(/href="(\/v[a-z0-9]+-[^"]+\.html)/i);
+              console.log("rumble home page:", h.length, "chars, first video:", m && m[1]);
+              if (m) urls.push("https://rumble.com" + m[1]);
+            } catch (e) { console.log("rumble home failed", e.message); }
+            for (const u of urls) {
+              const x = v.videoOf(u);
+              const r = await v.lookupVideo(x, u);
+              console.log(u, JSON.stringify(x), "=>", JSON.stringify(r));
+            }
+          })();'

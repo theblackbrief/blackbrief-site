@@ -14,6 +14,7 @@ on:
       - tools/build-share.js
       - tools/housekeep.js
       - tools/share-image.js
+      - tools/video.js
       - .github/workflows/share-pages.yml
   schedule:
     - cron: '17 */6 * * *' # every 6 hours (00:17, 06:17, 12:17, 18:17 UTC)
