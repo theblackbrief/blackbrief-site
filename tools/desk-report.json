@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 4,
   "politics": 8,
-  "world": 16,
+  "world": 17,
   "money": 8,
   "tech": 12,
   "anomaly": 13
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 54,
+  "words": 55,
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  Putin says “Satan II” nuclear missile now on duty ahead of G20",
   "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
   "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
   "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
@@ -38,8 +39,7 @@
   "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…",
   "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
   "/anomaly (words)  @dougamacgregor: BREAKING: State of Emergency declared in Maryland.",
-  "/tech (words)  Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
-  "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon"
+  "/tech (words)  Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI"
  ],
  "accounts_without_a_desk": [
   {
