@@ -5,16 +5,17 @@
   "politics": 9,
   "world": 17,
   "money": 9,
-  "tech": 12,
-  "anomaly": 13
+  "tech": 13,
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 57,
-  "words_over_account": 0
+  "words": 56,
+  "words_over_account": 1
  },
  "newest": [
+  "/tech (over_account)  @HormuzLetter: BREAKING: JPMorgan and Microsoft warn of major AI cyberattack targeting US critical infrastruc…",
   "/politics (words)  Aide Claims White House Offered ‘Absolutely Whatever They Want’ to Halt Epstein Bill Ahead of Trump Deadline",
   "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.",
   "unfiled (-)  https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
@@ -38,8 +39,7 @@
   "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks",
   "/anomaly (words)  A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
   "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
-  "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…",
-  "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…"
+  "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…"
  ],
  "accounts_without_a_desk": [
   {
@@ -65,13 +65,6 @@
    "filed_by_words": [
     "tech",
     "money"
-   ]
-  },
-  {
-   "handle": "@911newsbreaks",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
    ]
   },
   {
