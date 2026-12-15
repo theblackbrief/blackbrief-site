@@ -76,7 +76,37 @@ function content(post, entry, handle, domain) {
     const t = noEmoji(post.label || entry.title || '');
     return t ? { top: domain, desk, kicker: '', text: t, edge } : null;
   }
-  return null; // videos keep their YouTube thumbnail
+  if (post.kind === 'video') {
+    // VIDEO PICTURES (Dec 2026): the still frame with a play button and the
+    // length on the left, the kicker and title on the right. The still is
+    // fetched by build-share.js and handed over as stillData just before
+    // drawing; without a title there is nothing worth drawing.
+    const t = noEmoji(post.label || entry.title || '');
+    if (!t) return null;
+    const v = post.video || {};
+    const len = lengthText(entry.dur);
+    return {
+      top: noEmoji(entry.author || '') || domain, desk, text: t, edge,
+      kicker: (entry.dur >= 20 * 60 ? 'long-form' : 'video') + (len ? ' // ' + len : ''),
+      video: true, clock: entry.dur ? clock(entry.dur) : '',
+      still: v.site === 'youtube' ? 'https://i.ytimg.com/vi/' + v.id + '/maxresdefault.jpg' : String(entry.image || ''),
+      still2: v.site === 'youtube' ? 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg' : ''
+    };
+  }
+  return null;
+}
+function lengthText(sec) {
+  sec = Math.round(Number(sec) || 0);
+  if (sec <= 0) return '';
+  if (sec < 60) return sec + ' sec';
+  const all = Math.round(sec / 60), h = Math.floor(all / 60), m = all % 60;
+  return h ? h + ' hr' + (m ? ' ' + m + ' min' : '') : m + ' min';
+}
+function clock(sec) {
+  sec = Math.round(Number(sec) || 0);
+  const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), x = sec % 60;
+  const p = n => (n < 10 ? '0' : '') + n;
+  return h ? h + ':' + p(m) + ':' + p(x) : m + ':' + p(x);
 }
 
 function html(c) {
@@ -102,10 +132,17 @@ body{position:relative} /* the card is placed within the page, never the window 
 .brand{font-family:'Zilla Slab';font-weight:700;font-size:34px;color:#fff;letter-spacing:0}
 .brand span{color:${RED}}
 .site{font-family:'Zilla Slab';font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:#888}
+.vid{flex:1;display:flex;align-items:center;gap:40px;min-height:0;padding:26px 0}
+.still{position:relative;flex:0 0 560px;height:315px;background:#111;border-radius:4px;overflow:hidden}
+.still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.still svg{position:absolute;left:50%;top:50%;width:96px;height:96px;margin:-48px 0 0 -48px}
+.still .len{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.82);color:#fff;font-family:'Zilla Slab';font-weight:700;font-size:22px;letter-spacing:.12em;padding:6px 10px;border-radius:3px}
+.vid .mid{padding:0;align-items:flex-start;height:100%}
+.vid .text{text-align:left}
 </style></head><body>
 <div class="card${c.edge ? ' edge' : ''}">
 <div class="top${c.centredTop ? ' centred' : ''}"><span class="who">${esc(c.top)}</span>${c.desk ? `<span class="sep">//</span><span class="desk">/${esc(c.desk)}</span>` : ''}</div>
-<div class="mid" id="mid">${c.kicker ? `<div class="kicker">${esc(c.kicker)}</div>` : ''}<div class="text" id="t">${esc(c.text)}</div></div>
+${c.video ? `<div class="vid"><div class="still">${c.stillData ? `<img src="${c.stillData}"/>` : ''}<svg viewBox="0 0 68 68"><circle cx="34" cy="34" r="32" fill="rgba(0,0,0,.55)" stroke="#fff" stroke-width="2"/><path d="M28 22 48 34 28 46Z" fill="#fff"/></svg>${c.clock ? `<span class="len">${esc(c.clock)}</span>` : ''}</div>` : ''}<div class="mid" id="mid">${c.kicker ? `<div class="kicker">${esc(c.kicker)}</div>` : ''}<div class="text" id="t">${esc(c.text)}</div></div>${c.video ? '</div>' : ''}
 <div class="foot"><span class="brand">the <span>/</span> black brief</span><span class="site">theblackbrief.com</span></div>
 </div>
 <script>
@@ -113,9 +150,9 @@ body{position:relative} /* the card is placed within the page, never the window 
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () {
   var t = document.getElementById('t'), mid = document.getElementById('mid');
   var room = function () { return mid.clientHeight - 60 - (t.previousElementSibling ? t.previousElementSibling.offsetHeight + 18 : 0); };
-  var s = 60;
+  var s = ${c.video ? 46 : 60};
   t.style.fontSize = s + 'px';
-  while (s > 30 && t.scrollHeight > room()) { s -= 2; t.style.fontSize = s + 'px'; }
+  while (s > ${c.video ? 26 : 30} && t.scrollHeight > room()) { s -= 2; t.style.fontSize = s + 'px'; }
   if (t.scrollHeight > room()) {
     var words = t.textContent.split(' ');
     while (words.length > 1 && t.scrollHeight > room()) { words.pop(); t.textContent = words.join(' ') + ' …'; }
