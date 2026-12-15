@@ -4,17 +4,18 @@
   "unfiled": 5,
   "politics": 10,
   "world": 18,
-  "money": 9,
+  "money": 10,
   "tech": 13,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 58,
+  "words": 59,
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns | CNN Business",
   "/politics (words)  ICE offering $3K ‘Christmas bonus’ to illegal migrants who self-deport",
   "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
   "/tech (over_account)  @HormuzLetter: BREAKING: JPMorgan and Microsoft warn of major AI cyberattack targeting US critical infrastruc…",
@@ -38,8 +39,7 @@
   "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
   "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
   "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
-  "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks",
-  "/anomaly (words)  A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000"
+  "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks"
  ],
  "accounts_without_a_desk": [
   {
