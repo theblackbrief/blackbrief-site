@@ -1,7 +1,7 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 5,
+  "unfiled": 6,
   "politics": 10,
   "world": 18,
   "money": 10,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  There Is No Good Ending For A.I",
   "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
   "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns | CNN Business",
   "/politics (words)  ICE offering $3K ‘Christmas bonus’ to illegal migrants who self-deport",
@@ -38,8 +39,7 @@
   "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
   "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
-  "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
-  "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'"
+  "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack."
  ],
  "accounts_without_a_desk": [
   {
