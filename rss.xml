@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 18:27:42 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 20:20:48 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>test</title>
+   <link>https://theblackbrief.com/p/1f41jrm/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1f41jrm/</guid>
+   <pubDate>Tue, 15 Dec 2026 20:20:48 GMT</pubDate>
+   <description>&lt;p&gt;test&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://theblackbrief.com/p/1f41jrm/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@thechiefnerd on X</title>
    <link>https://theblackbrief.com/p/12bjo27/</link>
