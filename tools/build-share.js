@@ -33,7 +33,7 @@ const CARD_LOOK = 2; // 2: desk moved next to the handle (Dec 7, 2026)
 const MAX_DRAW = 80;
 // VIDEO_LOOK: raise it after changing what a video lookup finds, so every
 // video is looked up again on the next run.
-const VIDEO_LOOK = 1; // pictures drawn per run at most; the rest wait for the next run
+const VIDEO_LOOK = 2; // 2: length lookup made sturdier (Dec 15, 2026) // pictures drawn per run at most; the rest wait for the next run
 
 // ── DESKS (rebuilt Nov 2026) ──
 // Every post is filed under ONE subject desk, shown in the ticker as

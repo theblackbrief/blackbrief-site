@@ -73,13 +73,13 @@ function lengthText(sec) {
 }
 
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
-async function get(url, extra) {
+async function get(url, extra, ms) {
   try {
     const r = await fetch(url, {
-      signal: AbortSignal.timeout(8000),
+      signal: AbortSignal.timeout(ms || 8000),
       headers: Object.assign({ 'user-agent': UA, 'accept-language': 'en-US,en;q=0.8' }, extra || {})
     });
-    return { status: r.status, text: r.ok ? (await r.text()).slice(0, 1500000) : '' };
+    return { status: r.status, text: r.ok ? (await r.text()).slice(0, 4000000) : '' };
   } catch (e) { return { status: 0, text: '' }; }
 }
 function json(t) { try { return JSON.parse(t); } catch (e) { return null; } }
@@ -122,10 +122,12 @@ async function lookupVideo(v, url) {
     let html = '';
     for (let i = 0; i < 3; i++) {
       if (i) await new Promise(r => setTimeout(r, 2500 * i));
-      html = (await get(watch, { cookie: 'CONSENT=YES+1; SOCS=CAI' })).text;
-      if (!/not a bot/i.test(html)) break;
+      html = (await get(watch, { cookie: 'CONSENT=YES+1; SOCS=CAI' }, 15000)).text; // a big page: allow it time
+      if (/"lengthSeconds":"\d+"/.test(html)) break;
     }
-    const botCheck = /not a bot/i.test(html);
+    // no length on the page at all (a bot check, a slow answer, an odd page):
+    // look again on a later run. A live stream says "lengthSeconds":"0".
+    const noLength = !/"lengthSeconds":"\d+"/.test(html);
     const out = {
       title: oj.title || meta(html, 'og:title'),
       author: oj.author_name || unescapeJson((html.match(/"ownerChannelName":"((?:[^"\\]|\\.)*)"/) || [])[1]),
@@ -138,7 +140,7 @@ async function lookupVideo(v, url) {
       /"status":"(AGE_CHECK_REQUIRED|CONTENT_CHECK_REQUIRED)"/.test(html) ||
       /"reason":"[^"]*(confirm your age|age-restricted|inappropriate for some users)/i.test(html)) out.noembed = true;
     if (!out.title && !html) return null;
-    if (!out.dur && botCheck) out.lengthLater = true;
+    if (!out.dur && noLength) out.lengthLater = true;
     return out;
   }
   if (v.site === 'vimeo') {
