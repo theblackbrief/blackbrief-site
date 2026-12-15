@@ -5,16 +5,17 @@
   "politics": 10,
   "world": 18,
   "money": 10,
-  "tech": 13,
+  "tech": 14,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 59,
+  "words": 60,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
   "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns | CNN Business",
   "/politics (words)  ICE offering $3K ‘Christmas bonus’ to illegal migrants who self-deport",
   "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
@@ -38,14 +39,14 @@
   "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
   "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month",
   "/world (words)  @polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.",
-  "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
-  "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks"
+  "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 4,
+   "posts": 5,
    "filed_by_words": [
+    "tech",
     "money",
     "anomaly",
     "world"
