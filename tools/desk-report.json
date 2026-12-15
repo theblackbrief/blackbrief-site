@@ -4,17 +4,18 @@
   "unfiled": 5,
   "politics": 8,
   "world": 17,
-  "money": 8,
+  "money": 9,
   "tech": 12,
   "anomaly": 13
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 55,
+  "words": 56,
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.",
   "unfiled (-)  https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/",
   "/world (words)  Putin says “Satan II” nuclear missile now on duty ahead of G20",
   "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
@@ -38,24 +39,24 @@
   "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
   "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…",
   "/politics (account)  @imbreckworsham: The shooter at the Islamic Center livestreamed the attack on KICK. This is what I'm talking…",
-  "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
-  "/anomaly (words)  @dougamacgregor: BREAKING: State of Emergency declared in Maryland."
+  "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…"
  ],
  "accounts_without_a_desk": [
+  {
+   "handle": "@polymarket",
+   "posts": 4,
+   "filed_by_words": [
+    "money",
+    "anomaly",
+    "world"
+   ]
+  },
   {
    "handle": "@disclosetv",
    "posts": 3,
    "filed_by_words": [
     "tech",
     "politics"
-   ]
-  },
-  {
-   "handle": "@polymarket",
-   "posts": 3,
-   "filed_by_words": [
-    "anomaly",
-    "world"
    ]
   },
   {
