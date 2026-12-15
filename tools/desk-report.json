@@ -5,16 +5,17 @@
   "politics": 10,
   "world": 18,
   "money": 10,
-  "tech": 14,
+  "tech": 15,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 60,
+  "words": 61,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
   "unfiled (-)  @thechiefnerd: https://x.com/thechiefnerd/status/2131750912632799622/video/1?a=2KDu5OdbHr-eFrYTGPE&s=12",
   "unfiled (-)  There Is No Good Ending For A.I",
   "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
@@ -38,13 +39,12 @@
   "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
   "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
   "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
-  "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
-  "/world (words)  Trump, Rubio could approve US military operation to overthrow Cuban government this month"
+  "/tech (words)  Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 5,
+   "posts": 6,
    "filed_by_words": [
     "tech",
     "money",
