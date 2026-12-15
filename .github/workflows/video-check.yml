@@ -24,6 +24,20 @@ jobs:
               console.log("rumble home page:", h.length, "chars, first video:", m && m[1]);
               if (m) urls.push("https://rumble.com" + m[1]);
             } catch (e) { console.log("rumble home failed", e.message); }
+            const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
+            for (const id of ["jNQXAC9IVRw", "dQw4w9WgXcQ"]) {
+              const r = await fetch("https://www.youtube.com/watch?v=" + id, { headers: { "user-agent": UA, "accept-language": "en-US", cookie: "CONSENT=YES+1; SOCS=CAI" } });
+              const t = await r.text();
+              const pick = re => (t.match(re) || [])[0];
+              console.log("YT", id, r.status, t.length, pick(/"playabilityStatus":\{"status":"[A-Z_]+"(,"reason":"[^"]*")?/), pick(/"playableInEmbed":\w+/), pick(/"lengthSeconds":"\d+"/), pick(/not a bot/));
+              const o = await fetch("https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=" + id);
+              console.log("YT oembed", id, o.status);
+            }
+            for (const q of ["https://rumble.com/api/Media/oembed.json?url=" + encodeURIComponent("https://rumble.com/embed/vqjjnj/"), "https://rumble.com/embed/vqjjnj/"]) {
+              const r = await fetch(q, { headers: { "user-agent": UA } });
+              const t = await r.text();
+              console.log("RUMBLE", q, r.status, t.length, t.slice(0, 300).replace(/\s+/g, " "));
+            }
             for (const u of urls) {
               const x = v.videoOf(u);
               const r = await v.lookupVideo(x, u);
