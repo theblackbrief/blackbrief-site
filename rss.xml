@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 00:29:50 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 01:22:02 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.</title>
+   <link>https://theblackbrief.com/p/ev6z49/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/ev6z49/</guid>
+   <pubDate>Tue, 15 Dec 2026 01:22:02 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;@Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/Polymarket/status/2132620255357006292?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/ev6z49/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>seattletimes.com</title>
    <link>https://theblackbrief.com/p/7el74y/</link>
