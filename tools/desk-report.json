@@ -2,19 +2,28 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 4,
-  "politics": 6,
-  "world": 15,
-  "money": 7,
-  "tech": 10,
-  "anomaly": 11
+  "politics": 8,
+  "world": 16,
+  "money": 8,
+  "tech": 12,
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
-  "account": 2,
-  "words": 47,
+  "account": 3,
+  "words": 54,
   "words_over_account": 0
  },
  "newest": [
+  "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
+  "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
+  "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+  "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+  "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+  "/money (words)  Bond market closest in two years to triggering recession indicator",
+  "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks",
+  "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
+  "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…",
   "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
   "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
   "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
@@ -30,16 +39,7 @@
   "/anomaly (words)  @marionawfal: 🚨 WARNING GRAPHIC FOOTAGE - FULL LIVESTREAM OF THE ATTACK 🇺🇸 UPDATE: The Milwaukee mosque at…",
   "/anomaly (words)  @dougamacgregor: BREAKING: State of Emergency declared in Maryland.",
   "/tech (words)  Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
-  "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon",
-  "/anomaly (words)  Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
-  "/politics (words)  @newswire_us: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027",
-  "/tech (words)  @9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy",
-  "/tech (words)  Households urged to withdraw two weeks' worth of cash from ATMs after major cyberattack",
-  "/money (words)  Fallout after Fed raises interest rates, defying Trump",
-  "/world (words)  Germany Urges Customers To Cut Back On Power Usage Amid Grid Stress",
-  "/tech (words)  AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-  "/politics (words)  @kalshi: BREAKING: Iran orders nationwide shutdown",
-  "/world (words)  ‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War"
+  "/tech (words)  Hackers reportedly breach US Cyber Command, target Pentagon"
  ],
  "accounts_without_a_desk": [
   {
@@ -146,13 +146,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@wikileaks",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   }
  ]

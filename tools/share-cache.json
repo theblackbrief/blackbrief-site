@@ -1,4 +1,77 @@
 {
+ "grtp43": {
+  "tries": 1,
+  "done": true,
+  "title": "Ecuador declares 90-day national emergency over El Niño-related storm damage",
+  "image": "",
+  "desk": "anomaly",
+  "img": "dfv6lr"
+ },
+ "1x5x0lp": {
+  "tries": 1,
+  "done": true,
+  "title": "Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
+  "image": "",
+  "desk": "world",
+  "img": "l2mxl3"
+ },
+ "1bffywy": {
+  "tries": 1,
+  "done": true,
+  "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+  "image": "",
+  "desk": "tech",
+  "img": "vis938"
+ },
+ "p1fnb0": {
+  "tries": 1,
+  "done": true,
+  "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+  "image": "",
+  "desk": "tech",
+  "img": "1ytdd5r"
+ },
+ "1o276ix": {
+  "tries": 1,
+  "done": true,
+  "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+  "image": "",
+  "desk": "politics",
+  "img": "1bsz8wj"
+ },
+ "17g7jy5": {
+  "tries": 1,
+  "done": true,
+  "title": "Bond market closest in two years to triggering recession indicator",
+  "image": "",
+  "desk": "money",
+  "img": "1w7meyf"
+ },
+ "rd5v63": {
+  "tries": 1,
+  "done": true,
+  "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+  "image": "",
+  "desk": "politics",
+  "img": "mgwuw4"
+ },
+ "4rad16": {
+  "tries": 1,
+  "done": true,
+  "title": "Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
+  "image": "",
+  "desk": "anomaly",
+  "img": "igego0"
+ },
+ "d6qyba": {
+  "tries": 1,
+  "done": true,
+  "title": "@HormuzLetter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"We've only just begun,\" after telling Eisenkot to his face that he will set the streets on fire.",
+  "image": "",
+  "media": "video",
+  "desk": "world",
+  "img": "85czd8"
+ },
  "1w36zw6": {
   "tries": 1,
   "done": true,
@@ -431,14 +504,5 @@
   "media": "",
   "desk": "anomaly",
   "img": "1xh4j0j"
- },
- "1vogs5z": {
-  "tries": 1,
-  "done": true,
-  "title": "@wikileaks: CIA Report: Use feminism to reduce Western opposition to military occupation of #Afghanistan [2010] Link:",
-  "image": "",
-  "media": "image",
-  "desk": "world",
-  "img": "1w7po6d"
  }
 }
