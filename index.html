@@ -590,8 +590,8 @@ html:where(.bb-light),:where(.bb-light) body{background:#f5f5f5}
 /* ── SCREENING CARDS (Dec 2026) ──
    A video: channel and age on top, the still frame with its length, the
    kicker and title, "watch video »". Tapping plays it in the drawer.
-   On iPad and computers it runs the full width of the feed when it starts
-   a row (dressFeed), so a row is never left with a hole. */
+   On iPad and computers it runs the full width of the feed (widenVideos),
+   and a row is never left with a hole. */
 .screen-card{cursor:pointer;transition:background .18s}
 .screen-card>.video-card-header{display:flex;align-items:center;justify-content:center}
 .screen-card>.video-card-header.has-desk{justify-content:flex-start}
@@ -609,7 +609,10 @@ html:where(.bb-light),:where(.bb-light) body{background:#f5f5f5}
 .video-card[class*="tag-"] .screen-cue,.screen-card .video-card-footer.bb-dc .screen-cue{color:inherit}
 .screen-card:active{background:#161616}
 @media(min-width:641px){
+#black-brief-feed>*,#bb-archive-feed>*{order:var(--bb-o,0)}
 #black-brief-feed>.bb-wide,#bb-archive-feed>.bb-wide{grid-column:1/-1}
+/* a video that has to stay half width: the still grows to fill the card */
+#black-brief-feed>.post-container:not(.bb-wide):not(.bb-lead) .screen-still,#bb-archive-feed>.post-container:not(.bb-wide) .screen-still{flex:1 0 auto}
 .bb-wide .screen-card .wire-s{font-size:28px}
 .bb-wide .screen-card .wire-m{font-size:24px}
 .bb-wide .screen-card .wire-text,.bb-lead .screen-card .wire-text{padding-left:56px;padding-right:56px}
@@ -1405,18 +1408,30 @@ placeTapHint();
 widenVideos(feed);
 widenVideos(af);
 }
-// SCREENING CARDS (Dec 2026): on a two-column screen, a video that starts a
-// row runs the full width; one that would sit second in a row stays half
-// width, so no row is ever left with a gap and the order never changes.
+// SCREENING CARDS (Dec 2026): on a two-column screen a video runs the full
+// width of the feed. One that would land second in a row trades places on
+// screen with the card after it (when that card is from the same day and
+// isn't a video), so the row before it stays full and the video gets its own.
+// Only the screen order changes (CSS order, two-column screens only), never
+// the page's, so the feed's own bookkeeping is untouched. When there is no card to trade with, the
+// video stays half width and its still grows to fill the card.
 function widenVideos(box){
-var col=0,kids=box.children;
-for(var i=0;i<kids.length;i++){
-var c=kids[i];
-if(!c.classList.contains('post-container')){col=0;continue;} // day lines and the hint span the row
-var vid=!!c.querySelector(':scope>.screen-card');
-c.classList.toggle('bb-wide',vid&&col===0&&!c.classList.contains('bb-lead'));
-if(c.classList.contains('bb-lead')||c.classList.contains('bb-wide'))col=0;
-else col=(col+1)%2;
+var col=0,kids=Array.prototype.slice.call(box.children),i,c;
+for(i=0;i<kids.length;i++){kids[i].style.setProperty('--bb-o',i*2);kids[i].classList.remove('bb-wide');}
+var isPost=function(e){return e&&e.classList.contains('post-container');};
+var isVid=function(e){return !!e.querySelector(':scope>.screen-card');};
+for(i=0;i<kids.length;i++){
+c=kids[i];
+if(!isPost(c)){col=0;continue;} // day lines and the hint span the row
+if(c.classList.contains('bb-lead')){col=0;continue;}
+if(!isVid(c)){col=(col+1)%2;continue;}
+if(col===0){c.classList.add('bb-wide');continue;}
+var n=kids[i+1];
+if(isPost(n)&&!isVid(n)&&!n.classList.contains('bb-lead')){
+n.style.setProperty('--bb-o',i*2-1); // the next card moves up beside the one before
+c.classList.add('bb-wide');
+i++;col=0;
+}else col=0; // stays half width, ends the row
 }
 }
 
@@ -2058,7 +2073,16 @@ var wireCur=null;   // the card whose post is in the drawer
 var wireFirst=null; // the card that was tapped to open it
 var wireSeq=0;      // goes up each time the drawer's post changes
 
-function wireList(){return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));}
+// in the order the reader sees them (a video can trade places on screen, see widenVideos)
+function wireList(){
+var l=Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));
+var ord=function(c){var p=c.closest('.post-container');return p?+getComputedStyle(p).order||0:0;};
+return l.map(function(c,i){return[c,i];}).sort(function(a,b){
+var pa=a[0].closest('.post-container'),pb=b[0].closest('.post-container');
+if(pa&&pb&&pa.parentNode===pb.parentNode)return ord(a[0])-ord(b[0])||a[1]-b[1];
+return a[1]-b[1];
+}).map(function(x){return x[0];});
+}
 function wireKey(c){return c.getAttribute('data-tweet')||c.getAttribute('data-video');}
 // where the current card sits in the feed (cards can be rebuilt while the drawer is open)
 function wireIndex(list){
