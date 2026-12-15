@@ -296,6 +296,24 @@ function isJunkTitle(t) {
   return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, '')) || JUNK_FILE.test(s);
 }
 
+// STILL FRAME for a video picture, as a data address: the large one first,
+// then the small one (YouTube has no large still for some older videos).
+// Empty when neither comes, and the picture shows the play button alone.
+async function stillOf(c) {
+  for (const url of [c.still, c.still2]) {
+    if (!/^https:\/\//.test(url || '')) continue;
+    try {
+      const r = await fetch(url, { signal: AbortSignal.timeout(10000) });
+      const type = (r.headers.get('content-type') || '').split(';')[0];
+      if (!r.ok || !/^image\/(jpeg|png|webp)$/.test(type)) continue;
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length < 2000 || buf.length > 3e6) continue; // too small is a placeholder
+      return 'data:' + type + ';base64,' + buf.toString('base64');
+    } catch (e) { /* try the next one */ }
+  }
+  return '';
+}
+
 async function pageTitle(url) {
   try {
     const r = await fetch(url, {
@@ -405,7 +423,8 @@ function card(post, found) {
 
 function picTitle(post, entry) {
   const m = post.kind === 'tweet' && String(entry.title || '').match(/^(@[A-Za-z0-9_]+):/); // X's own spelling of the handle
-  const who = post.kind === 'editorial' ? 'blackbrief §' : post.kind === 'tweet' ? (m ? m[1] : handleOf(post.url)) : domain(post.url);
+  const who = post.kind === 'editorial' ? 'blackbrief §' : post.kind === 'tweet' ? (m ? m[1] : handleOf(post.url))
+    : post.kind === 'video' && entry.author ? entry.author : domain(post.url); // a video goes by its channel
   return (who || NAME) + (entry.desk ? ' /' + entry.desk : '') + ' · the black brief';
 }
 
@@ -551,7 +570,10 @@ function page(code, post, c) {
     const sig = bbCode(CARD_LOOK + '|' + JSON.stringify(c));
     if (entry.img === sig && fs.existsSync(file)) { pics[code] = sig; continue; }
     if (chrome && drawn + failed < MAX_DRAW) {
-      if (shot.render(chrome, shot.html(c), file)) { entry.img = sig; pics[code] = sig; drawn++; }
+      // a video's still frame is fetched now and put inside the page, so
+      // the drawing never waits on the network (the signature leaves it out)
+      const d = c.video ? Object.assign({}, c, { stillData: await stillOf(c) }) : c;
+      if (shot.render(chrome, shot.html(d), file)) { entry.img = sig; pics[code] = sig; drawn++; }
       else { failed++; delete entry.img; fs.rmSync(file, { force: true }); }
     } else if (entry.img && fs.existsSync(file)) pics[code] = entry.img; // keep the old one until it can be redrawn
   }
