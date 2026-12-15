@@ -11,6 +11,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const vid = require('./video'); // VIDEOS (Dec 2026): YouTube, Vimeo and Rumble links
 
 const ROOT = path.join(__dirname, '..');
 const OUT_FILE = path.join(ROOT, 'rss.xml');
@@ -37,14 +38,6 @@ function splitLabel(line) {
   return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(/\s+#\w+/g, '').trim() };
 }
 function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }
-function ytId(url) {
-  try {
-    const u = new URL(url);
-    if (u.hostname.includes('youtu.be')) return u.pathname.slice(1).split('?')[0];
-    if (u.hostname.includes('youtube.com')) return u.searchParams.get('v') || u.pathname.split('/').pop();
-  } catch (e) {}
-  return null;
-}
 function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
 function handleOf(url) {
   try { const seg = new URL(url).pathname.split('/')[1]; return seg && seg !== 'i' ? '@' + seg : ''; } catch (e) { return ''; }
@@ -69,8 +62,9 @@ function parse(raw) {
   const parts = splitLabel(text);
   const url = safeUrl(stripTags(parts.urlPart));
   if (!url) return null;
-  const kind = ytId(url) ? 'video' : isTw(url) ? 'tweet' : 'article';
-  return { kind, id: url, url, label: parts.label, ts, tag };
+  const video = vid.videoOf(url);
+  const kind = video ? 'video' : isTw(url) ? 'tweet' : 'article';
+  return { kind, id: url, url, label: parts.label, ts, tag, video };
 }
 
 // ── small helpers ──
@@ -99,7 +93,14 @@ function describe(post, c) {
     };
   }
   if (post.kind === 'video') {
-    return { title: clip(f.title || 'video // youtube.com', 160), body: f.title || '', source: post.url, sourceName: 'watch on youtube' };
+    const site = vid.SITE_NAME[post.video.site] || domain(post.url);
+    const about = [f.author, vid.lengthText(f.dur)].filter(Boolean).join(' // ');
+    return {
+      title: clip(f.title || 'video // ' + site, 160),
+      body: (f.title || '') + (about ? (f.title ? ' — ' : '') + about : ''),
+      source: post.url,
+      sourceName: 'watch on ' + site
+    };
   }
   const d = domain(post.url);
   const t = post.label || f.title || d;

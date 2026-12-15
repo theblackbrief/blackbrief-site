@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - tools/build-rss.js
+      - tools/video.js
       - .github/workflows/rss.yml
   workflow_dispatch:
 

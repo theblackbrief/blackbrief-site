@@ -148,7 +148,6 @@ html,body{background:#000000;color:#e8e8e8;font-family:'Zilla Slab',serif;min-he
 .stamp-custom{color:#ffaa00;border-color:#ffaa00}
 
 /* ── VIDEO / TWEET ── */
-.yt-frame{aspect-ratio:16/9;width:100%;border-radius:0;border:none;display:block;background:#000}
 .tweet-wrap{border-radius:10px;overflow:hidden;min-height:260px}
 /* CENTRED BACKUP EMBED (Oct 2026): when a post's wording is missing, X's own
    embed shows in the card. X draws it at most 550px wide and lines it up on the
@@ -588,6 +587,54 @@ html:where(.bb-light),:where(.bb-light) body{background:#f5f5f5}
 :where(.bb-light) #bb-display button{color:#6b6b6b}
 :where(.bb-light) #bb-display button[aria-pressed="true"]{color:#0f0f0f}
 @media(hover:hover){:where(.bb-light) #bb-display button:hover{color:#0f0f0f}}
+/* ── SCREENING CARDS (Dec 2026) ──
+   A video: channel and age on top, the still frame with its length, the
+   kicker and title, "watch video »". Tapping plays it in the drawer.
+   On iPad and computers it runs the full width of the feed when it starts
+   a row (dressFeed), so a row is never left with a hole. */
+.screen-card{cursor:pointer;transition:background .18s}
+.screen-card>.video-card-header{display:flex;align-items:center;justify-content:center}
+.screen-card>.video-card-header.has-desk{justify-content:flex-start}
+.screen-still{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.screen-still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.72;transition:opacity .2s}
+@media(hover:hover){.screen-card:hover .screen-still img{opacity:.9}}
+.screen-play{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;pointer-events:none}
+.screen-play svg{display:block;width:100%;height:100%}
+.screen-badge{position:absolute;bottom:10px;font-family:'Zilla Slab',serif;font-size:12px;font-weight:700;letter-spacing:.14em;line-height:1;text-transform:uppercase;color:#fff;border-radius:3px;padding:5px 8px}
+.screen-badge[hidden],.screen-badge:empty{display:none}
+.screen-from{left:10px;background:#cc2222}
+.screen-len{right:10px;background:rgba(0,0,0,.82)}
+.screen-card .wire-text{padding-top:18px}
+.screen-cue{font-weight:700;color:#e6e6e6}
+.video-card[class*="tag-"] .screen-cue,.screen-card .video-card-footer.bb-dc .screen-cue{color:inherit}
+.screen-card:active{background:#161616}
+@media(min-width:641px){
+#black-brief-feed>.bb-wide,#bb-archive-feed>.bb-wide{grid-column:1/-1}
+.bb-wide .screen-card .wire-s{font-size:28px}
+.bb-wide .screen-card .wire-m{font-size:24px}
+.bb-wide .screen-card .wire-text,.bb-lead .screen-card .wire-text{padding-left:56px;padding-right:56px}
+.screen-play{width:80px;height:80px;margin:-40px 0 0 -40px}
+}
+:where(.bb-light) .screen-cue{color:#111111}
+:where(.bb-light) .screen-card:active{background:#eceef0}
+
+/* the drawer, when it holds a video */
+#bb-drawer-video{display:none;flex:0 1 auto;overflow-y:auto;background:#000}
+.bb-player{position:relative;width:100%;max-width:calc((90vh - 210px) * 16 / 9);margin:0 auto;aspect-ratio:16/9;background:#000}
+.bb-player iframe,.bb-player img{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.bb-player img{object-fit:cover;opacity:.35}
+.bb-player-off{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;font-family:'Zilla Slab',serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e6e6e6;text-align:center}
+.bb-player-go{color:#fff;background:#cc2222;border-radius:4px;padding:11px 16px;font-weight:700;letter-spacing:.14em;text-decoration:none}
+.bb-player-info{background:#111;padding:18px 20px 16px;text-align:center}
+.bb-player-info .wire-kicker{margin-bottom:10px}
+.bb-player-title{max-width:680px;margin:0 auto;font-family:'Source Serif 4',serif;font-weight:600;font-size:20px;line-height:1.38;color:#f2f2f2}
+.bb-player-hint{margin-top:10px;font-family:'Zilla Slab',serif;font-size:11px;letter-spacing:.14em;color:#777}
+.bb-player-hint a{color:#cc2222;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(max-width:480px){.bb-player-title{font-size:18px}.bb-player-info{padding:16px 16px 14px}}
+:where(.bb-light) #bb-drawer-video{background:#f5f5f5}
+:where(.bb-light) .bb-player-info{background:#f5f5f5}
+:where(.bb-light) .bb-player-title{color:#0f0f0f}
+:where(.bb-light) .bb-player-hint{color:#666}
 </style>
 
 </head>
@@ -635,7 +682,6 @@ var LIMIT=24,MLIMIT=12,isMob=window.innerWidth<=640,aLimit=isMob?MLIMIT:LIMIT;
 var POLL_MS=180000; // how often to check for new posts while the page is visible
 var GH='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/posts.txt';
 var TW='https'+'://platform.twitter.com/widgets.js';
-var YT='https'+'://www.youtube.com/embed/';
 var ML='https'+'://api.microlink.io?url=';
 var KNOWN_TAGS=['urgent','sus'];
 var EXPIRE_MS=24*60*60*1000; // #headline and #urgent fall back to a plain card after this
@@ -744,13 +790,58 @@ return u.href;
 }catch(e){return null;}
 }
 
-function getYtId(url){
-try{
-var u=new URL(url);
-if(u.hostname.includes('youtu.be'))return u.pathname.slice(1).split('?')[0];
-if(u.hostname.includes('youtube.com'))return u.searchParams.get('v')||u.pathname.split('/').pop();
-}catch(e){}
+// ── VIDEOS (Dec 2026) ──
+// YouTube, Vimeo and Rumble links play in the site's own drawer.
+// MUST read links the same way as videoOf() in tools/video.js.
+// → {site,id,start,hash?,embed?} or null
+var YT_HOSTS=/^(www\.|m\.|music\.)?(youtube\.com|youtube-nocookie\.com)$/,YT_ID=/^[A-Za-z0-9_-]{11}$/;
+function vidSeconds(v){
+var s=String(v||'').trim();
+if(/^\d+$/.test(s))return Number(s);
+var m=s.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/i);
+if(!m||!s)return 0;
+return(Number(m[1])||0)*3600+(Number(m[2])||0)*60+(Number(m[3])||0);
+}
+function videoOf(url){
+var u;
+try{u=new URL(url);}catch(e){return null;}
+var host=u.hostname.toLowerCase();
+var segs=u.pathname.split('/').filter(Boolean);
+var start=vidSeconds(u.searchParams.get('t')||u.searchParams.get('start')||(u.hash.match(/t=([0-9hms]+)/i)||[])[1]);
+var id;
+if(host==='youtu.be')return YT_ID.test(segs[0]||'')?{site:'youtube',id:segs[0],start:start}:null;
+if(YT_HOSTS.test(host)){
+id=u.searchParams.get('v');
+if(!id&&/^(live|shorts|embed|v)$/.test(segs[0]||''))id=segs[1];
+return YT_ID.test(id||'')?{site:'youtube',id:id,start:start}:null;
+}
+if(host==='vimeo.com'||host==='www.vimeo.com'||host==='player.vimeo.com'){
+var i=-1;
+for(var k=segs.length-1;k>=0;k--)if(/^\d{5,}$/.test(segs[k])){i=k;break;}
+if(i===-1)return null;
+var hash=u.searchParams.get('h')||(/^[0-9a-f]{6,}$/i.test(segs[i+1]||'')?segs[i+1]:'');
+return{site:'vimeo',id:segs[i],start:start,hash:hash};
+}
+if(host==='rumble.com'||host==='www.rumble.com'){
+if(segs[0]==='embed'&&/^v[a-z0-9]+$/i.test(segs[1]||''))return{site:'rumble',id:segs[1],start:start,embed:segs[1]};
+if(segs.length===1&&/^v[a-z0-9]+-.+\.html$/i.test(segs[0]))return{site:'rumble',id:segs[0].split('-')[0],start:start};
+}
 return null;
+}
+// 4360 → "1 hr 13 min"
+function vidLength(sec){
+sec=Math.round(Number(sec)||0);
+if(sec<=0)return'';
+if(sec<60)return sec+' sec';
+var all=Math.round(sec/60),h=Math.floor(all/60),m=all%60;
+return h?h+' hr'+(m?' '+m+' min':''):m+' min';
+}
+// 4360 → "1:12:40", 845 → "14:05"
+function vidClock(sec){
+sec=Math.round(Number(sec)||0);
+var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+var p=function(n){return(n<10?'0':'')+n;};
+return h?h+':'+p(m)+':'+p(s):m+':'+p(s);
 }
 
 function isTw(url){return url.includes('twitter.com')||url.includes('x.com');}
@@ -900,23 +991,83 @@ ec.appendChild(ef);
 return ec;
 }
 
-function buildVideoCard(ytId,tag,title){
+// ── SCREENING CARDS (Dec 2026) ──
+// A video is drawn as our own card: channel and age on top, the still frame
+// with its length (and start time, if the link has one), a kicker
+// ("long-form // 1 hr 13 min"), the title, and "watch video »". No video
+// player loads until the card is tapped; the video then plays in the drawer.
+// Title, channel, length and still frame come from tools/share-cache.json
+// (tools/build-share.js looks them up). Until then the card shows what the
+// link itself says.
+var LONG_FORM_S=20*60; // "long-form" from 20 minutes up
+function vidInfo(url){return wire[bbCode(url)]||{};}
+function vidSite(v){return v?v.site:'';}
+function vidStill(v,e){
+if(e.image)return String(e.image);
+if(v&&v.site==='youtube')return'https'+'://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';
+return'';
+}
+var PLAY_SVG='<svg viewBox="0 0 68 68" width="68" height="68" aria-hidden="true"><circle cx="34" cy="34" r="32" fill="rgba(0,0,0,.55)" stroke="#fff" stroke-width="2"/><path d="M28 22 48 34 28 46Z" fill="#fff"/></svg>';
+function buildScreenCard(url,tag,ts){
+var v=videoOf(url);
 var borderTag=borderTagOf(tag);
-var vc=mkEl('div','video-card'+(borderTag!=='none'?' tag-'+borderTag:''));
-var vh=mkEl('div','video-card-header');
-vh.textContent='youtube.com';
-vc.appendChild(vh);
-var fr=mkEl('iframe','yt-frame');
-fr.src=YT+encodeURIComponent(ytId);
-fr.setAttribute('frameborder','0');
-fr.setAttribute('allowfullscreen','');
-fr.setAttribute('loading','lazy');
-fr.title=title;
-vc.appendChild(fr);
-var vf=mkEl('div','video-card-footer');
-vf.textContent='video source';
-vc.appendChild(vf);
-return vc;
+var sc=mkEl('div','video-card screen-card'+(borderTag!=='none'?' tag-'+borderTag:''));
+sc.setAttribute('data-video',url);
+var sh=mkEl('div','video-card-header');
+sh.appendChild(mkEl('span','wire-who'));
+var age=mkEl('span','wire-age');
+setAge(age,'',ts);
+sh.appendChild(age);
+var db=mkEl('button','bb-desk-btn');
+db.type='button';
+db.hidden=true;
+sh.appendChild(db);
+sc.appendChild(sh);
+var still=mkEl('div','screen-still');
+var img=mkEl('img');
+img.alt='';
+img.loading='lazy';
+img.decoding='async';
+img.onerror=function(){img.style.display='none';};
+still.appendChild(img);
+var play=mkEl('span','screen-play');
+play.innerHTML=PLAY_SVG;
+still.appendChild(play);
+if(v&&v.start){
+var from=mkEl('span','screen-badge screen-from');
+from.textContent='from '+vidClock(v.start);
+still.appendChild(from);
+}
+still.appendChild(mkEl('span','screen-badge screen-len'));
+sc.appendChild(still);
+sc.appendChild(wireBody());
+var sf=mkEl('div','video-card-footer');
+var cue=mkEl('span','screen-cue');
+cue.textContent='watch video »';
+sf.appendChild(cue);
+sc.appendChild(sf);
+setScreen(sc);
+return sc;
+}
+// fill in (or refresh) a screening card from share-cache.json
+function setScreen(sc){
+var url=sc.getAttribute('data-video'),v=videoOf(url),e=vidInfo(url);
+var site=vidSite(v)||domain(url);
+var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
+var sig=[t,e.author,e.dur,e.image].join('|');
+if(sc.__screen===sig)return;
+sc.__screen=sig;
+sc.querySelector('.wire-who').textContent=e.author?String(e.author):site;
+var img=sc.querySelector('.screen-still img'),src=vidStill(v,e);
+if(src&&img.getAttribute('src')!==src){img.style.display='';img.src=src;}
+var len=sc.querySelector('.screen-len');
+len.textContent=e.dur?vidClock(e.dur):'';
+len.hidden=!e.dur;
+var lt=vidLength(e.dur);
+var body=sc.querySelector('.wire-text');
+body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):'wire-none');
+body.querySelector('.wire-kicker').textContent=(e.dur>=LONG_FORM_S?'long-form':'video')+(lt?' // '+lt:'');
+body.querySelector('span').textContent=t||'video // '+site;
 }
 
 // ── POST AGE (Oct 2026) ──
@@ -1124,6 +1275,8 @@ if(room>40)dm.style.maxWidth=Math.round(room)+'px';
 function fillWire(){
 var cs=document.querySelectorAll('.wire-card');
 for(var i=0;i<cs.length;i++){setWire(cs[i]);wireAge(cs[i]);}
+var vs=document.querySelectorAll('.screen-card');
+for(var j=0;j<vs.length;j++)setScreen(vs[j]);
 var ds=document.querySelectorAll('[data-desk-id]');
 for(var k=0;k<ds.length;k++)setDesk(ds[k]);
 checkFades();
@@ -1249,6 +1402,22 @@ var k=dayKey(days[i]);
 if(k!==prev){cs[i].parentNode.insertBefore(dayMarker(days[i]),cs[i]);prev=k;}
 }
 placeTapHint();
+widenVideos(feed);
+widenVideos(af);
+}
+// SCREENING CARDS (Dec 2026): on a two-column screen, a video that starts a
+// row runs the full width; one that would sit second in a row stays half
+// width, so no row is ever left with a gap and the order never changes.
+function widenVideos(box){
+var col=0,kids=box.children;
+for(var i=0;i<kids.length;i++){
+var c=kids[i];
+if(!c.classList.contains('post-container')){col=0;continue;} // day lines and the hint span the row
+var vid=!!c.querySelector(':scope>.screen-card');
+c.classList.toggle('bb-wide',vid&&col===0&&!c.classList.contains('bb-lead'));
+if(c.classList.contains('bb-lead')||c.classList.contains('bb-wide'))col=0;
+else col=(col+1)%2;
+}
 }
 
 // ONE-TIME HINT (Oct 2026): a reader who has never opened a card sees
@@ -1425,9 +1594,8 @@ card=mkEl('div','post-container');
 card.style.animationDelay=delay+'ms';
 card.setAttribute('data-post-id',url);
 if(hasStamp)card.appendChild(mkStamp(tag));
-var ytId=getYtId(url);
-if(ytId){
-card.appendChild(buildVideoCard(ytId,tag,'Video'));
+if(videoOf(url)){
+card.appendChild(buildScreenCard(url,tag,p.ts));
 }else if(isTw(url)){
 card.appendChild(buildWireCard(url,tag,p.ts));
 }else{
@@ -1475,9 +1643,8 @@ var sig=mkEl('div','headline-sigil');
 sig.textContent='top post';
 hc.appendChild(sig);
 var hi=mkEl('div','headline-inner');
-var ytId=getYtId(url);
-if(ytId){
-hi.appendChild(buildVideoCard(ytId,null,'Featured video'));
+if(videoOf(url)){
+hi.appendChild(buildScreenCard(url,null,NaN));
 }else if(isTw(url)){
 // WIRE CARDS (Oct 2026): the top post is one of our cards as well
 hc.className+=' wire-card';
@@ -1854,6 +2021,22 @@ drawer.insertBefore(drawerGrab,drawer.firstChild);
 var drawerTweet=mkEl('div');
 drawerTweet.id='bb-drawer-tweet';
 drawer.appendChild(drawerTweet);
+// SCREENING (Dec 2026): the drawer can also hold a video. The player sits on
+// top at 16:9, the kicker and title under it; the same « prev / next » row
+// steps through X posts and videos alike, in feed order.
+var drawerVideo=mkEl('div');
+drawerVideo.id='bb-drawer-video';
+var dvPlayer=mkEl('div','bb-player');
+drawerVideo.appendChild(dvPlayer);
+var dvInfo=mkEl('div','bb-player-info');
+var dvKick=mkEl('div','wire-kicker');
+var dvTitle=mkEl('div','bb-player-title');
+var dvHint=mkEl('div','bb-player-hint');
+dvInfo.appendChild(dvKick);
+dvInfo.appendChild(dvTitle);
+dvInfo.appendChild(dvHint);
+drawerVideo.appendChild(dvInfo);
+drawer.appendChild(drawerVideo);
 var drawerNav=mkEl('div');
 drawerNav.id='bb-drawer-nav';
 var navPrev=mkEl('button');
@@ -1875,20 +2058,28 @@ var wireCur=null;   // the card whose post is in the drawer
 var wireFirst=null; // the card that was tapped to open it
 var wireSeq=0;      // goes up each time the drawer's post changes
 
-function wireList(){return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet]'));}
+function wireList(){return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));}
+function wireKey(c){return c.getAttribute('data-tweet')||c.getAttribute('data-video');}
 // where the current card sits in the feed (cards can be rebuilt while the drawer is open)
 function wireIndex(list){
 var i=list.indexOf(wireCur);
 if(i===-1&&wireCur){
-var u=wireCur.getAttribute('data-tweet');
-for(var k=0;k<list.length;k++)if(list[k].getAttribute('data-tweet')===u){wireCur=list[k];return k;}
+var u=wireKey(wireCur);
+for(var k=0;k<list.length;k++)if(wireKey(list[k])===u){wireCur=list[k];return k;}
 }
 return i;
 }
 
+function showItem(card){
+if(card.hasAttribute('data-video'))showVideo(card);else showTweet(card);
+}
 function showTweet(card){
 wireCur=card;
 var seq=++wireSeq;
+stopVideo();
+drawerVideo.style.display='none';
+drawerTweet.style.display='block';
+drawerNewtab.textContent='open on x »';
 var url=card.getAttribute('data-tweet');
 var id=(url.match(/status\/(\d+)/)||[])[1];
 var open=url.replace('twitter.com','x.com');
@@ -1933,6 +2124,66 @@ setTimeout(go,100);
 })();
 }
 
+function stopVideo(){clearEl(dvPlayer);}
+// the player's address: no cookies from YouTube until the visitor plays
+function playerUrl(v,e){
+var t=v.start||0;
+if(v.site==='youtube')return'https'+'://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&playsinline=1&rel=0'+(t?'&start='+t:'');
+if(v.site==='vimeo')return'https'+'://player.vimeo.com/video/'+v.id+'?autoplay=1&dnt=1'+(v.hash?'&h='+encodeURIComponent(v.hash):'')+(t?'#t='+t+'s':'');
+var em=v.embed||e.embed;
+if(v.site==='rumble'&&em&&/^v[a-z0-9]+$/i.test(em))return'https'+'://rumble.com/embed/'+em+'/?autoplay=2'+(t?'&start='+t:'');
+return'';
+}
+function showVideo(card){
+wireCur=card;
+++wireSeq;
+var url=card.getAttribute('data-video'),v=videoOf(url),e=vidInfo(url);
+var site=vidSite(v)||domain(url);
+clearEl(drawerTweet);
+drawerTweet.style.minHeight='';
+drawerTweet.style.display='none';
+drawerVideo.style.display='block';
+drawerDomain.textContent=e.author?String(e.author):site;
+drawerNewtab.textContent='open on '+site+' »';
+drawerNewtab.href=url;
+var list=wireList(),i=wireIndex(list);
+navPrev.disabled=i<=0;
+navNext.disabled=i===-1||i>=list.length-1;
+var lt=vidLength(e.dur);
+dvKick.textContent=(e.dur>=LONG_FORM_S?'long-form':'video')+(lt?' // '+lt:'')+(v&&v.start?' // from '+vidClock(v.start):'');
+var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
+dvTitle.textContent=t;
+dvTitle.style.display=t?'':'none';
+stopVideo();
+var src=v&&!e.noembed?playerUrl(v,e):'';
+clearEl(dvHint);
+var a=mkEl('a');
+a.href=url;
+a.target='_blank';
+a.rel='noopener noreferrer';
+a.textContent='open on '+site+' »';
+if(src){
+var fr=mkEl('iframe');
+fr.src=src;
+fr.title=t||'video';
+fr.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');
+fr.setAttribute('allowfullscreen','');
+fr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+dvPlayer.appendChild(fr);
+dvHint.appendChild(document.createTextNode('won\u2019t play? '));
+dvHint.appendChild(a);
+}else{
+// the owner or the site does not let this video play on other sites
+var still=vidStill(v,e);
+if(still){var im=mkEl('img');im.alt='';im.src=still;dvPlayer.appendChild(im);}
+var off=mkEl('div','bb-player-off');
+off.appendChild(document.createTextNode(e.noembed?'this video only plays on '+site:'this video can\u2019t play here yet'));
+var b=a.cloneNode(true);
+b.className='bb-player-go';
+off.appendChild(b);
+dvPlayer.appendChild(off);
+}
+}
 function openTweet(card){
 tapDone();
 wireFirst=card;
@@ -1941,25 +2192,23 @@ drawerFrame.style.display='none';
 drawerFrame.src='';
 clearEl(drawerTweet);
 drawerTweet.style.minHeight='';
-drawerTweet.style.display='block';
 drawer.style.transform='';
 drawer.classList.add('wire-mode');
-drawerNewtab.textContent='open on x »';
 overlay.classList.add('open');
 drawer.classList.add('open');
 document.body.style.overflow='hidden';
-showTweet(card);
+showItem(card);
 }
 
 function wireStep(d){
 if(!wireCur||!drawer.classList.contains('wire-mode'))return;
 var list=wireList(),i=wireIndex(list);
 if(i===-1||!list[i+d])return;
-showTweet(list[i+d]);
+showItem(list[i+d]);
 }
 navPrev.addEventListener('click',function(){wireStep(-1);});
 navNext.addEventListener('click',function(){wireStep(1);});
-navShare.addEventListener('click',function(){if(wireCur)shareFrom(wireCur.getAttribute('data-wire-id'),navShare);});
+navShare.addEventListener('click',function(){if(wireCur)shareFrom(wireCur.getAttribute('data-wire-id')||wireCur.getAttribute('data-video'),navShare);});
 document.addEventListener('keydown',function(e){
 if(!drawer.classList.contains('open'))return;
 if(e.key==='ArrowRight')wireStep(1);
@@ -2015,6 +2264,8 @@ wireSeq++;
 wireCur=wireFirst=null;
 clearEl(drawerTweet);
 drawerTweet.style.display='none';
+stopVideo();
+drawerVideo.style.display='none';
 drawer.classList.remove('wire-mode');
 drawerNewtab.textContent='open in new tab »';
 drawer.style.transform='';
@@ -2042,6 +2293,7 @@ overlay.classList.remove('open');
 drawer.classList.remove('open');
 drawer.style.transform='';
 document.body.style.overflow='';
+stopVideo(); // the sound stops the moment the drawer closes
 if(back&&document.body.contains(back)&&!(back.closest('#bb-archive-section')&&!sec.classList.contains('open')))back.scrollIntoView({block:'center'});
 setTimeout(function(){
 if(drawer.classList.contains('open'))return;
@@ -2078,7 +2330,7 @@ var dsk=dkb.getAttribute('data-desk');
 if(dsk)setFilter('desk:'+dsk);
 return;
 }
-var wc=e.target.closest('.wire-card[data-tweet]');
+var wc=e.target.closest('.wire-card[data-tweet],.screen-card[data-video]');
 if(wc){e.preventDefault();openTweet(wc);return;}
 var rp=e.target.closest('.rich-preview[data-url],.headline-card[data-url]');
 if(rp){

@@ -26,9 +26,14 @@ const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
 // Drawn by tools/share-image.js; see there. CARD_LOOK: raise it after changing
 // the picture's design, so every picture is redrawn on the next run.
 const shot = require('./share-image');
+// VIDEOS (Dec 2026): YouTube, Vimeo and Rumble links; see tools/video.js
+const vid = require('./video');
 const CARDS = path.join(ROOT, 'cards');
 const CARD_LOOK = 2; // 2: desk moved next to the handle (Dec 7, 2026)
-const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the next run
+const MAX_DRAW = 80;
+// VIDEO_LOOK: raise it after changing what a video lookup finds, so every
+// video is looked up again on the next run.
+const VIDEO_LOOK = 1; // pictures drawn per run at most; the rest wait for the next run
 
 // ── DESKS (rebuilt Nov 2026) ──
 // Every post is filed under ONE subject desk, shown in the ticker as
@@ -153,14 +158,6 @@ function splitLabel(line) {
   return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(/\s+#\w+/g, '').trim() };
 }
 function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }
-function ytId(url) {
-  try {
-    const u = new URL(url);
-    if (u.hostname.includes('youtu.be')) return u.pathname.slice(1).split('?')[0];
-    if (u.hostname.includes('youtube.com')) return u.searchParams.get('v') || u.pathname.split('/').pop();
-  } catch (e) {}
-  return null;
-}
 function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
 
 // MUST stay identical to bbCode() in index.html
@@ -182,8 +179,9 @@ function parse(raw) {
   const parts = splitLabel(text);
   const url = safeUrl(stripTags(parts.urlPart));
   if (!url) return null;
-  const kind = ytId(url) ? 'video' : isTw(url) ? 'tweet' : 'article';
-  return { kind, id: url, url, label: parts.label, tag };
+  const video = vid.videoOf(url);
+  const kind = video ? 'video' : isTw(url) ? 'tweet' : 'article';
+  return { kind, id: url, url, label: parts.label, tag, video };
 }
 
 // ── small helpers ──
@@ -330,9 +328,12 @@ async function lookup(post) {
     return { title: text ? (h ? h + ': ' : '') + text : '' };
   }
   if (post.kind === 'video') {
-    const j = await getJson('yt', 'https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(post.url));
-    if (!j || j.gone) return j;
-    return { title: j.title || '', image: j.thumbnail_url || '' };
+    // title, channel, length and still frame, read from the video site's own
+    // public pages (tools/video.js). No key or account is needed.
+    if ((strikes[post.video.site] || 0) >= 4) return undefined;
+    const f = await vid.lookupVideo(post.video, post.url);
+    strikes[post.video.site] = f ? 0 : (strikes[post.video.site] || 0) + 1;
+    return f;
   }
   if (post.kind === 'article' && !post.label) {
     // ARTICLE TITLES (Dec 2026): some sites (CNBC, for one) refuse microlink,
@@ -391,7 +392,13 @@ function card(post, found) {
     return { title: clip(f.title || ((handleOf(post.url) || 'a post') + ' on X'), 200), desc: 'via ' + NAME + ' — ' + TAGLINE, image: IMAGE };
   }
   if (post.kind === 'video') {
-    return { title: clip(f.title || 'video // youtube.com', 160), desc: 'video // via ' + NAME, image: f.image || IMAGE };
+    const site = vid.SITE_NAME[post.video.site] || d;
+    const len = vid.lengthText(f.dur);
+    return {
+      title: clip(f.title || 'video // ' + site, 160),
+      desc: ['video', f.author || site, len].filter(Boolean).join(' // ') + ' // via ' + NAME,
+      image: f.image || IMAGE
+    };
   }
   return { title: clip(post.label || f.title || d, 160), desc: d + ' // via ' + NAME, image: IMAGE };
 }
@@ -461,6 +468,10 @@ function page(code, post, c) {
       console.log('bot-check title thrown away, looking again:', post.url);
       entry = Object.assign({}, entry, { title: '', done: false, tries: 0 });
     }
+    if (post.kind === 'video' && entry.done && entry.vv !== VIDEO_LOOK) {
+      // looked up before videos had a channel and length: look again once
+      entry = Object.assign({}, entry, { done: false, tries: 0 });
+    }
     const needs = post.kind === 'tweet' || post.kind === 'video' || (post.kind === 'article' && !post.label);
     if (post.kind === 'article' && !post.label && !entry.title && entry.tries >= MAX_TRIES) {
       const t = shortlistTitle(post.url);
@@ -471,8 +482,21 @@ function page(code, post, c) {
       if (f !== undefined) { // undefined = service skipped this run; try again next time
         looked++;
         const keep = { media: entry.media, mtries: entry.mtries };
-        if (f && f.gone) entry = { tries: entry.tries + 1, done: true };
-        else if (f) { entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' }; if (f.title) got++; }
+        if (f && f.gone) { entry = { tries: entry.tries + 1, done: true }; if (post.kind === 'video') entry.vv = VIDEO_LOOK; }
+        else if (f) {
+          entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' };
+          if (post.kind === 'video') {
+            entry.vv = VIDEO_LOOK;
+            if (f.author) entry.author = f.author;
+            if (f.dur) entry.dur = f.dur;
+            if (f.embed) entry.embed = f.embed;
+            if (f.noembed) entry.noembed = true;
+            // the length could not be read this time: keep what was found
+            // and look again on the next run (at most MAX_TRIES runs in all)
+            if (f.lengthLater && entry.tries < MAX_TRIES) entry.done = false;
+          }
+          if (f.title) got++;
+        }
         else entry = { tries: entry.tries + 1, done: false };
         if (keep.media !== undefined) entry.media = keep.media;
         if (keep.mtries !== undefined) entry.mtries = keep.mtries;
