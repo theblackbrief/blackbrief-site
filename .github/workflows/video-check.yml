@@ -17,7 +17,7 @@ jobs:
           node -e '
           const v = require("./tools/video.js");
           (async () => {
-            const urls = ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/jNQXAC9IVRw?t=5", "https://vimeo.com/76979871"];
+            const urls = ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "https://youtu.be/jNQXAC9IVRw?t=5", "https://vimeo.com/76979871", "https://rumble.com/vt5prf-violet-the-goat-believes-shes-a-puppy.html", "https://rumble.com/embed/vqjjnj/"];
             try {
               const h = await (await fetch("https://rumble.com/", { headers: { "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15" } })).text();
               const m = h.match(/href="(\/v[a-z0-9]+-[^"]+\.html)/i);

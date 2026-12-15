@@ -115,9 +115,17 @@ async function lookupVideo(v, url) {
     const o = await get('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent(watch));
     if (o.status === 404 || o.status === 400) return { gone: true };
     const oj = json(o.text) || {};
-    // the public watch page carries the length; the oEmbed answer does not
-    const p = await get(watch, { cookie: 'CONSENT=YES+1; SOCS=CAI' });
-    const html = p.text;
+    // the public watch page carries the length; the oEmbed answer does not.
+    // YouTube sometimes answers GitHub's machines with a "confirm you're not
+    // a bot" page instead: ask again a little later, then leave the length
+    // for the next run (lengthLater).
+    let html = '';
+    for (let i = 0; i < 3; i++) {
+      if (i) await new Promise(r => setTimeout(r, 2500 * i));
+      html = (await get(watch, { cookie: 'CONSENT=YES+1; SOCS=CAI' })).text;
+      if (!/not a bot/i.test(html)) break;
+    }
+    const botCheck = /not a bot/i.test(html);
     const out = {
       title: oj.title || meta(html, 'og:title'),
       author: oj.author_name || unescapeJson((html.match(/"ownerChannelName":"((?:[^"\\]|\\.)*)"/) || [])[1]),
@@ -127,8 +135,10 @@ async function lookupVideo(v, url) {
     // YouTube will not play these on other sites (the owner turned that off,
     // or the video is age-restricted): the drawer then offers YouTube instead
     if (o.status === 401 || o.status === 403 || /"playableInEmbed":false/.test(html) ||
-      /"status":"(LOGIN_REQUIRED|AGE_CHECK_REQUIRED|CONTENT_CHECK_REQUIRED)"/.test(html)) out.noembed = true;
+      /"status":"(AGE_CHECK_REQUIRED|CONTENT_CHECK_REQUIRED)"/.test(html) ||
+      /"reason":"[^"]*(confirm your age|age-restricted|inappropriate for some users)/i.test(html)) out.noembed = true;
     if (!out.title && !html) return null;
+    if (!out.dur && botCheck) out.lengthLater = true;
     return out;
   }
   if (v.site === 'vimeo') {

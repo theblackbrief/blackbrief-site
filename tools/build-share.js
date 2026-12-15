@@ -491,6 +491,9 @@ function page(code, post, c) {
             if (f.dur) entry.dur = f.dur;
             if (f.embed) entry.embed = f.embed;
             if (f.noembed) entry.noembed = true;
+            // the length could not be read this time: keep what was found
+            // and look again on the next run (at most MAX_TRIES runs in all)
+            if (f.lengthLater && entry.tries < MAX_TRIES) entry.done = false;
           }
           if (f.title) got++;
         }
