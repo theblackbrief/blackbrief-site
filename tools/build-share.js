@@ -296,6 +296,27 @@ function isJunkTitle(t) {
   return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, '')) || JUNK_FILE.test(s);
 }
 
+// HEADLINE FROM THE ADDRESS (Dec 2026): the last resort for an article whose
+// title no lookup could find. Most news addresses end in the headline
+// ("/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"),
+// so that part is turned back into words. Trailing ids, dates and ".html"
+// are dropped; a part with fewer than four words is not taken for a headline.
+// Mirrored by slugTitle in index.html.
+function slugTitle(url) {
+  let parts;
+  try { parts = new URL(url).pathname.split('/').filter(Boolean).reverse(); } catch (e) { return ''; }
+  for (let s of parts) {
+    try { s = decodeURIComponent(s); } catch (e) {}
+    const w = s.replace(/\.(s?html?|php|aspx?|jsp)$/i, '').split(/[-_+\s]+/).filter(Boolean);
+    while (w.length && /^(\d+|(?=\D*\d)[a-z0-9]{5,}|amp|index|story|article)$/i.test(w[w.length - 1])) w.pop();
+    while (w.length && /^\d+$/.test(w[0])) w.shift();
+    if (w.length < 4 || w.filter(x => /^[a-z']+$/i.test(x)).length < w.length * 0.8) continue;
+    const t = w.join(' ').toLowerCase();
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+  return '';
+}
+
 // STILL FRAME for a video picture, as a data address: the large one first,
 // then the small one (YouTube has no large still for some older videos).
 // Empty when neither comes, and the picture shows the play button alone.
@@ -521,6 +542,14 @@ function page(code, post, c) {
         if (keep.mtries !== undefined) entry.mtries = keep.mtries;
         await new Promise(r => setTimeout(r, 120));
       }
+    }
+    // every lookup has failed (Seattle Times refuses both microlink and a
+    // plain page fetch): the headline is read from the address itself, so
+    // the card is never left with only the site's name. Marked as a guess
+    // so the main site still asks microlink first.
+    if (post.kind === 'article' && !post.label && !entry.title && (entry.done || entry.tries >= MAX_TRIES)) {
+      const t = slugTitle(post.url);
+      if (t) { entry.title = t; entry.guess = true; entry.done = true; got++; }
     }
     if (post.kind === 'tweet' && entry.media === undefined && (entry.mtries || 0) < MAX_TRIES) {
       const m = await mediaOf(post);
