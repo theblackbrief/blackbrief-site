@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 5,
   "politics": 9,
-  "world": 17,
+  "world": 18,
   "money": 9,
   "tech": 13,
   "anomaly": 12
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 56,
+  "words": 57,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
   "/tech (over_account)  @HormuzLetter: BREAKING: JPMorgan and Microsoft warn of major AI cyberattack targeting US critical infrastruc…",
   "/politics (words)  Aide Claims White House Offered ‘Absolutely Whatever They Want’ to Halt Epstein Bill Ahead of Trump Deadline",
   "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.",
@@ -38,8 +39,7 @@
   "unfiled (-)  Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
   "/politics (words)  Trump signs national security memo requiring upgrades to federal cyber networks",
   "/anomaly (words)  A huge blast at a Serbian explosives factory causes fatalities and injures over 1,000",
-  "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
-  "/world (words)  @ap: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and kil…"
+  "/tech (words)  Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say"
  ],
  "accounts_without_a_desk": [
   {
