@@ -1,7 +1,7 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 7,
+  "unfiled": 6,
   "politics": 11,
   "world": 19,
   "money": 12,
@@ -25,7 +25,6 @@
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
   "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
-  "unfiled (-)  @thechiefnerd: https://x.com/thechiefnerd/status/2131750912632799622/video/1?a=2KDu5OdbHr-eFrYTGPE&s=12",
   "unfiled (-)  There Is No Good Ending For A.I",
   "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
   "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
@@ -39,7 +38,8 @@
   "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
   "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
   "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
-  "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
+  "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
+  "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran"
  ],
  "accounts_without_a_desk": [
   {
@@ -149,11 +149,6 @@
    "filed_by_words": [
     "politics"
    ]
-  },
-  {
-   "handle": "@thechiefnerd",
-   "posts": 1,
-   "filed_by_words": []
   }
  ]
 }
