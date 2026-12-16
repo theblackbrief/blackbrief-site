@@ -1192,21 +1192,16 @@ x.textContent='✕';
 note.appendChild(x);
 plTarget.appendChild(note);
 }
-if(permalinkDone)return; // re-render: keep the green card, skip the scroll + drawer
+if(permalinkDone)return; // re-render: keep the green card, skip the scroll
 permalinkDone=true;
 cleanAddress();
 if(plTarget.closest('#bb-archive-section')){
 sec.classList.add('open');
 syncArchiveBtn();
 }
+// the post is shown, not opened: the reader taps the card to open it
 setTimeout(function(){
 plTarget.scrollIntoView({behavior:'smooth',block:'center'});
-var rp=plTarget.querySelector('.rich-preview[data-url]')||(plTarget.hasAttribute('data-url')?plTarget:null);
-if(rp){
-setTimeout(function(){
-if(document.body.contains(rp))openDrawer(rp.getAttribute('data-url'),'',cardTitle(rp));
-},700);
-}
 setTimeout(function(){
 if(document.body.contains(plTarget))plTarget.scrollIntoView({behavior:'smooth',block:'center'});
 },800);
