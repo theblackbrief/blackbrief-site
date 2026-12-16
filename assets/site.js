@@ -1885,16 +1885,29 @@ s.appendChild(document.createTextNode(' ]'));
 }else s.appendChild(document.createTextNode(tickText(it)));
 }
 function tickIsActive(it){return !!it.f&&it.f===activeFilter;}
-function tickHalf(){return tickTrack.offsetWidth/2;}
+function tickHalf(){return tickHalfW;}
 
+// The strip is moved a little each frame by the script instead of by a CSS
+// animation. That way the phone only ever draws the part you can see,
+// rather than keeping the whole (very wide) strip as one moving picture,
+// which is what made it flicker on iPhones.
+var tickHalfW=0,tickLast=0,tickLoop=0;
+function tickMeasure(){tickHalfW=tickTrack.offsetWidth/2;}
+function tickFrame(now){
+tickLoop=0;
+if(tickPaused||document.hidden){tickLast=0;return;}
+var dt=tickLast?Math.min(100,now-tickLast):0;
+tickLast=now;
+tickSet(tickPos+dt*TICK_SPEED/1000);
+tickLoop=requestAnimationFrame(tickFrame);
+}
 // start (or restart) the scroll from a given position in pixels
 function tickRun(pos){
-var half=tickHalf()||1;
-var dur=Math.max(12,half/TICK_SPEED);
-tickTrack.style.transform='';
-tickTrack.style.animation='bb-scroll '+dur.toFixed(2)+'s linear infinite';
-tickTrack.style.animationDelay='-'+((pos%half)/half*dur).toFixed(3)+'s';
+tickSet(pos);
+tickLast=0;
+if(!tickLoop)tickLoop=requestAnimationFrame(tickFrame);
 }
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&!tickPaused)tickRun(tickPos);});
 
 function tickerBuild(items){
 clearEl(tickTrack);
@@ -1918,7 +1931,8 @@ var need=Math.min(40,Math.max(1,Math.ceil((tickMask.clientWidth+200)/one)));
 for(var i=1;i<need;i++)addSet();
 var count=tickTrack.childNodes.length;
 for(var j=0;j<count;j++)tickTrack.appendChild(tickTrack.childNodes[j].cloneNode(true));
-if(tickPaused){tickTrack.style.animation='none';tickSet(tickPos);}else tickRun(0);
+tickMeasure();
+if(tickPaused)tickSet(tickPos);else tickRun(0);
 }
 
 function tickerUpdate(){
@@ -1933,6 +1947,7 @@ fillTick(els[i],it);
 els[i].classList.toggle('tick-active',on);
 }
 });
+tickMeasure(); // the counts may have changed the strip's width
 }
 
 // Paused = the strip stands still exactly where it was. Running = it scrolls
@@ -1942,32 +1957,19 @@ els[i].classList.toggle('tick-active',on);
 // seconds after it is let go, unless a filter is on.
 var tickPos=0,tickDrag=null,tickDragEnd=0;
 var TICK_RESUME_MS=3000;
-function tickOffset(){
-var m=getComputedStyle(tickTrack).transform;
-if(!m||m==='none')return 0;
-var mm=m.match(/^matrix(3d)?\(([^)]+)\)/);
-if(!mm)return 0;
-var v=mm[2].split(',');
-return -parseFloat(v[mm[1]?12:4])||0;
-}
 // hold the strip at a position, wrapping round so it never runs out
 function tickSet(p){
 var half=tickHalf();
 p=half>0?p%half:0;
 if(p<0)p+=half;
 tickPos=p;
-tickTrack.style.transform='translate3d('+(-p)+'px,0,0)';
+var r=window.devicePixelRatio||1;
+tickTrack.style.transform='translateX('+(-Math.round(p*r)/r)+'px)'; // whole screen dots keep the letters crisp
 }
 function tickerPause(val){
 if(val===tickPaused)return;
 tickPaused=val;
-if(val){
-var off=tickOffset();
-tickTrack.style.animation='none';
-tickSet(off);
-}else{
-tickRun(tickPos);
-}
+if(!val)tickRun(tickPos);
 }
 function tickResumeLater(){
 if(tickTimer)clearTimeout(tickTimer);

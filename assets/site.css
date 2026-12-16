@@ -85,8 +85,7 @@ html,body{background:var(--gray-0);color:var(--gray-91);font-family:var(--font-h
 #bb-ticker-outer{width:100%;max-width:900px;margin:0 auto 10px;display:flex;align-items:stretch;height:42px;border:1px solid rgba(204,34,34,0.4);border-radius:4px;font-family:var(--font-head);box-sizing:border-box;-webkit-user-select:none;user-select:none}
 #bb-ticker-label{flex-shrink:0;display:flex;align-items:center;gap:7px;padding:0 14px;background:var(--red);border-radius:3px 0 0 3px;font-weight:700;font-size:14px;letter-spacing:.24em;color:var(--gray-100);text-transform:uppercase;white-space:nowrap}
 #bb-ticker-mask{flex:1;overflow:hidden;display:flex;align-items:center;background:rgba(204,34,34,0.06)}
-#bb-ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;-webkit-backface-visibility:hidden;backface-visibility:hidden} /* the last two keep the moving text smooth in Safari */
-@keyframes bb-scroll{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-50%,0,0)}}
+#bb-ticker-track{display:inline-flex;align-items:center;white-space:nowrap} /* moved by site.js, a frame at a time */
 .bb-tick-item{font-family:var(--font-head);font-size:14px;letter-spacing:.16em;text-transform:uppercase;padding:0 20px;color:var(--gray-80)}
 .bb-tick-item.tick-urgent{color:var(--urgent)}
 .bb-tick-item.tick-noted{color:var(--amber)}
