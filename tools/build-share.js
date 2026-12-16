@@ -1,17 +1,19 @@
 // ── BLACK BRIEF: SHARE PAGE BUILDER ──
 // GitHub runs this by itself every time posts.txt changes (see
-// .github/workflows/share-pages.yml). For each post it writes a tiny page at
+// .github/workflows/update-site.yml). For each post it writes a tiny page at
 //   /p/<code>/index.html
 // holding that post's own preview title and description, which then sends the
 // visitor on to the post on the main site. Nothing here changes index.html.
 //
 // It also keeps tools/share-cache.json, which the main site reads to draw its
-// X cards (Oct 2026): for each X post, its wording ("title") and whether it
-// carries a video or an image ("media"). It also files every post under a
-// subject desk ("desk"; see DESKS below).
+// cards: each post's wording or headline ("title"), whether an X post carries
+// a video or an image ("media"), a video's channel, length and still frame,
+// and the subject desk the post is filed under ("desk"; see DESKS below).
+// The /cards/<code>.png share pictures are drawn by tools/share-image.js.
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const P = require('./posts');
 
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'p');
@@ -22,20 +24,18 @@ const NAME = 'the / black brief';
 const TAGLINE = "a newsfeed of things we don't wanna see in a world that isn't supposed to be";
 const IMAGE = SITE + '/BB_Share_Image.png';
 const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
-// SHARE PICTURES (Dec 2026): each post's own picture, /cards/<code>.png.
-// Drawn by tools/share-image.js; see there. CARD_LOOK: raise it after changing
-// the picture's design, so every picture is redrawn on the next run.
 const shot = require('./share-image');
-// VIDEOS (Dec 2026): YouTube, Vimeo and Rumble links; see tools/video.js
 const vid = require('./video');
 const CARDS = path.join(ROOT, 'cards');
-const CARD_LOOK = 2; // 2: desk moved next to the handle (Dec 7, 2026)
+// CARD_LOOK: raise it after changing the share picture's design, so every
+// picture is redrawn on the next run.
+const CARD_LOOK = 2;
 const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the next run
 // VIDEO_LOOK: raise it after changing what a video lookup finds, so every
 // video is looked up again on the next run.
-const VIDEO_LOOK = 2; // 2: length lookup made sturdier (Dec 15, 2026)
+const VIDEO_LOOK = 2;
 
-// ── DESKS (rebuilt Nov 2026) ──
+// ── DESKS ──
 // Every post is filed under ONE subject desk, shown in the ticker as
 // [ 12 /money ] and on the card, and tappable to filter the feed.
 // Filing is redone on every run, so a change below refiles the whole feed
@@ -56,8 +56,6 @@ const VIDEO_LOOK = 2; // 2: length lookup made sturdier (Dec 15, 2026)
 // Editorials are never filed: they are the curator's own voice.
 // tools/desk-report.json shows the counts, the newest posts with their desk,
 // and the X accounts that have no desk of their own.
-// (An AI filer on GitHub Models was tried on Nov 10, 2026; that service had
-// been shut down by GitHub, so the word lists came back with the new names.)
 const DESKS = ['politics', 'world', 'money', 'tech', 'anomaly'];
 const DESK_ACCOUNTS = {
   politics: ['whitehouse', 'presssec', 'libsoftiktok', 'anncoulter', 'theblaze', 'emeraldrobinson',
@@ -142,47 +140,7 @@ const DESK_WEAK = {
   anomaly: ['breaking']
 };
 
-// ── the same rules index.html uses to read a posts.txt line ──
-const TS_RE = /(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)(?=\s|$)/;
-function stripTags(l) { return l.replace(/\s+#\w+/g, '').trim(); }
-function safeUrl(r) {
-  try {
-    const u = new URL(r);
-    if (u.protocol !== 'https:' && u.protocol !== 'http:') return null;
-    return u.href;
-  } catch (e) { return null; }
-}
-function splitLabel(line) {
-  const i = line.indexOf(' | ');
-  if (i === -1) return { urlPart: line, label: '' };
-  return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(/\s+#\w+/g, '').trim() };
-}
-function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }
-function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
-
-// MUST stay identical to bbCode() in index.html
-function bbCode(id) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 0x01000193); }
-  return (h >>> 0).toString(36);
-}
-
-function tagOf(l) { const m = String(l).toLowerCase().match(/#([a-z0-9]+)/); return m ? m[1] : ''; } // as getTag() in index.html
-function parse(raw) {
-  const m = raw.match(TS_RE);
-  const text = m ? raw.replace(TS_RE, ' ').replace(/\s+/g, ' ').trim() : raw;
-  const tag = tagOf(text);
-  if (text.trimStart().charAt(0) === '§') {
-    const id = text.replace(/\s+#\w+/g, '').trim();
-    return { kind: 'editorial', id, text: id.replace(/^§\s*/, '').trim(), tag };
-  }
-  const parts = splitLabel(text);
-  const url = safeUrl(stripTags(parts.urlPart));
-  if (!url) return null;
-  const video = vid.videoOf(url);
-  const kind = video ? 'video' : isTw(url) ? 'tweet' : 'article';
-  return { kind, id: url, url, label: parts.label, tag, video };
-}
+const { parse, bbCode, domain, handleOf } = P;
 
 // ── small helpers ──
 function clip(s, n) { s = String(s).replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s; }
@@ -199,9 +157,6 @@ function tweetText(html) {
   return decode(m[1].replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ''))
     .replace(/\s*pic\.twitter\.com\/\S+/g, '').replace(/\s*https?:\/\/t\.co\/\S+/g, '')
     .replace(/\s+/g, ' ').trim();
-}
-function handleOf(url) {
-  try { const seg = new URL(url).pathname.split('/')[1]; return seg && seg !== 'i' ? '@' + seg : ''; } catch (e) { return ''; }
 }
 
 // ── DESK FILING ──
@@ -259,33 +214,16 @@ async function getJson(host, url) {
   }
 }
 
-// the same story under a different tracking code is still the same story
-function sameStory(u) {
-  try { const x = new URL(u); return (x.hostname.replace(/^www\./, '') + x.pathname.replace(/\/$/, '')).toLowerCase(); }
-  catch (e) { return ''; }
-}
-let shortlist = null;
-function shortlistTitle(url) {
-  if (!shortlist) {
-    shortlist = {};
-    try {
-      const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'shortlist', 'data.json'), 'utf8'));
-      for (const r of d.runs || []) for (const it of r.items || []) shortlist[sameStory(it.link)] = it.title;
-    } catch (e) {}
-  }
-  return shortlist[sameStory(url)] || '';
-}
-// BOT-CHECK PAGES (Dec 2026): some sites (The Sun, for one) answer a robot
-// with a "Verifying Device" / "Just a moment..." page instead of the article,
-// and its title is not the story's. Such a title is never used: the shortlist
-// or the page itself is tried instead, and the card falls back to the site's
-// name if nothing better turns up. A cached title like this is thrown away
+// BOT-CHECK PAGES: some sites (The Sun, for one) answer a robot with a
+// "Verifying Device" / "Just a moment..." page instead of the article, and its
+// title is not the story's. Such a title is never used: the page itself is
+// tried instead, then the headline in the address (slugTitle below). A cached title like this is thrown away
 // on the next run so the post is looked up again.
 // whole title (any " | Cloudflare"-style tail is ignored)
 const JUNK_WHOLE = /^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
 // start of a title: wording only a bot-check or error page uses
 const JUNK_START = /^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
-// FILE-NAME TITLES (Dec 2026): a lookup sometimes hands back a web address
+// FILE-NAME TITLES: a lookup sometimes hands back a web address
 // or a page's file name ("Mom-killed-horror-murder-suicide-Orange-County-gym.html",
 // from a different Daily Mail story) instead of a headline. A real headline
 // has spaces, so one long word made of dashes, or ending in .html, is thrown away.
@@ -296,7 +234,7 @@ function isJunkTitle(t) {
   return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, '')) || JUNK_FILE.test(s);
 }
 
-// HEADLINE FROM THE ADDRESS (Dec 2026): the last resort for an article whose
+// HEADLINE FROM THE ADDRESS: the last resort for an article whose
 // title no lookup could find. Most news addresses end in the headline
 // ("/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"),
 // so that part is turned back into words. Trailing ids, dates and ".html"
@@ -375,16 +313,8 @@ async function lookup(post) {
     return f;
   }
   if (post.kind === 'article' && !post.label) {
-    // ARTICLE TITLES (Dec 2026): some sites (CNBC, for one) refuse microlink,
-    // so a missing title is looked for in two more places:
-    //   1. the shortlist, which already knows the title of every story it
-    //      suggested (shortlist/data.json, written by tools/find-content.js)
-    //   2. the article page itself (its og:title or <title>)
-    // The shortlist goes first (Dec 2026): its title comes straight from the
-    // news site's own feed, while microlink has been seen to answer with
-    // another story's title.
-    const listed = shortlistTitle(post.url);
-    if (listed && !isJunkTitle(listed)) return { title: listed };
+    // ARTICLE TITLES: microlink first; some sites (CNBC, for one) refuse it,
+    // so the article page itself (its og:title or <title>) comes next.
     const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
     const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
     if (t && !isJunkTitle(t)) return { title: t };
@@ -395,7 +325,7 @@ async function lookup(post) {
   return { title: '' };
 }
 
-// ── MEDIA MARKS (Oct 2026) ──
+// ── MEDIA MARKS ──
 // Does an X post carry a video or an image? The card on the main site then
 // reads "view video »" or "view image »" instead of "view post »".
 // Two lookups, in this order:
@@ -486,7 +416,7 @@ function page(code, post, c) {
 
 (async function main() {
   const raw = fs.readFileSync(path.join(ROOT, 'posts.txt'), 'utf8');
-  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 8).reverse(); // newest first
+  const lines = P.lines(raw).reverse(); // newest first
   let cache = {};
   try { cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')); } catch (e) {}
 
@@ -513,10 +443,6 @@ function page(code, post, c) {
       entry = Object.assign({}, entry, { done: false, tries: 0 });
     }
     const needs = post.kind === 'tweet' || post.kind === 'video' || (post.kind === 'article' && !post.label);
-    if (post.kind === 'article' && !post.label && !entry.title && entry.tries >= MAX_TRIES) {
-      const t = shortlistTitle(post.url);
-      if (t) { entry.title = t; entry.done = true; got++; }
-    }
     if (needs && !entry.done && entry.tries < MAX_TRIES) {
       const f = await lookup(post);
       if (f !== undefined) { // undefined = service skipped this run; try again next time
@@ -565,7 +491,6 @@ function page(code, post, c) {
   for (const d of DESKS) counts[d] = 0;
   for (const { code, post } of posts) {
     const entry = next[code];
-    delete entry.dby; delete entry.dv; delete entry.dtries; // left over from the AI trial
     const f = deskOf(post, entry);
     if (f.desk) { entry.desk = f.desk; counts[f.desk]++; }
     else { delete entry.desk; if (post.kind !== 'editorial') counts.unfiled++; }
@@ -618,7 +543,7 @@ function page(code, post, c) {
     if (pics[code]) {
       c.image = SITE + '/cards/' + code + '.png?v=' + pics[code];
       // the picture already shows the wording, so the line under it in
-      // Messages is short: "@AFpost /world · the black brief" (Dec 7, 2026)
+      // Messages is short: "@AFpost /world · the black brief"
       c.title = picTitle(post, next[code]);
     }
     fs.writeFileSync(path.join(dir, 'index.html'), page(code, post, c));

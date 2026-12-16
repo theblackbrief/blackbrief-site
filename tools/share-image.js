@@ -1,4 +1,4 @@
-// ── BLACK BRIEF: SHARE PICTURES (Dec 2026) ──
+// ── BLACK BRIEF: SHARE PICTURES ──
 // Called by tools/build-share.js. Draws the picture a shared link shows in
 // Messages, WhatsApp, Slack and the like: the post itself, set in the site's
 // own look (black card, Source Serif wording, red kicker, desk colour), saved
@@ -13,7 +13,7 @@
 // shared Black Brief image. Nothing else is affected.
 //
 // The top-right corner is left empty on purpose: Messages puts its own ✕
-// there while a link is being written (Dec 7, 2026), so the desk sits on
+// there while a link is being written, so the desk sits on
 // the left after the handle.
 //
 // Same rules as the site: no pictures or avatars from X; emoji are left out
@@ -77,7 +77,7 @@ function content(post, entry, handle, domain) {
     return t ? { top: domain, desk, kicker: '', text: t, edge } : null;
   }
   if (post.kind === 'video') {
-    // VIDEO PICTURES (Dec 2026): the still frame with a play button and the
+    // VIDEO PICTURES: the still frame with a play button and the
     // length on the left, the kicker and title on the right. The still is
     // fetched by build-share.js and handed over as stillData just before
     // drawing; without a title there is nothing worth drawing.
