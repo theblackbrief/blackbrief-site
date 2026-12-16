@@ -4,17 +4,19 @@
   "unfiled": 6,
   "politics": 10,
   "world": 19,
-  "money": 11,
-  "tech": 15,
+  "money": 12,
+  "tech": 16,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 63,
+  "words": 65,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time' | Daily Mail Online",
+  "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
   "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
@@ -37,9 +39,7 @@
   "/money (words)  Bond market closest in two years to triggering recession indicator",
   "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks",
   "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
-  "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…",
-  "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
-  "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows"
+  "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…"
  ],
  "accounts_without_a_desk": [
   {
