@@ -234,6 +234,22 @@ function isJunkTitle(t) {
   return !s || JUNK_START.test(s) || JUNK_WHOLE.test(head) || JUNK_WHOLE.test(s.replace(/[.…!\s]+$/, '')) || JUNK_FILE.test(s);
 }
 
+// SITE NAME AFTER A HEADLINE: many pages title themselves "Headline | Daily
+// Mail Online" or "Headline - CNN Business". A short tail after | or a dash,
+// up to 4 words that each start with a capital (a name, not more of the
+// headline), is taken off. Mirrored by cleanTitle in assets/site.js.
+function cleanTitle(t) {
+  let s = String(t || '').replace(/\s+/g, ' ').trim();
+  for (let i = 0; i < 2; i++) {
+    const m = s.match(/^(.{20,}?)\s+[|–—-]\s+([^|–—:"'“‘]{1,30})$/);
+    if (!m) break;
+    const words = m[2].trim().split(' ');
+    if (words.length > 4 || !words.every(w => /^[A-Z0-9&.]/.test(w))) break;
+    s = m[1].trim();
+  }
+  return s;
+}
+
 // HEADLINE FROM THE ADDRESS: the last resort for an article whose
 // title no lookup could find. Most news addresses end in the headline
 // ("/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/"),
@@ -317,9 +333,9 @@ async function lookup(post) {
     // so the article page itself (its og:title or <title>) comes next.
     const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
     const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
-    if (t && !isJunkTitle(t)) return { title: t };
+    if (t && !isJunkTitle(t)) return { title: cleanTitle(t) };
     const other = await pageTitle(post.url);
-    if (other) return { title: other };
+    if (other) return { title: cleanTitle(other) };
     return j; // null (try again next run), { gone } or an empty answer
   }
   return { title: '' };
@@ -444,6 +460,7 @@ function page(code, post, c) {
       console.log('bot-check title thrown away, looking again:', post.url);
       entry = Object.assign({}, entry, { title: '', done: false, tries: 0 });
     }
+    if (post.kind === 'article' && !post.label && entry.title) entry.title = cleanTitle(entry.title);
     if (post.kind === 'video' && entry.done && entry.vv !== VIDEO_LOOK) {
       // looked up before videos had a channel and length: look again once
       entry = Object.assign({}, entry, { done: false, tries: 0 });

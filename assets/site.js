@@ -245,6 +245,19 @@ var s=String(t||'').replace(/\s+/g,' ').trim();
 var head=s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/,'');
 return !s||JUNK_START.test(s)||JUNK_WHOLE.test(head)||JUNK_WHOLE.test(s.replace(/[.…!\s]+$/,''))||JUNK_FILE.test(s);
 }
+// a site name after the headline ("... | Daily Mail Online") is taken off;
+// mirrors cleanTitle in tools/build-share.js
+function cleanTitle(t){
+var s=String(t||'').replace(/\s+/g,' ').trim();
+for(var i=0;i<2;i++){
+var m=s.match(/^(.{20,}?)\s+[|–—-]\s+([^|–—:"'“‘]{1,30})$/);
+if(!m)break;
+var w=m[2].trim().split(' ');
+if(w.length>4||!w.every(function(x){return /^[A-Z0-9&.]/.test(x);}))break;
+s=m[1].trim();
+}
+return s;
+}
 // a title GitHub only guessed from the address (guess: true) is used after
 // microlink, not before it
 function cachedTitle(url,real){var e=wire[bbCode(url)];if(real&&e&&e.guess)return '';var t=e&&e.title?String(e.title):'';return isJunkTitle(t)?'':t;}
@@ -279,7 +292,7 @@ fetch(ML+encodeURIComponent(url),opts)
 .then(function(r){return r.ok?r.json():null;})
 .then(function(d){
 fetchQueue=Math.max(0,fetchQueue-1);
-if(d&&d.status==='success'&&d.data&&d.data.title&&!isJunkTitle(d.data.title))resolve(d.data.title);
+if(d&&d.status==='success'&&d.data&&d.data.title&&!isJunkTitle(d.data.title))resolve(cleanTitle(d.data.title));
 else resolve(cachedTitle(url)||slugTitle(url)||null);
 })
 .catch(function(){fetchQueue=Math.max(0,fetchQueue-1);resolve(cachedTitle(url)||slugTitle(url)||null);});
