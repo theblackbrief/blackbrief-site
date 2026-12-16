@@ -73,4 +73,4 @@ https://www.yahoo.com/news/us/articles/missouri-governor-declares-state-emergenc
 https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743  @2026-12-15T18:58:36-07:00  #urgent
 https://www.news.com.au/finance/markets/nvidia-bloodbath-as-45-trillion-wiped-from-market-value-in-50pc-plunge/news-story/84e1c59a8918d66ae5cb0dcbb61ae85b  @2026-12-15T18:55:42-07:00
 https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html  #headline @2026-12-15T18:56:17-07:00
-https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009#Know-services  @2026-12-15T20:43:48-07:00  #uhoh
+https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009#Know-services  @2026-12-15T20:43:48-07:00   #uhoh
