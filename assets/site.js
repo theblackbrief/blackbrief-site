@@ -1936,8 +1936,11 @@ var tickPos=0,tickDrag=null,tickDragEnd=0;
 var TICK_RESUME_MS=3000;
 function tickOffset(){
 var m=getComputedStyle(tickTrack).transform;
-var mm=m&&m!=='none'?m.match(/matrix\(([^)]+)\)/):null;
-return mm?(-parseFloat(mm[1].split(',')[4])||0):0;
+if(!m||m==='none')return 0;
+var mm=m.match(/^matrix(3d)?\(([^)]+)\)/);
+if(!mm)return 0;
+var v=mm[2].split(',');
+return -parseFloat(v[mm[1]?12:4])||0;
 }
 // hold the strip at a position, wrapping round so it never runs out
 function tickSet(p){
@@ -1945,7 +1948,7 @@ var half=tickHalf();
 p=half>0?p%half:0;
 if(p<0)p+=half;
 tickPos=p;
-tickTrack.style.transform='translateX('+(-p)+'px)';
+tickTrack.style.transform='translate3d('+(-p)+'px,0,0)';
 }
 function tickerPause(val){
 if(val===tickPaused)return;
