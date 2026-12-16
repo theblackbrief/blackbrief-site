@@ -372,11 +372,17 @@ function card(post, found) {
   return { title: clip(post.label || f.title || d, 160), desc: d + ' // via ' + NAME, image: IMAGE };
 }
 
+// The short line under a shared link's picture: who posted it and its desk,
+// such as "@AFpost /world", "Moon on YouTube /tech" or "cnn.com /money".
+// The site's name is left out: the phone already shows theblackbrief.com.
+const VIDEO_SITE = { youtube: 'YouTube', vimeo: 'Vimeo', rumble: 'Rumble' };
 function picTitle(post, entry) {
   const m = post.kind === 'tweet' && String(entry.title || '').match(/^(@[A-Za-z0-9_]+):/); // X's own spelling of the handle
-  const who = post.kind === 'editorial' ? 'blackbrief §' : post.kind === 'tweet' ? (m ? m[1] : handleOf(post.url))
-    : post.kind === 'video' && entry.author ? entry.author : domain(post.url); // a video goes by its channel
-  return (who || NAME) + (entry.desk ? ' /' + entry.desk : '') + ' · the black brief';
+  const who = post.kind === 'editorial' ? 'blackbrief §'
+    : post.kind === 'tweet' ? (m ? m[1] : handleOf(post.url))
+    : post.kind === 'video' && entry.author ? entry.author + ' on ' + (VIDEO_SITE[post.video.site] || domain(post.url))
+    : domain(post.url);
+  return (who || NAME) + (entry.desk ? ' /' + entry.desk : '');
 }
 
 function page(code, post, c) {
