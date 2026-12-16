@@ -9,7 +9,7 @@
 <!-- SHORTLIST (Dec 2026): stories already posted are hidden (see POSTED STORIES below). Ryan's private list of story suggestions, written
      every 3 hours into the private repo blackbrief-shortlist (see PRIVATE PICKS). Not linked
      from the site and hidden from search engines. Nothing here posts by
-     itself: "post" hands the link to Ryan's own Shortcut (the/blackbrief). -->
+     itself: "post" hands the link to Ryan's own Shortcut (tbb/post). -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet"/>
 <style>
@@ -52,7 +52,7 @@ h2{font-family:'Zilla Slab',serif;font-size:14px;font-weight:600;color:var(--dim
 <main id="list"></main>
 <script>
 (function(){
-var SHORTCUT='the/blackbrief';
+var SHORTCUT='tbb/post';
 var DONE='bb-shortlist-done';
 var done={};try{done=JSON.parse(localStorage.getItem(DONE)||'{}');}catch(e){}
 function save(){try{localStorage.setItem(DONE,JSON.stringify(done));}catch(e){}}
