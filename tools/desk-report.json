@@ -5,17 +5,16 @@
   "politics": 10,
   "world": 19,
   "money": 12,
-  "tech": 17,
+  "tech": 16,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 66,
+  "words": 65,
   "words_over_account": 1
  },
  "newest": [
-  "/tech (words)  Payroll and Financial Systems Offline In Multiple US States After Cyberattack Hits Vendor - The Daily Hodl",
   "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time' | Daily Mail Online",
   "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
@@ -39,7 +38,8 @@
   "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
   "/money (words)  Bond market closest in two years to triggering recession indicator",
   "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks",
-  "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow"
+  "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
+  "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…"
  ],
  "accounts_without_a_desk": [
   {
