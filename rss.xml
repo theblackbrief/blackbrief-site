@@ -6,7 +6,7 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 16 Dec 2026 01:56:17 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 01:58:36 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
@@ -33,9 +33,10 @@
    <title>U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba</title>
    <link>https://theblackbrief.com/p/1lkjk40/</link>
    <guid isPermaLink="true">https://theblackbrief.com/p/1lkjk40/</guid>
-   <pubDate>Wed, 16 Dec 2026 01:55:22 GMT</pubDate>
+   <pubDate>Wed, 16 Dec 2026 01:58:36 GMT</pubDate>
    <category>world</category>
-   <description>&lt;p&gt;U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743&quot;&gt;read on nbcnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1lkjk40/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+   <category>urgent</category>
+   <description>&lt;p&gt;U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba&lt;/p&gt;&lt;p&gt;/world // #urgent // &lt;a href=&quot;https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743&quot;&gt;read on nbcnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1lkjk40/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
   <item>
    <title>Missouri governor declares state of emergency after cyberattacks</title>
