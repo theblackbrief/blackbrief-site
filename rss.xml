@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 21:14:41 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 01:52:35 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Missouri governor declares state of emergency after cyberattacks</title>
+   <link>https://theblackbrief.com/p/b9j0y9/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/b9j0y9/</guid>
+   <pubDate>Wed, 16 Dec 2026 01:52:35 GMT</pubDate>
+   <category>anomaly</category>
+   <description>&lt;p&gt;Missouri governor declares state of emergency after cyberattacks&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.yahoo.com/news/us/articles/missouri-governor-declares-state-emergency-235243970.html?guccounter=1&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/b9j0y9/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@Polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, &amp; an offline AI model in preparation for doomsday. — Th…</title>
    <link>https://theblackbrief.com/p/137yn8j/</link>
@@ -589,14 +597,6 @@
    <guid isPermaLink="true">https://theblackbrief.com/p/13dl5m4/</guid>
    <pubDate>Thu, 03 Dec 2026 18:38:32 GMT</pubDate>
    <description>&lt;p&gt;@Breaking911: Starting Jan. 1, 2027, California children ages 8 to 15, including some high school freshmen, will need to pass a five-step seatbelt fit test or ride in a booster seat under AB 435.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Breaking911/status/2128541175053496422?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/13dl5m4/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already over 8 inches in some areas</title>
-   <link>https://theblackbrief.com/p/hjtcdr/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/hjtcdr/</guid>
-   <pubDate>Wed, 02 Dec 2026 00:27:49 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;@alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already over 8 inches in some areas&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/alertvault/status/2127908959197729136?a=-FlVFdN6-N_9rlScLOY&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/hjtcdr/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

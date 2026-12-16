@@ -1,4 +1,12 @@
 {
+ "b9j0y9": {
+  "tries": 1,
+  "done": true,
+  "title": "Missouri governor declares state of emergency after cyberattacks",
+  "image": "",
+  "desk": "anomaly",
+  "img": "lhq8pp"
+ },
  "137yn8j": {
   "tries": 1,
   "done": true,
@@ -584,14 +592,5 @@
   "image": "",
   "media": "video",
   "img": "2qwkuk"
- },
- "hjtcdr": {
-  "tries": 1,
-  "done": true,
-  "title": "@alertvault: BREAKING: Dodger Stadium in Los Angeles is currently UNDERWATER after rain waters are already over 8 inches in some areas",
-  "image": "",
-  "media": "video",
-  "desk": "anomaly",
-  "img": "bahw6u"
  }
 }
