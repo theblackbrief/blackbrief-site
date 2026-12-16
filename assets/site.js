@@ -1201,11 +1201,21 @@ syncArchiveBtn();
 }
 // the post is shown, not opened: the reader taps the card to open it
 setTimeout(function(){
-plTarget.scrollIntoView({behavior:'smooth',block:'center'});
+centerBelowHeader(plTarget);
 setTimeout(function(){
-if(document.body.contains(plTarget))plTarget.scrollIntoView({behavior:'smooth',block:'center'});
+if(document.body.contains(plTarget))centerBelowHeader(plTarget);
 },800);
 },600);
+}
+
+// scroll so a card sits in the middle of the space under the pinned title
+// and ticker; a card taller than that space starts just below them
+function centerBelowHeader(el){
+var top=Math.max(0,shell.getBoundingClientRect().bottom);
+var r=el.getBoundingClientRect();
+var room=window.innerHeight-top;
+var want=top+Math.max(12,(room-r.height)/2);
+window.scrollTo({top:window.pageYOffset+r.top-want,behavior:'smooth'});
 }
 
 // take ?p= / ?post= out of the address bar without reloading the page
