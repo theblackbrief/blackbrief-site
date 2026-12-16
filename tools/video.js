@@ -1,7 +1,7 @@
-// ── BLACK BRIEF: VIDEO LINKS (Dec 2026) ──
+// ── BLACK BRIEF: VIDEO LINKS ──
 // Which links are videos the site can play in its own drawer, and how to look
 // up a video's title, channel, length and still frame.
-// Used by tools/build-share.js (lookups, share pages) and tools/build-rss.js.
+// Used by tools/posts.js, tools/build-share.js (lookups) and tools/build-rss.js.
 // index.html has its own copy of videoOf(): the two MUST read links the same way.
 //
 // Sites: YouTube, Vimeo and Rumble. Any other link stays an article card.

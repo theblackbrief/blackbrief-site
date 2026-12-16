@@ -1,0 +1,89 @@
+// ── BLACK BRIEF: READING posts.txt ──
+// The one set of rules every tool uses to turn a line of posts.txt into a
+// post. index.html reads lines the same way in the browser (prep(), getTag(),
+// videoOf() and bbCode() there), so a change here goes there too.
+//
+// A line looks like one of these:
+//   https://x.com/someone/status/123?s=20 @2026-12-05T09:11:38-07:00
+//   https://www.example.com/story | my own headline #urgent @2026-12-05T...
+//   § an editorial, in the curator's own words #sus
+// The @date is added by the Shortcut. "| words" replaces the headline.
+// "#word" tags a post: #urgent, #sus, #headline, or a desk (#world...).
+'use strict';
+const vid = require('./video');
+
+const TS_RE = /(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)(?=\s|$)/;
+const TAGS_RE = /\s+#\w+/g;
+
+// every non-empty line of posts.txt, oldest first
+function lines(raw) {
+  return String(raw).split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 0);
+}
+
+function stripTags(l) { return l.replace(TAGS_RE, '').trim(); }
+function tagOf(l) { const m = String(l).toLowerCase().match(/#([a-z0-9]+)/); return m ? m[1] : ''; } // as getTag() in index.html
+function safeUrl(r) {
+  try {
+    const u = new URL(r);
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return null;
+    return u.href;
+  } catch (e) { return null; }
+}
+function splitLabel(line) {
+  const i = line.indexOf(' | ');
+  if (i === -1) return { urlPart: line, label: '' };
+  return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(TAGS_RE, '').trim() };
+}
+function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
+function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }
+function handleOf(url) {
+  try { const seg = new URL(url).pathname.split('/')[1]; return seg && seg !== 'i' ? '@' + seg : ''; } catch (e) { return ''; }
+}
+
+// A post's short code, as in theblackbrief.com/p/<code>/ and /cards/<code>.png.
+// Same as bbCode() in index.html: change one and every share link breaks.
+function bbCode(id) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return (h >>> 0).toString(36);
+}
+
+// One line → a post, or null for a line the site ignores.
+//   kind   'editorial' | 'tweet' | 'video' | 'article'
+//   id     what the post is known by (its link, or an editorial's text)
+//   ts     the Shortcut's date in milliseconds, or NaN when there is none
+//   tag    the first #tag, or ''
+//   label  the "| words" headline, or ''
+function parse(raw) {
+  if (raw.length <= 8) return null;
+  const m = raw.match(TS_RE);
+  const ts = m ? Date.parse(m[1]) : NaN;
+  const text = m ? raw.replace(TS_RE, ' ').replace(/\s+/g, ' ').trim() : raw;
+  const tag = tagOf(text);
+  if (text.trimStart().charAt(0) === '§') {
+    const id = stripTags(text);
+    return { kind: 'editorial', id, text: id.replace(/^§\s*/, '').trim(), ts, tag };
+  }
+  const parts = splitLabel(text);
+  const url = safeUrl(stripTags(parts.urlPart));
+  if (!url) return null;
+  const video = vid.videoOf(url);
+  const kind = video ? 'video' : isTw(url) ? 'tweet' : 'article';
+  return { kind, id: url, url, label: parts.label, ts, tag, video };
+}
+
+// Every line with its post and a usable date, oldest first. A line with no
+// date takes the date of the dated post before it; with none before it, 0.
+// Dates in the future count as now. A line the site ignores has post null.
+function read(raw, now) {
+  let lastTs = 0;
+  return lines(raw).map(line => {
+    const post = parse(line);
+    if (!post) return { line, post: null, ts: 0 };
+    let ts = post.ts;
+    if (!isNaN(ts)) { ts = Math.min(ts, now); lastTs = ts; } else ts = lastTs;
+    return { line, post, ts };
+  });
+}
+
+module.exports = { TS_RE, lines, parse, read, bbCode, stripTags, tagOf, safeUrl, splitLabel, isTw, domain, handleOf };

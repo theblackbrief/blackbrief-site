@@ -1,7 +1,7 @@
 // ── BLACK BRIEF: RSS FEED BUILDER ──
-// GitHub runs this by itself (see .github/workflows/rss.yml) right after
-// "housekeeping and share pages" finishes, so it always sees the trimmed
-// posts.txt and the newest X wording in tools/share-cache.json.
+// GitHub runs this by itself (see .github/workflows/update-site.yml) right
+// after housekeeping and the share pages, so it always sees the trimmed
+// posts.txt and the newest wording in tools/share-cache.json.
 // It writes rss.xml at the top of the repo:  theblackbrief.com/rss.xml
 //
 // Each post becomes one item. The item's link is the post's short share link
@@ -11,7 +11,8 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const vid = require('./video'); // VIDEOS (Dec 2026): YouTube, Vimeo and Rumble links
+const P = require('./posts');
+const vid = require('./video');
 
 const ROOT = path.join(__dirname, '..');
 const OUT_FILE = path.join(ROOT, 'rss.xml');
@@ -21,51 +22,7 @@ const NAME = 'the / black brief';
 const TAGLINE = "a newsfeed of things we don't wanna see in a world that isn't supposed to be";
 const MAX_ITEMS = 100; // housekeeping keeps 50 to 100 posts, so this is all of them
 
-// ── the same rules index.html uses to read a posts.txt line ──
-const TS_RE = /(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)(?=\s|$)/;
-function stripTags(l) { return l.replace(/\s+#\w+/g, '').trim(); }
-function tagOf(l) { const m = l.match(/\s#(\w+)/); return m ? m[1].toLowerCase() : ''; }
-function safeUrl(r) {
-  try {
-    const u = new URL(r);
-    if (u.protocol !== 'https:' && u.protocol !== 'http:') return null;
-    return u.href;
-  } catch (e) { return null; }
-}
-function splitLabel(line) {
-  const i = line.indexOf(' | ');
-  if (i === -1) return { urlPart: line, label: '' };
-  return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(/\s+#\w+/g, '').trim() };
-}
-function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }
-function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
-function handleOf(url) {
-  try { const seg = new URL(url).pathname.split('/')[1]; return seg && seg !== 'i' ? '@' + seg : ''; } catch (e) { return ''; }
-}
-
-// MUST stay identical to bbCode() in index.html and tools/build-share.js
-function bbCode(id) {
-  let h = 0x811c9dc5;
-  for (let i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 0x01000193); }
-  return (h >>> 0).toString(36);
-}
-
-function parse(raw) {
-  const m = raw.match(TS_RE);
-  const ts = m ? Date.parse(m[1]) : NaN;
-  const text = m ? raw.replace(TS_RE, ' ').replace(/\s+/g, ' ').trim() : raw;
-  const tag = tagOf(' ' + text);
-  if (text.trimStart().charAt(0) === '§') {
-    const id = text.replace(/\s+#\w+/g, '').trim();
-    return { kind: 'editorial', id, text: id.replace(/^§\s*/, '').trim(), ts, tag };
-  }
-  const parts = splitLabel(text);
-  const url = safeUrl(stripTags(parts.urlPart));
-  if (!url) return null;
-  const video = vid.videoOf(url);
-  const kind = video ? 'video' : isTw(url) ? 'tweet' : 'article';
-  return { kind, id: url, url, label: parts.label, ts, tag, video };
-}
+const { read, bbCode, domain, handleOf } = P;
 
 // ── small helpers ──
 function clip(s, n) { s = String(s).replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s; }
@@ -141,21 +98,10 @@ function itemXml(p) {
 (function main() {
   const now = Date.now();
   const raw = fs.readFileSync(path.join(ROOT, 'posts.txt'), 'utf8');
-  const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(l => l.length > 8); // oldest first
   let cache = {};
   try { cache = JSON.parse(fs.readFileSync(CACHE_FILE, 'utf8')) || {}; } catch (e) {}
 
-  // a line with no date takes the date of the dated post before it in the
-  // file (the same rule housekeeping uses)
-  let lastTs = 0;
-  const rows = [];
-  for (const l of lines) {
-    const p = parse(l);
-    if (!p || !p.id) continue;
-    let ts = p.ts;
-    if (!isNaN(ts)) { ts = Math.min(ts, now); lastTs = ts; } else ts = lastTs;
-    rows.push({ post: p, ts });
-  }
+  const rows = read(raw, now).filter(r => r.post);
   rows.reverse(); // newest first
 
   const seen = {}, items = [];
