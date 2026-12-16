@@ -13,7 +13,9 @@
 const vid = require('./video');
 
 const TS_RE = /(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)(?=\s|$)/;
-const TAGS_RE = /\s+#\w+/g;
+// a label starts at a # with a space before it and runs to the end of the
+// line (or the next " #"), so "#uh oh" is one label; a # inside a link is not
+const TAGS_RE = /\s+#[^\s#].*$/;
 
 // every non-empty line of posts.txt, oldest first
 function lines(raw) {
@@ -21,8 +23,12 @@ function lines(raw) {
 }
 
 function stripTags(l) { return l.replace(TAGS_RE, '').trim(); }
-// the first #tag; a tag has a space before it, so a # inside a link ("...#section") is not one
-function tagOf(l) { const m = String(l).toLowerCase().match(/(?:^|\s)#([a-z0-9]+)/); return m ? m[1] : ''; } // as getTag() in assets/site.js
+// the first tag, lowercased, with anything but letters and digits as spaces
+function tagOf(l) {
+  const m = String(l).match(TAGS_RE);
+  if (!m) return '';
+  return m[0].split(/\s+#/).map(t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()).filter(Boolean)[0] || '';
+} // as tagsOf() in assets/site.js
 function safeUrl(r) {
   try {
     const u = new URL(r);

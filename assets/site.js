@@ -57,10 +57,17 @@ sec.classList.toggle('open');
 syncArchiveBtn();
 });
 
-// a tag is a #word with a space before it; a # inside a link ("...#section") is not
+// TAGS: a label starts at a # with a space before it and runs to the end of
+// the line (or the next " #"), so "#uh oh" is one label. A # inside a link
+// ("...#section") is not a tag. Same rules as tools/posts.js.
+var TAG_ZONE=/\s+#[^\s#].*$/;
+function tagsOf(l){
+var m=String(l).match(TAG_ZONE);
+if(!m)return[];
+return m[0].split(/\s+#/).map(function(t){return t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}).filter(Boolean);
+}
 function getTag(l){
-var tags=[],re=/(?:^|\s)#([a-z0-9]+)/g,m;
-while((m=re.exec(l.toLowerCase())))tags.push(m[1]);
+var tags=tagsOf(l);
 if(tags.indexOf('headline')!==-1)return'headline';
 if(tags.indexOf('urgent')!==-1)return'urgent';
 if(tags.indexOf('sus')!==-1)return'sus';
@@ -103,7 +110,7 @@ return allLines.map(prep).filter(function(p){return p.tag==='headline'||p.tag===
 .map(function(p){return p.tag+p.text;}).join('\n');
 }
 
-function stripTags(l){return l.replace(/\s+#\w+/g,'').trim();}
+function stripTags(l){return l.replace(TAG_ZONE,'').trim();}
 
 function safeUrl(r){
 try{
@@ -840,7 +847,7 @@ var seenBaseline=null,seenReady=false,seenT=0,hiddenAt=0;
 
 function postId(p){
 var line=p.text;
-if(line.trimStart().charAt(0)==='§')return line.replace(/\s+#\w+/g,'').trim();
+if(line.trimStart().charAt(0)==='§')return line.replace(TAG_ZONE,'').trim();
 return safeUrl(stripTags(splitLabel(line).urlPart));
 }
 
@@ -939,7 +946,7 @@ var pipeIdx=line.indexOf(' | ');
 if(pipeIdx===-1)return{urlPart:line,label:''};
 return{
 urlPart:line.substring(0,pipeIdx).trim(),
-label:line.substring(pipeIdx+3).replace(/\s+#\w+/g,'').trim()
+label:line.substring(pipeIdx+3).replace(TAG_ZONE,'').trim()
 };
 }
 
@@ -949,7 +956,7 @@ var hasStamp=borderTagOf(tag)!=='none';
 var isEditorial=line.trimStart().charAt(0)==='§';
 var card;
 if(isEditorial){
-var editId=line.replace(/\s+#\w+/g,'').trim();
+var editId=line.replace(TAG_ZONE,'').trim();
 card=mkEl('div','post-container');
 card.style.animationDelay=delay+'ms';
 card.setAttribute('data-post-id',editId);
@@ -984,7 +991,7 @@ var line=p.text;
 // EDITORIAL HEADLINE: a fresh § line tagged #headline (only when the
 // curator tags it so) takes the top slot as text. It used to show nowhere.
 if(line.trimStart().charAt(0)==='§'){
-var editId=line.replace(/\s+#\w+/g,'').trim();
+var editId=line.replace(TAG_ZONE,'').trim();
 var ehc=mkEl('div','post-container headline-card headline-editorial');
 ehc.style.animationDelay='0ms';
 ehc.setAttribute('data-post-id',editId);
