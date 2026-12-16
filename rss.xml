@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 16 Dec 2026 01:58:36 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:05:12 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Payroll and Financial Systems Offline In Multiple US States After Cyberattack Hits Vendor - The Daily Hodl</title>
+   <link>https://theblackbrief.com/p/u1idiz/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/u1idiz/</guid>
+   <pubDate>Wed, 16 Dec 2026 02:05:12 GMT</pubDate>
+   <category>tech</category>
+   <category>test</category>
+   <description>&lt;p&gt;Payroll and Financial Systems Offline In Multiple US States After Cyberattack Hits Vendor - The Daily Hodl&lt;/p&gt;&lt;p&gt;/tech // #test // &lt;a href=&quot;https://dailyhodl.com/2026/12/15/payroll-and-financial-systems-offline-in-multiple-us-states-after-cyberattack-hits-vendor/&quot;&gt;read on dailyhodl.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/u1idiz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time' | Daily Mail Online</title>
    <link>https://theblackbrief.com/p/gi5mpb/</link>
