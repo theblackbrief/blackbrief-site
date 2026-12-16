@@ -6,15 +6,16 @@
   "world": 19,
   "money": 12,
   "tech": 17,
-  "anomaly": 12
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 66,
+  "words": 67,
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  @megatron_ron: BREAKING: 🇨🇦 Canada urges it’s citizens to keep emergency cash and prepare for potential dig…",
   "/tech (words)  Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security",
   "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
   "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
@@ -38,8 +39,7 @@
   "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
   "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
   "/money (words)  Bond market closest in two years to triggering recession indicator",
-  "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks",
-  "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow"
+  "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks"
  ],
  "accounts_without_a_desk": [
   {
@@ -117,6 +117,13 @@
   },
   {
    "handle": "@marionawfal",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
+   ]
+  },
+  {
+   "handle": "@megatron_ron",
    "posts": 1,
    "filed_by_words": [
     "anomaly"
