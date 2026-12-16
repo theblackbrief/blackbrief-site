@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 6,
   "politics": 10,
-  "world": 18,
+  "world": 19,
   "money": 11,
   "tech": 15,
   "anomaly": 12
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 62,
+  "words": 63,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
   "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
   "unfiled (-)  @thechiefnerd: https://x.com/thechiefnerd/status/2131750912632799622/video/1?a=2KDu5OdbHr-eFrYTGPE&s=12",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
   "/world (account)  @hormuzletter: BREAKING: Ben Gvir declares he will \"paralyze\" all of Israel. Meanwhile, Netanyahu now says \"W…",
   "/anomaly (words)  @polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across th…",
-  "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-  "unfiled (-)  Thought airfare was awful this year? Get ready for the 'Big Squeeze.'"
+  "/money (words)  Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows"
  ],
  "accounts_without_a_desk": [
   {
