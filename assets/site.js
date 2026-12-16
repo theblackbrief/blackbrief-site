@@ -57,13 +57,14 @@ sec.classList.toggle('open');
 syncArchiveBtn();
 });
 
+// a tag is a #word with a space before it; a # inside a link ("...#section") is not
 function getTag(l){
-var low=l.toLowerCase();
-if(low.includes('#headline'))return'headline';
-if(low.includes('#urgent'))return'urgent';
-if(low.includes('#sus'))return'sus';
-var m=low.match(/#([a-z0-9]+)/);
-return m?m[1]:null;
+var tags=[],re=/(?:^|\s)#([a-z0-9]+)/g,m;
+while((m=re.exec(l.toLowerCase())))tags.push(m[1]);
+if(tags.indexOf('headline')!==-1)return'headline';
+if(tags.indexOf('urgent')!==-1)return'urgent';
+if(tags.indexOf('sus')!==-1)return'sus';
+return tags.length?tags[0]:null;
 }
 
 function stampClass(t){
