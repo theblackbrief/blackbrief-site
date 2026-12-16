@@ -21,7 +21,8 @@ function lines(raw) {
 }
 
 function stripTags(l) { return l.replace(TAGS_RE, '').trim(); }
-function tagOf(l) { const m = String(l).toLowerCase().match(/#([a-z0-9]+)/); return m ? m[1] : ''; } // as getTag() in index.html
+// the first #tag; a tag has a space before it, so a # inside a link ("...#section") is not one
+function tagOf(l) { const m = String(l).toLowerCase().match(/(?:^|\s)#([a-z0-9]+)/); return m ? m[1] : ''; } // as getTag() in assets/site.js
 function safeUrl(r) {
   try {
     const u = new URL(r);
