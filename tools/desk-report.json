@@ -5,16 +5,17 @@
   "politics": 10,
   "world": 19,
   "money": 12,
-  "tech": 17,
+  "tech": 18,
   "anomaly": 13
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 67,
+  "words": 68,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
   "/anomaly (words)  @megatron_ron: BREAKING: 🇨🇦 Canada urges it’s citizens to keep emergency cash and prepare for potential dig…",
   "/tech (words)  Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security",
   "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
@@ -38,8 +39,7 @@
   "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
   "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
   "/politics (words)  'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-  "/money (words)  Bond market closest in two years to triggering recession indicator",
-  "/politics (words)  Social Security Administration cuts off some computer connections from states amid cyberattacks"
+  "/money (words)  Bond market closest in two years to triggering recession indicator"
  ],
  "accounts_without_a_desk": [
   {

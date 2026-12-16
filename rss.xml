@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 16 Dec 2026 04:28:22 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 14:22:57 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
+   <link>https://theblackbrief.com/p/1p03utk/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1p03utk/</guid>
+   <pubDate>Wed, 16 Dec 2026 14:22:57 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;Allstate finally admits massive tech outage was caused by AI-driven cyberattacks&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/&quot;&gt;read on techcrunch.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1p03utk/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@Megatron_ron: BREAKING: 🇨🇦 Canada urges it’s citizens to keep emergency cash and prepare for potential digital disruptions due to rising cyberattacks</title>
    <link>https://theblackbrief.com/p/7huv3d/</link>
