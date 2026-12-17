@@ -2,7 +2,7 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 6,
-  "politics": 11,
+  "politics": 12,
   "world": 21,
   "money": 12,
   "tech": 19,
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 72,
+  "words": 73,
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.",
   "/world (words)  Automatic registration for military draft takes effect this week",
   "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
   "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
@@ -38,8 +39,7 @@
   "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.",
   "/money (words)  A housing recession is taking hold hurting both buyers and sellers",
   "/world (words)  Putin says “Satan II” nuclear missile now on duty ahead of G20",
-  "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
-  "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades"
+  "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage"
  ],
  "accounts_without_a_desk": [
   {
@@ -54,10 +54,10 @@
   },
   {
    "handle": "@disclosetv",
-   "posts": 3,
+   "posts": 4,
    "filed_by_words": [
-    "tech",
-    "politics"
+    "politics",
+    "tech"
    ]
   },
   {
