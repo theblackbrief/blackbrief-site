@@ -6,15 +6,16 @@
   "world": 21,
   "money": 13,
   "tech": 19,
-  "anomaly": 14
+  "anomaly": 15
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 75,
+  "words": 76,
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  @rawsalerts: 🚨 #BREAKING: Zoomers are more depressed than ever, with 87% reporting mental health issues & mo…",
   "/anomaly (words)  Nigeria blackout: National grid collapse leaves millions without power",
   "/money (words)  For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a ye…",
   "/politics (words)  @disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.",
@@ -38,8 +39,7 @@
   "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
   "/tech (over_account)  @HormuzLetter: BREAKING: JPMorgan and Microsoft warn of major AI cyberattack targeting US critical infrastruc…",
   "/politics (words)  Aide Claims White House Offered ‘Absolutely Whatever They Want’ to Halt Epstein Bill Ahead of Trump Deadline",
-  "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010.",
-  "/money (words)  A housing recession is taking hold hurting both buyers and sellers"
+  "/money (words)  @Polymarket: BREAKING: U.S. home sales hit their lowest level since 2010."
  ],
  "accounts_without_a_desk": [
   {
@@ -61,18 +61,19 @@
    ]
   },
   {
+   "handle": "@rawsalerts",
+   "posts": 3,
+   "filed_by_words": [
+    "anomaly",
+    "tech",
+    "money"
+   ]
+  },
+  {
    "handle": "@leadingreport",
    "posts": 2,
    "filed_by_words": [
     "anomaly"
-   ]
-  },
-  {
-   "handle": "@rawsalerts",
-   "posts": 2,
-   "filed_by_words": [
-    "tech",
-    "money"
    ]
   },
   {
