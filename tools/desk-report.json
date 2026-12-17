@@ -3,18 +3,20 @@
  "desks": {
   "unfiled": 6,
   "politics": 11,
-  "world": 20,
+  "world": 21,
   "money": 12,
-  "tech": 18,
+  "tech": 19,
   "anomaly": 13
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 70,
+  "words": 72,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Automatic registration for military draft takes effect this week",
+  "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
   "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
   "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…",
   "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…",
@@ -37,9 +39,7 @@
   "/money (words)  A housing recession is taking hold hurting both buyers and sellers",
   "/world (words)  Putin says “Satan II” nuclear missile now on duty ahead of G20",
   "/anomaly (words)  Ecuador declares 90-day national emergency over El Niño-related storm damage",
-  "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades",
-  "/tech (words)  Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
-  "/tech (words)  Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
+  "/world (words)  Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades"
  ],
  "accounts_without_a_desk": [
   {
