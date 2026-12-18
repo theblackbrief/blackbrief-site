@@ -5,16 +5,17 @@
   "politics": 12,
   "world": 21,
   "money": 13,
-  "tech": 19,
+  "tech": 20,
   "anomaly": 15
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 76,
+  "words": 77,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  US grid operators eye cutting power to data centers amid blackout fears—map",
   "unfiled (-)  nocookies?a=A.flavipes",
   "unfiled (-)  US population grows at lowest rate since records began, as more people leave than enter",
   "/anomaly (words)  @rawsalerts: 🚨 #BREAKING: Zoomers are more depressed than ever, with 87% reporting mental health issues & mo…",
@@ -38,8 +39,7 @@
   "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
   "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
   "/politics (words)  ICE offering $3K ‘Christmas bonus’ to illegal migrants who self-deport",
-  "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
-  "/tech (over_account)  @HormuzLetter: BREAKING: JPMorgan and Microsoft warn of major AI cyberattack targeting US critical infrastruc…"
+  "/world (words)  ‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says"
  ],
  "accounts_without_a_desk": [
   {
