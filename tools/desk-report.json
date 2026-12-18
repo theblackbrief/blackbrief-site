@@ -2,16 +2,16 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 12,
+  "politics": 11,
   "world": 21,
   "money": 15,
   "tech": 20,
-  "anomaly": 15
+  "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 79,
+  "words": 77,
   "words_over_account": 1
  },
  "newest": [
@@ -70,13 +70,6 @@
    ]
   },
   {
-   "handle": "@leadingreport",
-   "posts": 2,
-   "filed_by_words": [
-    "anomaly"
-   ]
-  },
-  {
    "handle": "@9to5mac",
    "posts": 1,
    "filed_by_words": [
@@ -126,6 +119,11 @@
    ]
   },
   {
+   "handle": "@leadingreport",
+   "posts": 1,
+   "filed_by_words": []
+  },
+  {
    "handle": "@marionawfal",
    "posts": 1,
    "filed_by_words": [
@@ -141,13 +139,6 @@
   },
   {
    "handle": "@newswire_us",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
-   ]
-  },
-  {
-   "handle": "@nypost",
    "posts": 1,
    "filed_by_words": [
     "politics"
