@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 17 Dec 2026 18:18:12 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 02:25:05 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>news24.com.au</title>
+   <link>https://theblackbrief.com/p/owcwuk/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/owcwuk/</guid>
+   <pubDate>Fri, 18 Dec 2026 02:25:05 GMT</pubDate>
+   <description>&lt;p&gt;news24.com.au&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.news24.com.au/world/europe/russia-loads-nuclearcapable-intercontinental-ballistic-missle-into-silo-as-kremlin-warns-kaliningrad-troops-have-been-deployed/news-story/a9511928ac0317bb55d72eb9d704df81&quot;&gt;read on news24.com.au »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/owcwuk/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>US population grows at lowest rate since records began, as more people leave than enter</title>
    <link>https://theblackbrief.com/p/y27i7z/</link>
