@@ -4,17 +4,18 @@
   "unfiled": 8,
   "politics": 11,
   "world": 21,
-  "money": 15,
+  "money": 16,
   "tech": 20,
   "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 77,
+  "words": 78,
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  @Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 milli…",
   "/money (words)  @Daily_MailUS: BREAKING: America's banks under attack as cyber threats spark 'DEFCON 1' alarms 🚨",
   "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings",
   "/money (words)  Struggling Americans are turning to ‘buy now, pay later’ loans for groceries",
@@ -38,16 +39,15 @@
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
   "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
-  "unfiled (-)  There Is No Good Ending For A.I",
-  "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…"
+  "unfiled (-)  There Is No Good Ending For A.I"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 6,
+   "posts": 7,
    "filed_by_words": [
-    "tech",
     "money",
+    "tech",
     "anomaly",
     "world"
    ]
