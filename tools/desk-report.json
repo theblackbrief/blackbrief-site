@@ -4,17 +4,18 @@
   "unfiled": 8,
   "politics": 12,
   "world": 21,
-  "money": 14,
+  "money": 15,
   "tech": 20,
   "anomaly": 15
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 78,
+  "words": 79,
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  @Daily_MailUS: BREAKING: America's banks under attack as cyber threats spark 'DEFCON 1' alarms 🚨",
   "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings",
   "/money (words)  Struggling Americans are turning to ‘buy now, pay later’ loans for groceries",
   "/tech (words)  US grid operators eye cutting power to data centers amid blackout fears—map",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
   "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
   "unfiled (-)  There Is No Good Ending For A.I",
-  "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…",
-  "/money (words)  US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns"
+  "/tech (words)  @polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early…"
  ],
  "accounts_without_a_desk": [
   {
@@ -95,6 +95,13 @@
    "posts": 1,
    "filed_by_words": [
     "world"
+   ]
+  },
+  {
+   "handle": "@daily_mailus",
+   "posts": 1,
+   "filed_by_words": [
+    "money"
    ]
   },
   {
