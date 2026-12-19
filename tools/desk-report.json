@@ -2,8 +2,8 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 11,
-  "world": 22,
+  "politics": 10,
+  "world": 21,
   "money": 16,
   "tech": 20,
   "anomaly": 15
@@ -11,7 +11,7 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 80,
+  "words": 78,
   "words_over_account": 1
  },
  "newest": [
@@ -54,7 +54,7 @@
   },
   {
    "handle": "@disclosetv",
-   "posts": 4,
+   "posts": 3,
    "filed_by_words": [
     "politics",
     "tech"
@@ -74,13 +74,6 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
-   ]
-  },
-  {
-   "handle": "@afpost",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   },
   {
