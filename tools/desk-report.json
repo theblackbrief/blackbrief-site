@@ -6,15 +6,16 @@
   "world": 21,
   "money": 16,
   "tech": 20,
-  "anomaly": 14
+  "anomaly": 15
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 78,
+  "words": 79,
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…",
   "/money (words)  @Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 milli…",
   "/money (words)  @Daily_MailUS: BREAKING: America's banks under attack as cyber threats spark 'DEFCON 1' alarms 🚨",
   "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings",
@@ -38,8 +39,7 @@
   "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
   "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
-  "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…",
-  "unfiled (-)  There Is No Good Ending For A.I"
+  "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…"
  ],
  "accounts_without_a_desk": [
   {
