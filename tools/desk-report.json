@@ -3,7 +3,7 @@
  "desks": {
   "unfiled": 8,
   "politics": 11,
-  "world": 21,
+  "world": 22,
   "money": 16,
   "tech": 20,
   "anomaly": 15
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 79,
+  "words": 80,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Cuba prepares for war as US military to send hundreds of troops",
   "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…",
   "/money (words)  @Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 milli…",
   "/money (words)  @Daily_MailUS: BREAKING: America's banks under attack as cyber threats spark 'DEFCON 1' alarms 🚨",
@@ -38,8 +39,7 @@
   "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
   "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
   "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
-  "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks",
-  "/tech (words)  @polymarket: BREAKING: Anthropic employee stockpiles food, water, medical supplies, guns, solar panels, & an…"
+  "/anomaly (words)  Missouri governor declares state of emergency after cyberattacks"
  ],
  "accounts_without_a_desk": [
   {
