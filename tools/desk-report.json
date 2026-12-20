@@ -5,16 +5,17 @@
   "politics": 11,
   "world": 23,
   "money": 17,
-  "tech": 21,
+  "tech": 22,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 84,
+  "words": 85,
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI",
   "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
   "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies",
   "/world (words)  Germany mandates reserve training for those up to 65",
@@ -38,8 +39,7 @@
   "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
   "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
   "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…",
-  "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…",
-  "/tech (words)  Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+  "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…"
  ],
  "accounts_without_a_desk": [
   {
