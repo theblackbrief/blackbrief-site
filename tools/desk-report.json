@@ -1,7 +1,7 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 8,
+  "unfiled": 9,
   "politics": 12,
   "world": 23,
   "money": 17,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  ‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity",
   "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…",
   "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI",
   "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
@@ -38,8 +39,7 @@
   "/politics (words)  @disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.",
   "/world (words)  Automatic registration for military draft takes effect this week",
   "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
-  "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
-  "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…"
+  "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four"
  ],
  "accounts_without_a_desk": [
   {
