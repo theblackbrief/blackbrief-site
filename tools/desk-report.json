@@ -2,7 +2,7 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 10,
+  "politics": 11,
   "world": 23,
   "money": 17,
   "tech": 21,
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 83,
+  "words": 84,
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
   "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies",
   "/world (words)  Germany mandates reserve training for those up to 65",
   "/tech (words)  State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack",
@@ -38,8 +39,7 @@
   "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
   "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…",
   "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…",
-  "/tech (words)  Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "/anomaly (words)  @megatron_ron: BREAKING: 🇨🇦 Canada urges it’s citizens to keep emergency cash and prepare for potential dig…"
+  "/tech (words)  Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
  ],
  "accounts_without_a_desk": [
   {
