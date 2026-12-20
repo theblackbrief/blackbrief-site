@@ -2,7 +2,7 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 11,
+  "politics": 12,
   "world": 23,
   "money": 17,
   "tech": 22,
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 85,
+  "words": 86,
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…",
   "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI",
   "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
   "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies",
@@ -38,8 +39,7 @@
   "/world (words)  Automatic registration for military draft takes effect this week",
   "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
   "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four",
-  "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…",
-  "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…"
+  "/politics (words)  @juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe tha…"
  ],
  "accounts_without_a_desk": [
   {
@@ -67,6 +67,13 @@
     "anomaly",
     "tech",
     "money"
+   ]
+  },
+  {
+   "handle": "@leadingreport",
+   "posts": 2,
+   "filed_by_words": [
+    "politics"
    ]
   },
   {
@@ -110,11 +117,6 @@
    "filed_by_words": [
     "politics"
    ]
-  },
-  {
-   "handle": "@leadingreport",
-   "posts": 1,
-   "filed_by_words": []
   },
   {
    "handle": "@marionawfal",

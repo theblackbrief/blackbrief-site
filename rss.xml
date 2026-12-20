@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 20 Dec 2026 20:02:47 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 20:07:57 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Americans’ communications.</title>
+   <link>https://theblackbrief.com/p/miy3jz/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/miy3jz/</guid>
+   <pubDate>Sun, 20 Dec 2026 20:07:57 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;@LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Americans’ communications.&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/LeadingReport/status/2134662427707133956?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/miy3jz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Google engineer second in days to resign with dire warning about the dangers of AI</title>
    <link>https://theblackbrief.com/p/14weh0/</link>
