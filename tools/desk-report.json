@@ -3,18 +3,21 @@
  "desks": {
   "unfiled": 8,
   "politics": 10,
-  "world": 21,
-  "money": 16,
-  "tech": 20,
+  "world": 22,
+  "money": 17,
+  "tech": 21,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 79,
+  "words": 82,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Germany mandates reserve training for those up to 65",
+  "/tech (words)  State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack",
+  "/money (words)  Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex…",
   "/anomaly (words)  Americans urged to prepare emergency supplies now as powerful winter storms threaten six states",
   "/world (words)  Cuba prepares for war as US military to send hundreds of troops",
   "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…",
@@ -36,10 +39,7 @@
   "unfiled (-)  @LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2…",
   "/tech (words)  Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
   "/anomaly (words)  @megatron_ron: BREAKING: 🇨🇦 Canada urges it’s citizens to keep emergency cash and prepare for potential dig…",
-  "/tech (words)  Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security",
-  "/tech (words)  Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
-  "/money (words)  $4.5 trillion wiped in brutal Nvidia bloodbath",
-  "/world (words)  U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba"
+  "/tech (words)  Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security"
  ],
  "accounts_without_a_desk": [
   {
