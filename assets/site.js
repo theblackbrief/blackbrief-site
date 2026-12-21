@@ -262,7 +262,7 @@ var titleCache={};
 // microlink is only asked when there is none. Some sites (CNBC) refuse it.
 // a bot-check page's title ("Verifying Device", "Just a moment...") is never
 // shown; see isJunkTitle in tools/build-share.js, which this mirrors
-var JUNK_WHOLE=/^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
+var JUNK_WHOLE=/^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk|no ?cookies|cookies?|cookie (consent|policy|settings|notice)|privacy (settings|consent|preferences)|consent)$/i;
 var JUNK_START=/^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
 // a web address, file name ("Some-story-slug.html") or bare query ("nocookies?a=x") is not a headline either
 var JUNK_FILE=/^(https?:\/\/\S+|\S+\.(s?html?|php|aspx?|jsp)|\S*[a-z0-9][-_]\S*[-_]\S*[-_]\S*|[^\s?]*\?[^\s=]*=\S*)$/i;

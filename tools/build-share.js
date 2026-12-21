@@ -220,7 +220,7 @@ async function getJson(host, url) {
 // tried instead, then the headline in the address (slugTitle below). A cached title like this is thrown away
 // on the next run so the post is looked up again.
 // whole title (any " | Cloudflare"-style tail is ignored)
-const JUNK_WHOLE = /^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk)$/i;
+const JUNK_WHOLE = /^(verifying device|verifying|just a moment|one moment,? please|please wait|access denied|attention required!?|are you a robot\??|are you a human\??|robot or human\??|security check|bot verification|human verification|captcha|pardon our interruption|request blocked|request rejected|blocked|forbidden|403 forbidden|403|404|404 not found|not found|page not found|error|ddos-guard|cloudflare|the sun|thesun\.co\.uk|no ?cookies|cookies?|cookie (consent|policy|settings|notice)|privacy (settings|consent|preferences)|consent)$/i;
 // start of a title: wording only a bot-check or error page uses
 const JUNK_START = /^(verifying (device|you are human|your browser)|just a moment\.\.\.|checking your browser|checking if the site connection|access to this page has been denied|please verify you are (a )?human|verify you are (a )?human|attention required! \| cloudflare|pardon our interruption)/i;
 // FILE-NAME TITLES: a lookup sometimes hands back a web address
