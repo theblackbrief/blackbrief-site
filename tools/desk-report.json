@@ -1,9 +1,9 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 10,
+  "unfiled": 9,
   "politics": 12,
-  "world": 22,
+  "world": 23,
   "money": 17,
   "tech": 22,
   "anomaly": 17
@@ -11,7 +11,7 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 86,
+  "words": 87,
   "words_over_account": 1
  },
  "newest": [
@@ -38,7 +38,7 @@
   "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings",
   "/money (words)  Struggling Americans are turning to ‘buy now, pay later’ loans for groceries",
   "/tech (words)  US grid operators eye cutting power to data centers amid blackout fears—map",
-  "unfiled (-)  Nocookies | News24",
+  "/world (words)  Russia loads nuclearcapable intercontinental ballistic missle into silo as kremlin warns kaliningrad troops h…",
   "unfiled (-)  US population grows at lowest rate since records began, as more people leave than enter"
  ],
  "accounts_without_a_desk": [

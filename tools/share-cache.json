@@ -187,11 +187,13 @@
   "img": "hh0gqr"
  },
  "owcwuk": {
-  "tries": 2,
+  "tries": 1,
   "done": true,
-  "title": "Nocookies | News24",
+  "title": "Russia loads nuclearcapable intercontinental ballistic missle into silo as kremlin warns kaliningrad troops have been deployed",
   "image": "",
-  "img": "19h252g"
+  "guess": true,
+  "desk": "world",
+  "img": "ytysh"
  },
  "y27i7z": {
   "tries": 1,
