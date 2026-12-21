@@ -622,3 +622,272 @@ html:where(.bb-light),:where(.bb-light) body{background:var(--gray-96)}
 :where(.bb-light) .bb-player-info{background:var(--gray-96)}
 :where(.bb-light) .bb-player-title{color:var(--gray-6)}
 :where(.bb-light) .bb-player-hint{color:var(--gray-40)}
+
+/* ══════════════════════════════════════════════════════════════════════
+   THE LOOK (December 2026 redesign). Everything below sits on top of the
+   rules above and wins over them: each rule starts with html:root, so it
+   always outweighs the older card styles it replaces.
+
+   - the header folds away on scrolling; the ticker stays (site.js: HEADER FOLDS)
+   - posts are rows divided by hairlines, not boxes; headlines left-aligned,
+     never cut off
+   - one top line per post: time · source, then mark, stamp, desk, § share
+   - one accent per post: red for urgent, amber for the curator's tags;
+     a desk shows as a coloured slash
+   - IBM Plex Mono for labels and times; Zilla Slab and Source Serif stay
+
+   How a row is built: site.js keeps every card's own pieces (the code that
+   fills them in still finds them) and adds the time, the stamp and the share
+   button to the card (newRow). Here the card becomes one wrapping line of
+   pieces, its inner boxes "display: contents", and each piece is put in place
+   with "order".
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* ── COLOURS AND TYPE (the redesign's own short list) ── */
+html:root{
+  --n-bg:var(--gray-0);
+  --n-card:#0a0a0a;
+  --n-text:var(--gray-95);
+  --n-head:var(--gray-100);
+  --n-sub:var(--gray-71);
+  --n-muted:var(--gray-55);
+  --n-line:#1f1f1f;
+  --n-line2:#2c2c2c;
+  --n-red:#ff4040;
+  --n-amber:var(--amber);
+  --n-green:var(--green);
+  --font-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+html:root.bb-light{
+  --n-bg:var(--gray-96);
+  --n-card:var(--gray-100);
+  --n-text:var(--gray-7);
+  --n-head:var(--gray-10);
+  --n-sub:var(--gray-36);
+  --n-muted:var(--gray-36);
+  --n-line:#dedede;
+  --n-line2:#cfcfcf;
+  --n-red:var(--red-deep);
+  --n-amber:var(--amber-deep);
+  --n-green:var(--green-deep);
+}
+html:root [data-desk="world"]{--desk:var(--desk-world)}
+html:root [data-desk="politics"]{--desk:var(--desk-politics)}
+html:root [data-desk="money"]{--desk:var(--desk-money)}
+html:root [data-desk="tech"]{--desk:var(--desk-tech)}
+html:root [data-desk="anomaly"]{--desk:var(--desk-anomaly)}
+html:root.bb-light [data-desk="world"]{--desk:var(--desk-world-deep)}
+html:root.bb-light [data-desk="politics"]{--desk:var(--desk-politics-deep)}
+html:root.bb-light [data-desk="money"]{--desk:var(--desk-money-deep)}
+html:root.bb-light [data-desk="tech"]{--desk:var(--desk-tech-deep)}
+html:root.bb-light [data-desk="anomaly"]{--desk:var(--desk-anomaly-deep)}
+
+/* the small type used for every label: mono, capitals, a little spacing */
+html:root .bb-when,html:root .wire-who,html:root .rich-preview-domain,html:root .editorial-sigil,
+html:root .wire-cue,html:root .bb-hl-mark,html:root .post-container .bb-desk-btn,html:root .post-container .bb-share-btn,
+html:root .bb-day,html:root .bb-since,html:root .bb-tap-hint,html:root .headline-sigil,html:root .headline-domain,
+html:root .headline-footer,html:root .headline-cue,html:root .bb-shared-note,html:root .bb-shared-label,html:root .bb-more-today,
+html:root #bb-archive-btn,html:root #bb-display,html:root #bb-filter-bar,html:root #bb-new-pill,html:root .bb-new-tag,
+html:root #bb-drawer-domain,html:root #bb-drawer-newtab,html:root #bb-drawer-close,html:root #bb-drawer-hint,html:root #bb-drawer-more,
+html:root #bb-drawer-nav button,html:root .bb-player-hint,html:root .wire-status,html:root .bb-notice{
+  font-family:var(--font-mono);font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;line-height:1.3
+}
+
+/* ── HEADER: folds to a slim strip once you scroll ── */
+html:root #bb-sticky-shell{border-bottom-color:var(--n-line)}
+html:root #bb-header{position:relative;padding:18px 20px 14px}
+html:root #bb-header p{color:var(--n-sub)}
+html:root .bb-slim-name{position:absolute;left:0;right:0;bottom:0;height:40px;display:flex;align-items:center;justify-content:center;background:var(--n-bg);font-family:var(--font-head);font-weight:700;font-size:22px;line-height:1;color:var(--n-head);text-decoration:none;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s;-webkit-tap-highlight-color:transparent}
+html:root .bb-slim-name span{color:var(--red);margin:0 .22em}
+html:root.bb-folded .bb-slim-name{opacity:1;pointer-events:auto}
+
+/* ── PAGE ── */
+html:root #black-brief-wrapper{padding:16px 18px 48px}
+html:root #bb-headline-slot,html:root #black-brief-feed,html:root #bb-archive-wrap,html:root #bb-filter-bar,
+html:root #bb-shared-slot,html:root #bb-display{max-width:760px}
+html:root #bb-headline-slot{margin-bottom:6px}
+html:root #black-brief-feed,html:root #bb-archive-feed{display:block;gap:0}
+html:root #black-brief-feed>*,html:root #bb-archive-feed>*{order:0!important}
+html:root #bb-archive-feed{opacity:1;padding-top:6px}
+html:root .skeleton{height:92px;border-radius:4px;margin-bottom:14px}
+
+/* ── A ROW ── */
+html:root .post-container:not(.headline-card){display:block!important;position:relative;padding:18px 0;border-bottom:1px solid var(--n-line)}
+html:root .post-container:not(.headline-card)>.rich-preview,
+html:root .post-container:not(.headline-card)>.video-card,
+html:root .post-container:not(.headline-card)>.editorial-card{
+  display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center;justify-content:flex-start!important;column-gap:12px;row-gap:8px;
+  height:auto!important;min-height:0!important;padding:0!important;margin:0;border:0!important;border-radius:0;
+  background:transparent!important;box-shadow:none!important;position:static;overflow:visible;text-align:left;color:var(--n-text)
+}
+html:root .post-container:not(.headline-card)>.editorial-card{cursor:default}
+/* the inner boxes step aside so their pieces join the one line */
+html:root .post-container:not(.headline-card) .rich-preview-top,
+html:root .post-container:not(.headline-card) .editorial-top,
+html:root .post-container:not(.headline-card) .video-card-header,
+html:root .post-container:not(.headline-card) .wire-card>.video-card-footer,
+html:root .post-container:not(.headline-card) .wire-card>.video-card-footer>span{display:contents!important}
+/* bottom lines that only said "external source", "video source", "§ editorial" */
+html:root .post-container:not(.headline-card) .rich-preview-action,
+html:root .post-container:not(.headline-card) .editorial-footer,
+html:root .post-container:not(.headline-card) .screen-card>.video-card-footer,
+html:root .post-container:not(.headline-card) .wire-age{display:none!important}
+
+/* the top line, left to right */
+html:root .bb-when{order:1;flex:none;white-space:nowrap;color:var(--n-muted)}
+html:root .bb-when:empty{display:none}
+html:root .bb-when:not(:empty)::after{content:'\00b7';margin-left:12px}
+html:root .post-container .wire-who,html:root .post-container .rich-preview-domain,html:root .post-container .editorial-sigil{
+  order:2;flex:1 1 0;min-width:3.5em;position:static!important;max-width:none!important;padding:0;margin:0;
+  text-align:left;color:var(--n-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap
+}
+html:root .post-container .editorial-sigil{color:var(--n-amber)}
+html:root .post-container .wire-cue{order:3;flex:none;color:var(--n-muted);margin:0}
+html:root .post-container .wire-cue:empty{display:none}
+html:root .bb-hl-mark{order:4;flex:none;color:var(--n-red)}
+html:root .post-container:not(.headline-card) .stamp{
+  order:5;flex:none;position:static;transform:rotate(6deg);margin:0 2px;padding:2px 7px;
+  font-size:11px;border-width:1.5px;letter-spacing:.14em;background:transparent!important
+}
+html:root .post-container .bb-desk-btn{order:6;flex:none;position:static!important;margin:-12px 0!important;padding:12px 0 12px 4px;color:var(--n-text)}
+html:root .post-container .bb-desk-btn[hidden]{display:none}
+html:root .post-container .bb-desk-slash{color:var(--desk);font-weight:400}
+html:root .post-container .bb-desk{color:inherit;font-weight:400}
+html:root .post-container:not(.headline-card) .bb-share-btn{order:7;flex:none;display:inline-block;width:auto;margin:-12px 0;padding:12px 0 12px 4px;color:var(--n-muted);text-align:right}
+@media(hover:hover){html:root .post-container .bb-share-btn:hover{color:var(--n-text)}}
+html:root .post-container .bb-share-btn.bb-copied{color:var(--n-green)}
+
+/* the headline, under the top line, full width and never cut off */
+html:root .post-container:not(.headline-card) .wire-text,
+html:root .post-container:not(.headline-card) .rich-preview-title,
+html:root .post-container:not(.headline-card) .editorial-text{
+  order:10;flex:1 1 100%;display:block;margin:0;padding:0!important;text-align:left;
+  font-family:var(--font-body);font-weight:600;font-size:19px;line-height:1.32;color:var(--n-text);text-wrap:pretty
+}
+html:root .post-container:not(.headline-card) .wire-text span{display:inline;max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+html:root .post-container .wire-old .wire-text span{opacity:1}
+html:root .post-container:not(.headline-card) .wire-kicker{display:inline;margin:0 8px 0 0;font-family:var(--font-mono);font-size:12px;font-weight:600;letter-spacing:.06em;vertical-align:1px;color:var(--n-red)}
+html:root .post-container:not(.headline-card) .wire-kicker:empty{display:none}
+html:root .post-container:not(.headline-card) .wire-none{font-family:var(--font-mono);font-size:12px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--n-muted)}
+html:root .post-container:not(.headline-card) .editorial-text{font-style:italic;font-weight:400;font-size:23px;line-height:1.3}
+html:root .post-container:not(.headline-card) .tweet-wrap{order:11;flex:1 1 100%;margin:0;min-height:200px}
+/* a video: still on the left, title beside it */
+html:root .post-container:not(.headline-card)>.screen-card::before{content:'';order:8;flex:1 1 100%;height:0}
+html:root .post-container:not(.headline-card) .screen-still{order:9;flex:none;width:118px;border-radius:3px;margin-top:-8px;background:var(--n-line)}
+html:root .post-container:not(.headline-card) .screen-card .wire-text{flex:1 1 0;min-width:0;margin-top:-8px;font-size:18px}
+html:root .post-container:not(.headline-card) .screen-card .wire-kicker{display:block;margin:0 0 4px;font-size:11px;font-weight:400}
+html:root .post-container:not(.headline-card) .screen-play{width:32px;height:32px;margin:-16px 0 0 -16px}
+html:root .post-container:not(.headline-card) .screen-badge{bottom:4px;font-size:10px;padding:3px 5px;letter-spacing:.06em}
+html:root .post-container:not(.headline-card) .screen-len{right:4px}
+html:root .post-container:not(.headline-card) .screen-from{left:4px}
+
+/* one accent per post: the time takes the tag's colour */
+html:root .tag-urgent>.bb-when{color:var(--n-red)}
+html:root .tag-sus>.bb-when,html:root .tag-custom>.bb-when{color:var(--n-amber)}
+html:root .stamp-urgent{color:var(--n-red);border-color:var(--n-red)}
+html:root .stamp-sus,html:root .stamp-custom{color:var(--n-amber);border-color:var(--n-amber)}
+html:root .video-card.tag-urgent .wire-kicker{color:var(--n-red)}
+/* live: under an hour old keeps the green dot */
+html:root .wire-fresh .wire-who::before{width:5px;height:5px;margin:0 7px 1px 0}
+
+/* press and hover: the headline dims a touch */
+@media(hover:hover){
+html:root .post-container:not(.headline-card)>.rich-preview:hover .rich-preview-title,
+html:root .post-container:not(.headline-card)>.video-card:hover .wire-text{opacity:.78}
+}
+html:root .post-container:not(.headline-card)>.rich-preview:active,
+html:root .post-container:not(.headline-card)>.video-card:active{opacity:.7}
+
+/* "new": a small red tab sitting on the line above the post */
+html:root .post-container:not(.headline-card) .bb-new-tag{order:0;flex:none;position:static;font-size:10px;font-weight:600;padding:3px 6px;color:#fff;background:var(--red)}
+
+/* ── THE TOP POST ── */
+html:root .headline-card{display:block;position:relative;padding:22px 20px 20px!important;border:1px solid var(--n-line2)!important;border-radius:6px;background:var(--n-card)!important;box-shadow:none;text-align:left}
+html:root .headline-sigil{position:static;text-align:left;color:var(--n-red);padding:0 84px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root .headline-inner{display:block;max-width:none;padding:12px 0 0;text-align:left}
+html:root .headline-domain{text-align:left;color:var(--n-muted);margin:0 0 8px}
+html:root .headline-title,html:root .headline-card .wire-text,html:root .headline-card .wire-s,html:root .headline-card .wire-m{
+  display:block;padding:0;text-align:left;font-family:var(--font-body);font-weight:600;font-size:23px;line-height:1.25;color:var(--n-text)
+}
+html:root .headline-card .wire-text span{max-height:none;-webkit-mask-image:none;mask-image:none}
+html:root .headline-card .wire-kicker{display:inline;margin:0 8px 0 0;font-family:var(--font-mono);font-size:12px;font-weight:600;letter-spacing:.06em;vertical-align:2px;color:var(--n-red)}
+html:root .headline-card .wire-kicker:empty{display:none}
+html:root .headline-cue{text-align:left;margin-top:14px;color:var(--n-red)}
+html:root .headline-footer{text-align:left;border:0;padding:8px 0 0;margin:0;color:var(--n-muted)}
+html:root .headline-card>.bb-share-btn{position:absolute;top:10px;right:14px;width:auto;margin:0;padding:12px 6px;color:var(--n-muted)}
+html:root .headline-card .screen-card{border:0!important;background:transparent!important}
+html:root .headline-card.bb-shared{border-color:var(--n-green)!important;box-shadow:none}
+html:root .headline-card>.bb-shared-note{position:static;display:block;margin-top:12px;color:var(--n-green)}
+
+/* ── DAY LINES, HINTS, "NEW SINCE YOUR LAST VISIT" ── */
+html:root .bb-day{display:flex;margin:0;padding:28px 0 2px;gap:12px;color:var(--n-muted)}
+html:root .bb-day::before{display:none}
+html:root .bb-day::after{background:var(--n-line2)}
+html:root .bb-day b{color:var(--n-red);font-weight:400}
+html:root .bb-tap-hint{justify-content:flex-start;margin:18px 0 0;color:var(--n-sub)}
+html:root .bb-tap-hint::before,html:root .bb-tap-hint::after{display:none}
+html:root .bb-tap-hint b{color:var(--n-red)}
+html:root .bb-since{display:flex;align-items:center;gap:12px;margin:22px 0 0;color:var(--n-red)}
+html:root .bb-since::after{content:'';flex:1;height:1px;background:var(--n-red);opacity:.5}
+
+/* ── A SHARED LINK: the post first, then "more from today »" ── */
+html:root #bb-shared-slot{width:100%;margin:0 0 18px;padding:14px 18px 6px;border:1px solid var(--n-green);border-radius:6px}
+html:root .bb-shared-label{color:var(--n-green)}
+html:root #bb-shared-slot .post-container{border-bottom:0;padding:12px 0 4px}
+html:root .post-container.bb-shared>.bb-shared-note{position:static;display:block;padding:12px 0 0;color:var(--n-green)}
+html:root .bb-more-today{display:flex;align-items:center;width:100%;min-height:44px;margin-top:4px;padding:0;background:none;border:0;border-top:1px solid var(--n-line);color:var(--n-red);cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+
+/* ── FILTER BAR, PILL, ARCHIVES, DISPLAY SWITCH ── */
+html:root #bb-filter-bar{margin:0 0 6px;padding:13px 14px;text-align:left;color:var(--n-text);background:transparent;border:1px solid var(--n-line2)}
+html:root #bb-filter-bar b{color:var(--n-red);font-weight:400}
+html:root #bb-filter-bar .bb-desk,html:root #bb-filter-bar .bb-desk-slash{font-weight:400}
+html:root #bb-new-pill{font-size:11px;padding:11px 15px}
+html:root #bb-archive-wrap{margin-top:36px;border-top:0;padding-top:0}
+html:root #bb-archive-btn{font-size:12px;letter-spacing:.12em;padding:15px 20px;color:var(--n-text);border:1px solid var(--n-line2);animation:none!important}
+@media(hover:hover){html:root #bb-archive-btn:hover{background:transparent;border-color:var(--n-muted)}}
+html:root #bb-display{margin-top:28px;color:var(--n-muted)}
+html:root #bb-display button{color:var(--n-muted);font-weight:400;padding:12px 6px}
+html:root #bb-display button[aria-pressed="true"]{color:var(--n-text);text-decoration-thickness:1px}
+
+/* ── THE OPEN-POST PANEL ── */
+html:root #bb-drawer{background:var(--n-card);border-top:1px solid var(--n-line2)}
+html:root #bb-drawer-grab{background:var(--n-line2)}
+html:root #bb-drawer-bar{padding:18px 14px 10px;border-bottom-color:var(--n-line)}
+html:root #bb-drawer-domain{font-size:12px;color:var(--n-muted)}
+html:root #bb-drawer-actions{gap:8px}
+html:root #bb-drawer-newtab,html:root #bb-drawer-close{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:12px;letter-spacing:.08em}
+html:root #bb-drawer-newtab{color:var(--n-red);border-color:var(--n-red)}
+html:root #bb-drawer-close{color:var(--n-text);border-color:var(--n-line2)}
+html:root #bb-drawer-brief{text-align:left;padding:14px 16px;border-bottom-color:var(--n-line)}
+html:root #bb-drawer-title{font-size:18px;line-height:1.32;color:var(--n-text)}
+html:root #bb-drawer-hint{margin-top:8px;font-size:10.5px;color:var(--n-muted)}
+html:root #bb-drawer-hint a{color:var(--n-red);font-weight:400}
+html:root #bb-drawer-more{flex-shrink:0;display:block;width:100%;min-height:44px;padding:0 16px;text-align:left;font-size:12px;color:var(--n-text);background:none;border:0;border-bottom:1px solid var(--n-line);cursor:pointer;-webkit-tap-highlight-color:transparent}
+html:root #bb-drawer-more .bb-desk-slash{color:var(--desk)}
+html:root #bb-drawer-more .bb-desk{color:inherit;font-weight:400}
+@media(hover:hover){html:root #bb-drawer-more:hover{background:var(--n-bg)}}
+html:root #bb-drawer-tweet{background:var(--n-card)}
+html:root #bb-drawer-nav{background:var(--n-card);border-top-color:var(--n-line)}
+html:root #bb-drawer-nav button{min-height:44px;font-size:12px;color:var(--n-text);border-color:var(--n-line2)}
+html:root #bb-drawer-nav #bb-drawer-share{color:var(--n-muted);border-color:transparent}
+html:root #bb-drawer-video{background:var(--n-card)}
+html:root .bb-player-info{text-align:left;background:var(--n-card);padding:16px}
+html:root .bb-player-info .wire-kicker{font-family:var(--font-mono);font-size:11px;font-weight:400;letter-spacing:.06em;color:var(--n-red);margin-bottom:8px}
+html:root .bb-player-title{margin:0;font-size:20px;line-height:1.32;color:var(--n-text)}
+html:root .bb-player-hint{margin-top:10px;font-size:10.5px;color:var(--n-muted)}
+html:root .bb-player-hint a{color:var(--n-red);font-weight:400}
+
+/* ── IPAD AND COMPUTERS ── */
+@media(min-width:641px){
+html:root .post-container:not(.headline-card){padding:20px 0}
+html:root .post-container:not(.headline-card) .wire-text,
+html:root .post-container:not(.headline-card) .rich-preview-title{font-size:21px}
+html:root .post-container:not(.headline-card) .editorial-text{font-size:26px}
+html:root .post-container:not(.headline-card) .screen-still{width:176px}
+html:root .post-container:not(.headline-card) .screen-card .wire-text{font-size:20px}
+html:root .headline-card{padding:30px 34px 28px!important}
+html:root .headline-title,html:root .headline-card .wire-text,html:root .headline-card .wire-s,html:root .headline-card .wire-m{font-size:32px}
+html:root .bb-slim-name{font-size:26px}
+}
+html:root .headline-card .headline-cue{color:var(--n-red);display:block;margin-top:14px}
+@media(min-width:641px){html:root .headline-card>.bb-share-btn{top:18px;right:22px}}

@@ -227,7 +227,7 @@ const JUNK_START = /^(verifying (device|you are human|your browser)|just a momen
 // or a page's file name ("Mom-killed-horror-murder-suicide-Orange-County-gym.html",
 // from a different Daily Mail story) instead of a headline. A real headline
 // has spaces, so one long word made of dashes, or ending in .html, is thrown away.
-const JUNK_FILE = /^(https?:\/\/\S+|\S+\.(s?html?|php|aspx?|jsp)|\S*[a-z0-9][-_]\S*[-_]\S*[-_]\S*)$/i;
+const JUNK_FILE = /^(https?:\/\/\S+|\S+\.(s?html?|php|aspx?|jsp)|\S*[a-z0-9][-_]\S*[-_]\S*[-_]\S*|[^\s?]*\?[^\s=]*=\S*)$/i;
 function isJunkTitle(t) {
   const s = String(t || '').replace(/\s+/g, ' ').trim();
   const head = s.split(/\s+[|–—-]\s+/)[0].replace(/[.…!\s]+$/, '');

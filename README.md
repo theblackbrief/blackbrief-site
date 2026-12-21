@@ -28,8 +28,8 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | | |
 |---|---|
 | `index.html` | The page: its words, links and layout |
-| `assets/site.css` | The look. Every colour and typeface is named once at the top |
-| `assets/site.js` | The behaviour: reading posts, cards, ticker, drawer, filters |
+| `assets/site.css` | The look. Every colour and typeface is named once at the top; the December 2026 look (THE LOOK) is the last section and sits on top of the older rules |
+| `assets/site.js` | The behaviour: reading posts, rows, ticker, drawer, filters, the folding header |
 | `posts.txt` | The feed, one post per line |
 | `old-posts.txt` | Posts housekeeping has taken out. Move a line back to restore it |
 | `p/` and `cards/` | A share page and share picture for each post. Built by GitHub, don't edit |
@@ -37,20 +37,6 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | `shortlist/` | The private story-suggestions page. Its data lives in the private `blackbrief-shortlist` repo |
 | `404.html` | Sends an unbuilt share link to the post on the main page |
 | `tools/` | The scripts GitHub runs, below |
-
-## The redesign (preview)
-
-The new look runs beside the current one until it is switched on for everyone.
-
-- `theblackbrief.com/?look=new` turns it on for that device (it is remembered);
-  `?look=old` turns it off again. Nobody else sees it.
-- `assets/new.css` holds the whole look. It loads on top of `site.css` only
-  in the preview, and every rule in it starts with `html.bb-new`.
-- `site.js` reads the same mark (`NEW`) for the few things that behave
-  differently: the folding header, the time on each post, the shared-link
-  landing, the "new since your last visit" line and "more from /desk »".
-- To switch everyone over later: mark every page `bb-new` (the PREVIEW
-  script in `index.html`), then the share pictures and the shortlist page follow.
 
 ## Visit counter
 
