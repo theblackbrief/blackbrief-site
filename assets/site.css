@@ -185,6 +185,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-row .editorial-sigil{color:var(--accent-amber)}
 .bb-row .wire-cue{order:3;flex:none;color:var(--muted)}
 .bb-row .wire-cue:empty{display:none}
+.bb-row .wire-cue.is-video::before{content:'\25B6\FE0E';margin-right:6px;font-size:.85em;color:var(--text)} /* ▶ video: seen even with no still frame */
 .bb-hl-mark{order:4;flex:none;color:var(--accent-red)}
 .bb-row .stamp{order:5;flex:none;z-index:10;margin:0 2px;padding:2px 7px;font-family:var(--font-head);font-size:11px;font-weight:700;line-height:1;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;background:transparent;border:1.5px solid;border-radius:3px;transform:rotate(6deg);transform-origin:top right;cursor:pointer;appearance:none;-webkit-tap-highlight-color:transparent}
 .stamp-urgent{color:var(--accent-red)}

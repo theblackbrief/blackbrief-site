@@ -593,6 +593,7 @@ sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
 cue.textContent=tc.classList.contains('headline-card')?'view '+(m||'post')+' »':m; // a row shows only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
+cue.classList.toggle('is-video',m==='video');
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
 // The top post has none.
 if(tc.classList.contains('headline-card'))return;
