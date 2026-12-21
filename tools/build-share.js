@@ -34,9 +34,6 @@ const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the ne
 // VIDEO_LOOK: raise it after changing what a video lookup finds, so every
 // video is looked up again on the next run.
 const VIDEO_LOOK = 2;
-// MEDIA_LOOK: raise it after changing what an X media lookup finds, so every
-// X post with a video is looked up again on the next run.
-const MEDIA_LOOK = 2;
 
 // ── DESKS ──
 // Every post is filed under ONE subject desk, shown in the ticker as
@@ -346,39 +343,30 @@ async function lookup(post) {
 
 // ── MEDIA MARKS ──
 // Does an X post carry a video or an image? The card on the main site then
-// reads "view video »" or "view image »" instead of "view post »", and a
-// video's still frame and length are kept for its share picture.
+// reads "view video »" or "view image »" instead of "view post »".
 // Two lookups, in this order:
 //   1. X's embed data service. It says exactly what a post holds, but it is
 //      not an official service and X could change or close it at any time.
 //   2. X's official oEmbed service (the one used for the wording above). It
 //      can only say that a post has "some media", not which kind.
-// → { media: 'video' | 'image' | 'media' (kind unknown) | '' (none),
-//     still, dur (a video's still frame and length, when X gave them) },
-//   null if neither service gave an answer, undefined if both were skipped this run.
+// → 'video' | 'image' | 'media' (kind unknown) | '' (none), null if neither
+//   service gave an answer, undefined if both were skipped this run.
 async function mediaOf(post) {
   const sid = (post.url.match(/status\/(\d+)/) || [])[1];
   if (sid) {
     const token = ((Number(sid) / 1e15) * Math.PI).toString(36).replace(/(0+|\.)/g, '');
     const j = await getJson('embed', 'https://cdn.syndication.twimg.com/tweet-result?id=' + sid + '&token=' + token + '&lang=en');
     if (j && !j.gone && j.id_str && (!j.__typename || j.__typename === 'Tweet')) {
-      const details = Array.isArray(j.mediaDetails) ? j.mediaDetails : [];
-      const moving = details.find(d => d && (d.type === 'video' || d.type === 'animated_gif'));
-      if (j.video || moving) {
-        const still = String((j.video && j.video.poster) || (moving && moving.media_url_https) || '');
-        const ms = Number(j.video && j.video.durationMs) || Number(moving && moving.video_info && moving.video_info.duration_millis) || 0;
-        // no still for a post X marks as sensitive: share pictures are seen by anyone
-        const ok = !j.possibly_sensitive && /^https:\/\/pbs\.twimg\.com\//.test(still);
-        return { media: 'video', still: ok ? still : '', dur: Math.round(ms / 1000) };
-      }
-      if (details.some(d => d && d.type === 'photo') || (Array.isArray(j.photos) && j.photos.length)) return { media: 'image' };
-      return { media: '' };
+      const kinds = (Array.isArray(j.mediaDetails) ? j.mediaDetails : []).map(d => d && d.type);
+      if (j.video || kinds.includes('video') || kinds.includes('animated_gif')) return 'video';
+      if (kinds.includes('photo') || (Array.isArray(j.photos) && j.photos.length)) return 'image';
+      return '';
     }
   }
   const o = await getJson('x', oembedUrl(post));
   if (o === undefined || o === null) return o;
-  if (o.gone) return { media: '' }; // deleted or private: nothing to mark
-  return { media: /pic\.twitter\.com\//.test(String(o.html || '')) ? 'media' : '' };
+  if (o.gone) return ''; // deleted or private: nothing to mark
+  return /pic\.twitter\.com\//.test(String(o.html || '')) ? 'media' : '';
 }
 
 function card(post, found) {
@@ -464,7 +452,7 @@ function page(code, post, c) {
     posts.push({ code, post: p });
   }
 
-  let looked = 0, got = 0, marked = 0, stills = 0;
+  let looked = 0, got = 0, marked = 0;
   const next = {};
   for (const { code, post } of posts) {
     let entry = cache[code] || { tries: 0, done: false };
@@ -482,7 +470,7 @@ function page(code, post, c) {
       const f = await lookup(post);
       if (f !== undefined) { // undefined = service skipped this run; try again next time
         looked++;
-        const keep = { media: entry.media, mtries: entry.mtries, mv: entry.mv, still: entry.still, dur: post.kind === 'tweet' ? entry.dur : undefined };
+        const keep = { media: entry.media, mtries: entry.mtries };
         if (f && f.gone) { entry = { tries: entry.tries + 1, done: true }; if (post.kind === 'video') entry.vv = VIDEO_LOOK; }
         else if (f) {
           entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' };
@@ -499,7 +487,8 @@ function page(code, post, c) {
           if (f.title) got++;
         }
         else entry = { tries: entry.tries + 1, done: false };
-        for (const k of Object.keys(keep)) if (keep[k] !== undefined) entry[k] = keep[k];
+        if (keep.media !== undefined) entry.media = keep.media;
+        if (keep.mtries !== undefined) entry.mtries = keep.mtries;
         await new Promise(r => setTimeout(r, 120));
       }
     }
@@ -511,26 +500,10 @@ function page(code, post, c) {
       const t = slugTitle(post.url);
       if (t) { entry.title = t; entry.guess = true; entry.done = true; got++; }
     }
-    // an X post's media: looked up once, and once more for a video found
-    // before its still frame was kept (MEDIA_LOOK)
-    const relook = entry.media === 'video' && entry.mv !== MEDIA_LOOK;
-    if (post.kind === 'tweet' && (entry.media === undefined || relook) && (entry.mtries || 0) < MAX_TRIES) {
+    if (post.kind === 'tweet' && entry.media === undefined && (entry.mtries || 0) < MAX_TRIES) {
       const m = await mediaOf(post);
-      if (m === null || (relook && m && m.media !== 'video')) {
-        // no answer, or a second look that could not see the video again
-        // (X's oEmbed only says "some media"): keep the mark, try again
-        // next run, at most MAX_TRIES runs
-        entry.mtries = (entry.mtries || 0) + 1;
-      } else if (m !== undefined) {
-        if (!relook) marked++;
-        entry.media = m.media;
-        delete entry.mtries; delete entry.still; delete entry.dur; delete entry.mv;
-        if (m.media === 'video') {
-          entry.mv = MEDIA_LOOK;
-          if (m.still) { entry.still = m.still; stills++; }
-          if (m.dur) entry.dur = m.dur;
-        }
-      }
+      if (m === null) entry.mtries = (entry.mtries || 0) + 1;
+      else if (m !== undefined) { entry.media = m; delete entry.mtries; marked++; }
       await new Promise(r => setTimeout(r, 120));
     }
     next[code] = entry;
@@ -606,7 +579,7 @@ function page(code, post, c) {
     newest: recent,
     accounts_without_a_desk: accounts
   }, null, 1) + '\n');
-  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark, ' + stills + ' X video stills found');
+  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark');
   console.log('share pictures: ' + Object.keys(pics).length + ' in use, ' + drawn + ' drawn this run' + (failed ? ', ' + failed + ' failed' : '') + (chrome ? '' : ' (Chrome not found; using the shared image)'));
   console.log('desks: ' + DESKS.map(d => d + ' ' + counts[d]).join(', ') + ', unfiled ' + counts.unfiled);
   for (const h of Object.keys(strikes)) if (strikes[h] >= 4) console.log('note: lookups for "' + h + '" were failing, so the rest were skipped this run');

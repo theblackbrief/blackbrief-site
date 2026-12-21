@@ -218,7 +218,6 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .tweet-wrap>.twitter-tweet{margin-left:auto!important;margin-right:auto!important} /* X lines its post up on the left */
 /* a video: one line under the headline, "▶ watch video · 4 min" */
 .bb-row :is(.bb-watch,.screen-card>.video-card-footer){display:block;order:12;flex:1 1 100%;font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
-.bb-row .screen-card .wire-kicker{display:none}
 
 /* hover and press: the headline dims a touch */
 @media(hover:hover){.bb-row>.rich-preview:hover .rich-preview-title,.bb-row>.video-card:hover .wire-text{opacity:.78}}
@@ -246,7 +245,6 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .headline-card .screen-card>.video-card-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .headline-card .wire-who{flex:1 1 0;min-width:3.5em;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .headline-card .wire-age{display:none}
-.headline-card .screen-card .wire-text{margin-top:12px}
 .headline-card .screen-card>.video-card-footer{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-red)}
 .headline-card .screen-cue{font-weight:700}
 

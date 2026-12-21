@@ -548,8 +548,7 @@ var t=wireText(id),m=wireMedia(id);
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
 var pending=!t&&ts>0&&Date.now()-ts<WIRE_NEW_MS;
 var dk=wireDesk(id);
-var dur=(wire[bbCode(id)]||{}).dur;
-var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk+'|'+dur;
+var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk;
 if(tc.__wire===sig)return;
 tc.__wire=sig;
 var w=t?wireSplit(t):{k:'',t:''};
@@ -565,7 +564,7 @@ var vid=!!t&&m==='video';
 var cue=tc.querySelector('.wire-cue');
 cue.classList.toggle('has-media',!!m);
 if(tc.classList.contains('headline-card')){ // the top post: "view post »", or the watch line
-cue.textContent=vid?watchText(dur):'view '+(m||'post')+' »';
+cue.textContent=vid?watchText():'view '+(m||'post')+' »';
 return;
 }
 cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video gets the watch line
@@ -573,7 +572,7 @@ cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video gets
 var wl=tc.querySelector('.bb-watch');
 if(vid&&!wl){wl=mkEl('div','bb-watch');tc.appendChild(wl);}
 if(!vid&&wl)tc.removeChild(wl);
-if(vid)wl.textContent=watchText(dur);
+if(vid)wl.textContent=watchText();
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
 var db=tc.querySelector('.bb-desk-btn');
 if(db){
