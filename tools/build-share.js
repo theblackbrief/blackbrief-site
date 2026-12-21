@@ -347,7 +347,7 @@ async function lookup(post) {
 // ── MEDIA MARKS ──
 // Does an X post carry a video or an image? The card on the main site then
 // reads "view video »" or "view image »" instead of "view post »", and a
-// video's still frame and length are kept so its row can show them.
+// video's still frame and length are kept for its share picture.
 // Two lookups, in this order:
 //   1. X's embed data service. It says exactly what a post holds, but it is
 //      not an official service and X could change or close it at any time.
@@ -367,7 +367,7 @@ async function mediaOf(post) {
       if (j.video || moving) {
         const still = String((j.video && j.video.poster) || (moving && moving.media_url_https) || '');
         const ms = Number(j.video && j.video.durationMs) || Number(moving && moving.video_info && moving.video_info.duration_millis) || 0;
-        // no still for a post X marks as sensitive: the feed shows it to everyone
+        // no still for a post X marks as sensitive: share pictures are seen by anyone
         const ok = !j.possibly_sensitive && /^https:\/\/pbs\.twimg\.com\//.test(still);
         return { media: 'video', still: ok ? still : '', dur: Math.round(ms / 1000) };
       }

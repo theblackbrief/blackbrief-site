@@ -372,14 +372,14 @@ return ec;
 }
 
 // ── SCREENING CARDS ──
-// A video is drawn as our own card: channel and age on top, the still frame
-// with its length (and start time, if the link has one), a kicker
-// ("long-form // 1 hr 13 min"), the title, and "watch video »". No video
-// player loads until the card is tapped; the video then plays in the drawer.
+// A video link (YouTube, Vimeo, Rumble) is drawn as a row like any other:
+// channel and age on top, the title, then the watch line. No video player
+// loads until the row is tapped; the video then plays in the drawer, where
+// its still frame shows if it can't play here.
 // Title, channel, length and still frame come from tools/share-cache.json
 // (tools/build-share.js looks them up). Until then the card shows what the
 // link itself says.
-var LONG_FORM_S=20*60; // "long-form" from 20 minutes up
+var LONG_FORM_S=20*60; // "long-form" from 20 minutes up (the drawer's label)
 function vidInfo(url){return wire[bbCode(url)]||{};}
 function vidSite(v){return v?v.site:'';}
 function vidStill(v,e){
@@ -387,40 +387,12 @@ if(e.image)return String(e.image);
 if(v&&v.site==='youtube')return'https'+'://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';
 return'';
 }
-var PLAY_SVG='<svg viewBox="0 0 68 68" width="68" height="68" aria-hidden="true"><circle cx="34" cy="34" r="32" fill="rgba(0,0,0,.55)" stroke="#fff" stroke-width="2"/><path d="M28 22 48 34 28 46Z" fill="#fff"/></svg>';
-// THE VIDEO BOX: every video, from any site, gets the same 16:9 box with a
-// play button and its length (and start time, if any). The real still frame
-// fills it when there is one; when there is none, or it fails to load, the
-// box is our own frame instead ("no-pic"): dark, with the source's name.
-function mkStill(start){
-var still=mkEl('div','screen-still no-pic');
-var img=mkEl('img');
-img.alt='';
-img.loading='lazy';
-img.decoding='async';
-img.onerror=function(){still.classList.add('no-pic');};
-still.appendChild(img);
-still.appendChild(mkEl('span','screen-src'));
-var play=mkEl('span','screen-play');
-play.innerHTML=PLAY_SVG;
-still.appendChild(play);
-if(start){
-var from=mkEl('span','screen-badge screen-from');
-from.textContent='from '+vidClock(start);
-still.appendChild(from);
-}
-still.appendChild(mkEl('span','screen-badge screen-len'));
-return still;
-}
-// put a box's picture, source name and length in place
-function fillStill(still,src,dur,from){
-var img=still.querySelector('img');
-if(!src){still.classList.add('no-pic');img.removeAttribute('src');}
-else if(img.getAttribute('src')!==src){still.classList.remove('no-pic');img.src=src;}
-still.querySelector('.screen-src').textContent=from||'';
-var len=still.querySelector('.screen-len');
-len.textContent=dur?vidClock(dur):'';
-len.hidden=!dur;
+// THE WATCH LINE: a video shows no picture in the feed, just one line
+// under its headline, the same for every site: "▶ watch video · 4 min"
+// (and "· from 1:23" when the link starts part-way in).
+function watchText(dur,start){
+var lt=vidLength(dur);
+return'\u25B6\uFE0E watch video'+(lt?' \u00b7 '+lt:'')+(start?' \u00b7 from '+vidClock(start):'');
 }
 function buildScreenCard(url,tag,ts){
 var v=videoOf(url);
@@ -437,12 +409,9 @@ db.type='button';
 db.hidden=true;
 sh.appendChild(db);
 sc.appendChild(sh);
-sc.appendChild(mkStill(v&&v.start));
 sc.appendChild(wireBody());
 var sf=mkEl('div','video-card-footer');
-var cue=mkEl('span','screen-cue');
-cue.textContent='watch video »';
-sf.appendChild(cue);
+sf.appendChild(mkEl('span','screen-cue'));
 sc.appendChild(sf);
 setScreen(sc);
 return sc;
@@ -452,16 +421,13 @@ function setScreen(sc){
 var url=sc.getAttribute('data-video'),v=videoOf(url),e=vidInfo(url);
 var site=vidSite(v)||domain(url);
 var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
-var sig=[t,e.author,e.dur,e.image].join('|');
+var sig=[t,e.author,e.dur].join('|');
 if(sc.__screen===sig)return;
 sc.__screen=sig;
-var who=e.author?String(e.author):site;
-sc.querySelector('.wire-who').textContent=who;
-fillStill(sc.querySelector('.screen-still'),vidStill(v,e),e.dur,who);
-var lt=vidLength(e.dur);
+sc.querySelector('.wire-who').textContent=e.author?String(e.author):site;
+sc.querySelector('.screen-cue').textContent=watchText(e.dur,v&&v.start);
 var body=sc.querySelector('.wire-text');
 body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):'wire-none');
-body.querySelector('.wire-kicker').textContent=(e.dur>=LONG_FORM_S?'long-form':'video')+(lt?' // '+lt:'');
 body.querySelector('span').textContent=t||'video // '+site;
 }
 
@@ -582,14 +548,12 @@ var t=wireText(id),m=wireMedia(id);
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
 var pending=!t&&ts>0&&Date.now()-ts<WIRE_NEW_MS;
 var dk=wireDesk(id);
-var e=wire[bbCode(id)]||{};
-var st=m==='video'&&/^https:\/\/pbs\.twimg\.com\//.test(e.still||'')?String(e.still):'';
-var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk+'|'+st+'|'+e.dur;
+var dur=(wire[bbCode(id)]||{}).dur;
+var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk+'|'+dur;
 if(tc.__wire===sig)return;
 tc.__wire=sig;
 var w=t?wireSplit(t):{k:'',t:''};
 var body=tc.querySelector('.wire-text');
-wireStill(tc,body,!!t&&m==='video',st,e.dur);
 wireEmbed(tc,body,!t&&!pending);
 body.className='wire-text '+(t?(w.t.length<=110?'wire-s':'wire-m'):pending?'wire-none wire-pending':'wire-none');
 body.querySelector('.wire-kicker').textContent=w.k;
@@ -597,13 +561,20 @@ var sp=body.querySelector('span');
 clearEl(sp);
 if(pending)sp.appendChild(mkEl('i','bb-tick-dot'));
 sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
+var vid=!!t&&m==='video';
 var cue=tc.querySelector('.wire-cue');
-cue.textContent=tc.classList.contains('headline-card')?'view '+(m||'post')+' »':m; // a row shows only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
-cue.classList.toggle('is-video',m==='video');
+if(tc.classList.contains('headline-card')){ // the top post: "view post »", or the watch line
+cue.textContent=vid?watchText(dur):'view '+(m||'post')+' »';
+return;
+}
+cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video gets the watch line
+// a video's watch line, under the headline
+var wl=tc.querySelector('.bb-watch');
+if(vid&&!wl){wl=mkEl('div','bb-watch');tc.appendChild(wl);}
+if(!vid&&wl)tc.removeChild(wl);
+if(vid)wl.textContent=watchText(dur);
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
-// The top post has none.
-if(tc.classList.contains('headline-card'))return;
 var db=tc.querySelector('.bb-desk-btn');
 if(db){
 clearEl(db);
@@ -611,17 +582,6 @@ db.hidden=!dk;
 db.setAttribute('data-desk',dk);
 if(dk){deskMark(db,dk);db.setAttribute('aria-label','show the '+dk+' desk');}
 }
-}
-// AN X POST WITH A VIDEO gets the same video box as a video link, with
-// X's still frame when GitHub could get one (none for posts X marks
-// sensitive). Tapping it opens the post in the drawer, where X's player
-// has the video.
-function wireStill(tc,body,on,src,dur){
-var still=tc.querySelector('.screen-still');
-tc.classList.toggle('has-still',on);
-if(!on){if(still)still.parentNode.removeChild(still);return;}
-if(!still){still=mkStill(0);body.parentNode.insertBefore(still,body);}
-fillStill(still,src,dur,twHandle(tc.getAttribute('data-wire-id')));
 }
 // SAFETY NET: show X's own embed in place of the wording (lazily, like before)
 function wireEmbed(tc,body,on){
@@ -984,7 +944,7 @@ return card;
 // ROW: the card's own pieces are kept (the code that updates them
 // still finds them) and three are added to its top line: the time, the stamp
 // (moved in from the corner) and "§ share" (moved up from the bottom line).
-// new.css lays them all out as one line above the headline.
+// site.css lays them all out as one line above the headline.
 function newRow(card,p){
 var c=card.querySelector('.rich-preview,.video-card,.editorial-card');
 if(!c)return;
