@@ -13,7 +13,6 @@ var TS_RE=/(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]
 function xTheme(){return document.documentElement.classList.contains('bb-light')?'light':'dark';}
 var feed=document.getElementById('black-brief-feed');
 var hs=document.getElementById('bb-headline-slot');
-var divider=document.getElementById('bb-feed-divider');
 var aw=document.getElementById('bb-archive-wrap');
 var af=document.getElementById('bb-archive-feed');
 var btn=document.getElementById('bb-archive-btn');
@@ -583,19 +582,15 @@ sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
 cue.textContent=tc.classList.contains('headline-card')?'view '+(m||'post')+' »':m; // a row shows only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
-// DESKS ON CARDS: "/money" at the right of the top line (tap to
-// see the whole desk), and the desk's colour on the "view ... »" line.
-// The top post keeps its red.
+// DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
+// The top post has none.
 if(tc.classList.contains('headline-card'))return;
-cue.className=cue.className.replace(/\s*\b(bb-dc|desk-[a-z]+)\b/g,'');
-if(dk){cue.classList.add('bb-dc');cue.classList.add('desk-'+dk);}
 var db=tc.querySelector('.bb-desk-btn');
 if(db){
 clearEl(db);
 db.hidden=!dk;
 db.setAttribute('data-desk',dk);
 if(dk){deskMark(db,dk);db.setAttribute('aria-label','show the '+dk+' desk');}
-db.parentNode.classList.toggle('has-desk',!!dk);
 }
 }
 // SAFETY NET: show X's own embed in place of the wording (lazily, like before)
@@ -623,45 +618,11 @@ if(tweetObserver)tweetObserver.unobserve(wrap);
 wrap.parentNode.removeChild(wrap);
 }
 }
-// LIVE: under an hour old is "fresh" (green dot, brighter time); over a day
-// old, or with no timestamp, steps back a little
+// LIVE: a post under an hour old is "fresh" and gets the green dot
 function wireAge(tc){
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
 var age=ts?Date.now()-ts:Infinity;
 tc.classList.toggle('wire-fresh',age>=0&&age<3600000);
-tc.classList.toggle('wire-old',age>86400000);
-}
-// a post too long for its card gets a fade at the bottom
-var fadeQueued=false;
-function checkFades(){
-if(fadeQueued)return;
-fadeQueued=true;
-requestAnimationFrame(function(){
-fadeQueued=false;
-var els=document.querySelectorAll('.wire-text');
-for(var i=0;i<els.length;i++){
-var sp=els[i].querySelector('span');
-els[i].classList.toggle('wire-fade',sp.scrollHeight>sp.clientHeight+2);
-}
-// a stamp and a desk label both sit at the top right: move the desk label
-// in from the edge by the stamp's width so the two never overlap
-var st=document.querySelectorAll('.post-container>.stamp');
-for(var j=0;j<st.length;j++){
-var w=st[j].getBoundingClientRect().width;
-var hd=st[j].parentNode.querySelector('.video-card>.video-card-header.has-desk');
-if(hd){if(w>0)hd.style.paddingRight=Math.round(w+6)+'px';continue;}
-var ab=st[j].parentNode.querySelector('.rich-preview.has-desk>.bb-desk-abs');
-if(ab&&w>0)ab.style.right=Math.round(w+4)+'px';
-}
-// an article's domain stops short of its desk label
-var rp=document.querySelectorAll('.rich-preview.has-desk');
-for(var q=0;q<rp.length;q++){
-var dm=rp[q].querySelector('.rich-preview-domain'),bt=rp[q].querySelector('.bb-desk-abs');
-if(!dm||!bt)continue;
-var room=rp[q].clientWidth-20-(parseFloat(bt.style.right)||20)-bt.offsetWidth-14;
-if(room>40)dm.style.maxWidth=Math.round(room)+'px';
-}
-});
 }
 function fillWire(){
 var cs=document.querySelectorAll('.wire-card');
@@ -670,11 +631,9 @@ var vs=document.querySelectorAll('.screen-card');
 for(var j=0;j<vs.length;j++)setScreen(vs[j]);
 var ds=document.querySelectorAll('[data-desk-id]');
 for(var k=0;k<ds.length;k++)setDesk(ds[k]);
-checkFades();
 }
-// DESKS ON ARTICLE AND VIDEO CARDS: the same "/money" at the top
-// right as an X card (domain or "youtube.com" moves to the left), and the
-// desk's colour on "external source" / "video source".
+// DESKS ON ARTICLE AND VIDEO CARDS: the same "/money" on the top line
+// as an X card.
 function setDesk(el){
 var dk=wireDesk(el.getAttribute('data-desk-id'));
 if(el.__bbDesk===dk)return;
@@ -690,7 +649,7 @@ var lab=mkEl('span','wire-who');
 while(host.firstChild)lab.appendChild(host.firstChild);
 host.appendChild(lab);
 }
-db=mkEl('button','bb-desk-btn'+(vid?'':' bb-desk-abs'));
+db=mkEl('button','bb-desk-btn');
 db.type='button';
 host.appendChild(db);
 }
@@ -698,12 +657,6 @@ clearEl(db);
 db.hidden=!dk;
 db.setAttribute('data-desk',dk);
 if(dk){deskMark(db,dk);db.setAttribute('aria-label','show the '+dk+' desk');}
-host.classList.toggle('has-desk',!!dk);
-var ft=el.querySelector('.video-card-footer,.rich-preview-action');
-if(ft){
-ft.className=ft.className.replace(/\s*\b(bb-dc|desk-[a-z]+)\b/g,'');
-if(dk){ft.classList.add('bb-dc');ft.classList.add('desk-'+dk);}
-}
 }
 // SHARE INSIDE THE CARD: "§ share" joins the card's bottom line
 // instead of floating in the gap underneath it.
@@ -715,7 +668,6 @@ var lab=mkEl('span');
 while(f.firstChild)lab.appendChild(f.firstChild);
 f.appendChild(lab);
 f.appendChild(b);
-f.classList.add('bb-foot');
 }
 function buildWireCard(url,tag,ts){
 var borderTag=borderTagOf(tag);
@@ -788,45 +740,11 @@ days[i]=carry;
 }
 var prev=null;
 for(i=0;i<cs.length;i++){
-cs[i].classList.toggle('bb-lead',i===0&&!activeFilter&&cs[i].parentNode===feed);
 var k=dayKey(days[i]);
 if(k!==prev){cs[i].parentNode.insertBefore(dayMarker(days[i]),cs[i]);prev=k;}
 }
 placeTapHint();
-widenVideos(feed);
-widenVideos(af);
 }
-// SCREENING CARDS: on a two-column screen a video runs the full
-// width of the feed. One that would land second in a row trades places on
-// screen with the card after it (when that card is from the same day and
-// isn't a video), so the row before it stays full and the video gets its own.
-// Only the screen order changes (CSS order, two-column screens only), never
-// the page's, so the feed's own bookkeeping is untouched. When there is no card to trade with, the
-// video stays half width and its still grows to fill the card. A card left
-// alone at the end of a day (or of the feed) runs the full width too.
-function widenVideos(box){
-var col=0,kids=Array.prototype.slice.call(box.children),i,c,last=null;
-for(i=0;i<kids.length;i++){kids[i].style.setProperty('--bb-o',i*2);kids[i].classList.remove('bb-wide');}
-var isPost=function(e){return e&&e.classList.contains('post-container');};
-var isVid=function(e){return !!e.querySelector(':scope>.screen-card');};
-// a card left alone at the end of a day runs the full width, so no row has a hole
-var closeRow=function(){if(col===1&&last)last.classList.add('bb-wide');col=0;};
-for(i=0;i<kids.length;i++){
-c=kids[i];
-if(!isPost(c)){closeRow();continue;} // day lines and the hint span the row
-if(c.classList.contains('bb-lead')){col=0;continue;}
-if(!isVid(c)){last=c;col=(col+1)%2;continue;}
-if(col===0){c.classList.add('bb-wide');continue;}
-var n=kids[i+1];
-if(isPost(n)&&!isVid(n)&&!n.classList.contains('bb-lead')){
-n.style.setProperty('--bb-o',i*2-1); // the next card moves up beside the one before
-c.classList.add('bb-wide');
-i++;col=0;
-}else col=0; // stays half width, ends the row
-}
-closeRow();
-}
-
 // ONE-TIME HINT: a reader who has never opened a card sees
 // "tap a card to open the post »" above the first card in the feed. It goes
 // away for good (on that device) the first time they open one.
@@ -1003,7 +921,7 @@ var isEditorial=line.trimStart().charAt(0)==='§';
 var card;
 if(isEditorial){
 var editId=line.replace(TAG_ZONE,'').trim();
-card=mkEl('div','post-container');
+card=mkEl('div','post-container bb-row');
 card.style.animationDelay=delay+'ms';
 card.setAttribute('data-post-id',editId);
 if(hasStamp)card.appendChild(mkStamp(tag));
@@ -1015,7 +933,7 @@ return card;
 var parts=splitLabel(line);
 var url=safeUrl(stripTags(parts.urlPart));
 if(!url)return null;
-card=mkEl('div','post-container');
+card=mkEl('div','post-container bb-row');
 card.style.animationDelay=delay+'ms';
 card.setAttribute('data-post-id',url);
 if(hasStamp)card.appendChild(mkStamp(tag));
@@ -1196,7 +1114,6 @@ clearEl(hs);
 clearEl(feed);
 clearEl(af);
 hs.style.display='none';
-divider.style.display='none';
 aw.style.display='none';
 notice('— no intel found —');
 tickMode='empty';tickerUpdate();
@@ -1222,7 +1139,6 @@ buildHeadline(hp);
 if(hs.firstElementChild)hs.firstElementChild.__bbKey=hKey;
 }
 }
-divider.style.display=hp?'block':'none';
 drawSharedSlot(lines,hp);
 var cut=activeFilter?lines.length:aLimit;
 var live=lines.slice(0,cut),arch=lines.slice(cut);
@@ -1240,7 +1156,6 @@ dressFeed();
 markNew(ids);
 applyPermalink();
 loadTw();
-checkFades();
 tickMode='ok';
 bbUpdateStatus();
 }
@@ -1451,8 +1366,6 @@ setInterval(checkForUpdates,POLL_MS);
 // once a minute pick up the wording and media marks of new posts,
 // and keep the live dots and day markers current
 setInterval(function(){if(!document.hidden)loadWire().then(function(){fillWire();if(allLines.length)dressFeed();});},60000);
-window.addEventListener('resize',checkFades);
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(checkFades);
 document.addEventListener('visibilitychange',function(){
 if(!document.hidden&&Date.now()-lastCheck>60000)checkForUpdates();
 });
@@ -1581,15 +1494,9 @@ var wireCur=null;   // the card whose post is in the drawer
 var wireFirst=null; // the card that was tapped to open it
 var wireSeq=0;      // goes up each time the drawer's post changes
 
-// in the order the reader sees them (a video can trade places on screen, see widenVideos)
+// in the order the reader sees them
 function wireList(){
-var l=Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));
-var ord=function(c){var p=c.closest('.post-container');return p?+getComputedStyle(p).order||0:0;};
-return l.map(function(c,i){return[c,i];}).sort(function(a,b){
-var pa=a[0].closest('.post-container'),pb=b[0].closest('.post-container');
-if(pa&&pb&&pa.parentNode===pb.parentNode)return ord(a[0])-ord(b[0])||a[1]-b[1];
-return a[1]-b[1];
-}).map(function(x){return x[0];});
+return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));
 }
 function wireKey(c){return c.getAttribute('data-tweet')||c.getAttribute('data-video');}
 // where the current card sits in the feed (cards can be rebuilt while the drawer is open)
