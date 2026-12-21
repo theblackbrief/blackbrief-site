@@ -75,6 +75,15 @@ function content(post, entry, handle, domain) {
     t = noEmoji(t.replace(pre, ''));
     const w = kickSplit(t);
     if (!w.t) return null;
+    if (entry.media === 'video' && entry.still) {
+      // an X post with a video is drawn like a video, with X's still frame
+      const len = lengthText(entry.dur);
+      return {
+        top: handle, desk, stamp, text: w.t,
+        kicker: w.k || 'video' + (len ? ' · ' + len : ''),
+        video: true, clock: entry.dur ? clock(entry.dur) : '', still: String(entry.still), still2: ''
+      };
+    }
     return { top: handle, desk, stamp, kicker: w.k, text: w.t };
   }
   if (post.kind === 'article') {
