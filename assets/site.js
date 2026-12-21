@@ -1,8 +1,6 @@
 (function(){
 'use strict';
-// PREVIEW: the redesign is on when <head> marked the page bb-new (?look=new)
-var NEW=document.documentElement.classList.contains('bb-new');
-var LIMIT=24,MLIMIT=12,isMob=window.innerWidth<=640,aLimit=isMob&&!NEW?MLIMIT:LIMIT; // rows are short, so the redesign shows 24 on phones too
+var aLimit=24; // posts shown before "archives" (rows are short, so phones show 24 too)
 var POLL_MS=180000; // how often to check for new posts while the page is visible
 var GH='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/posts.txt';
 var TW='https'+'://platform.twitter.com/widgets.js';
@@ -493,7 +491,7 @@ els[i].textContent=els[i].getAttribute('data-bb-label')+(a?' // '+a:'');
 var ws=document.querySelectorAll('[data-bb-when]');
 for(var j=0;j<ws.length;j++)ws[j].textContent=whenText(Number(ws[j].getAttribute('data-bb-when')));
 }
-// REDESIGN TIMES: a post from today shows its age ("37m ago"), an older one
+// TIMES: a post from today shows its age ("37m ago"), an older one
 // the time it was posted ("4:31 pm"), in the reader's own time zone
 function whenText(ts){
 if(!ts||isNaN(ts))return'';
@@ -583,7 +581,7 @@ clearEl(sp);
 if(pending)sp.appendChild(mkEl('i','bb-tick-dot'));
 sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
-cue.textContent=NEW&&!tc.classList.contains('headline-card')?m:'view '+(m||'post')+' »'; // the redesign's rows show only "video" / "image" 
+cue.textContent=tc.classList.contains('headline-card')?'view '+(m||'post')+' »':m; // a row shows only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
 // DESKS ON CARDS: "/money" at the right of the top line (tap to
 // see the whole desk), and the desk's colour on the "view ... »" line.
@@ -942,13 +940,13 @@ for(var k=0;k<cs.length;k++){
 if(fresh[cs[k].getAttribute('data-post-id')]===true){
 var t=mkEl('span','bb-new-tag');
 t.textContent='new';
-// the redesign puts "new" at the start of the post's top line
-var row=NEW&&!cs[k].classList.contains('headline-card')?cs[k].querySelector('.rich-preview,.video-card,.editorial-card'):null;
+// "new" goes at the start of the post's top line
+var row=!cs[k].classList.contains('headline-card')?cs[k].querySelector('.rich-preview,.video-card,.editorial-card'):null;
 if(row)row.insertBefore(t,row.firstChild);else cs[k].appendChild(t);
 }
 }
-// REDESIGN: a line where the last visit left off, under the newest posts
-if(!NEW||activeFilter)return;
+// a line where the last visit left off, under the newest posts
+if(activeFilter)return;
 var seen=null;
 for(var q=0;q<feed.children.length&&!seen;q++){
 var el=feed.children[q];
@@ -1011,7 +1009,7 @@ card.setAttribute('data-post-id',editId);
 if(hasStamp)card.appendChild(mkStamp(tag));
 card.appendChild(buildEditorialCard(line,tag));
 footShare(card,editId);
-if(NEW)newRow(card,p);
+newRow(card,p);
 return card;
 }
 var parts=splitLabel(line);
@@ -1032,10 +1030,10 @@ card.appendChild(buildRichCard(url,tag,parts.label));
 var dc=card.querySelector('.rich-preview,.video-card:not(.wire-card)');
 if(dc){dc.setAttribute('data-desk-id',url);setDesk(dc);}
 footShare(card,url);
-if(NEW)newRow(card,p);
+newRow(card,p);
 return card;
 }
-// REDESIGN ROW: the card's own pieces are kept (the code that updates them
+// ROW: the card's own pieces are kept (the code that updates them
 // still finds them) and three are added to its top line: the time, the stamp
 // (moved in from the corner) and "§ share" (moved up from the bottom line).
 // new.css lays them all out as one line above the headline.
@@ -1225,7 +1223,7 @@ if(hs.firstElementChild)hs.firstElementChild.__bbKey=hKey;
 }
 }
 divider.style.display=hp?'block':'none';
-if(NEW)drawSharedSlot(lines,hp);
+drawSharedSlot(lines,hp);
 var cut=activeFilter?lines.length:aLimit;
 var live=lines.slice(0,cut),arch=lines.slice(cut);
 syncCards(feed,live,55);
@@ -1247,7 +1245,7 @@ tickMode='ok';
 bbUpdateStatus();
 }
 
-// ── REDESIGN: A SHARED LINK OPENS ON ITS POST ──
+// ── A SHARED LINK OPENS ON ITS POST ──
 // Someone who arrives through a shared link sees that post first, at the top,
 // with "more from today »" under it leading into the feed. The post also
 // stays in its place in the feed. It goes away with the green (see
@@ -1321,7 +1319,7 @@ sec.classList.add('open');
 syncArchiveBtn();
 }
 // the post is shown, not opened: the reader taps the card to open it
-if(NEW&&plTarget.closest('#bb-shared-slot'))return; // already at the top
+if(plTarget.closest('#bb-shared-slot'))return; // already at the top
 setTimeout(function(){
 centerBelowHeader(plTarget);
 setTimeout(function(){
@@ -1503,10 +1501,10 @@ drawerHintLink.rel='noopener noreferrer';
 drawerHintLink.textContent='open in new tab »';
 drawerHint.appendChild(drawerHintLink);
 drawerBrief.appendChild(drawerHint);
-// REDESIGN: "more from /money »" under the bar, so one story leads to the
+// "more from /money »" under the bar, so one story leads to the
 // next. It closes the panel and shows that whole desk.
-var drawerMore=null,drawerMoreDesk='';
-if(NEW){
+var drawerMore,drawerMoreDesk='';
+{
 drawerMore=mkEl('button');
 drawerMore.type='button';
 drawerMore.id='bb-drawer-more';
@@ -2202,11 +2200,11 @@ tickResize=setTimeout(tickerUpdate,200);
 
 tickerUpdate();
 
-// ── REDESIGN: THE HEADER FOLDS AWAY ──
+// ── THE HEADER FOLDS AWAY ──
 // The pinned area is pulled up by the header's height (less a slim strip),
 // so on scrolling the big title slides off and only the ticker stays, with
 // the name in small type on the strip. Nothing below moves when it folds.
-if(NEW){
+{
 var hdr=document.getElementById('bb-header');
 var slim=mkEl('a','bb-slim-name');
 slim.href='/';
@@ -2227,7 +2225,6 @@ window.addEventListener('scroll',fold,{passive:true});
 window.addEventListener('resize',fit);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 fit();
-bbCount('look-new');
 }
 // how far down readers get (once each per visit): 25, 50, 75, 100%
 var depthSent={};
