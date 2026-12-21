@@ -488,18 +488,18 @@ setInterval(refreshAges,60000);
 // The wording and the media mark come from tools/share-cache.json, which
 // tools/build-share.js keeps up to date each time posts.txt changes.
 // A post added in the last minute or two is not in it yet: it shows
-// "new transmission" for up to 10 minutes. A post whose wording never arrives
-// (the lookup failed, or X no longer has it) shows X's own embed instead, as
-// the site did before these cards.
-var wire={};
-var WIRE_NEW_MS=10*60*1000;
+// "new transmission" until GitHub has looked it up (up to an hour). X's own
+// embed is only the backup for when something really went wrong: the lookup
+// failed, X no longer has the post, or the file itself could not be read.
+var wire={},wireOk=false;
+var WIRE_WAIT_MS=60*60*1000;
 function wireJson(u){
 return fetch(u+'?t='+Date.now(),{cache:'no-store'})
 .then(function(r){return r.ok?r.json():null;})
 .catch(function(){return null;});
 }
 function loadWire(){
-return wireJson('/tools/share-cache.json').then(function(j){if(j)wire=j;});
+return wireJson('/tools/share-cache.json').then(function(j){if(j){wire=j;wireOk=true;}});
 }
 function wireText(id){
 var e=wire[bbCode(id)];
@@ -546,7 +546,7 @@ function setWire(tc){
 var id=tc.getAttribute('data-wire-id');
 var t=wireText(id),m=wireMedia(id);
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
-var pending=!t&&ts>0&&Date.now()-ts<WIRE_NEW_MS;
+var pending=!t&&wireOk&&!wire[bbCode(id)]&&ts>0&&Date.now()-ts<WIRE_WAIT_MS; // not looked up yet
 var dk=wireDesk(id);
 var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk;
 if(tc.__wire===sig)return;
