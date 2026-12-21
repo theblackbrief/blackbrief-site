@@ -388,6 +388,34 @@ if(v&&v.site==='youtube')return'https'+'://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg
 return'';
 }
 var PLAY_SVG='<svg viewBox="0 0 68 68" width="68" height="68" aria-hidden="true"><circle cx="34" cy="34" r="32" fill="rgba(0,0,0,.55)" stroke="#fff" stroke-width="2"/><path d="M28 22 48 34 28 46Z" fill="#fff"/></svg>';
+// the still frame: picture, play button, length (and start time, if any)
+function mkStill(start){
+var still=mkEl('div','screen-still');
+var img=mkEl('img');
+img.alt='';
+img.loading='lazy';
+img.decoding='async';
+img.onerror=function(){img.style.display='none';};
+still.appendChild(img);
+var play=mkEl('span','screen-play');
+play.innerHTML=PLAY_SVG;
+still.appendChild(play);
+if(start){
+var from=mkEl('span','screen-badge screen-from');
+from.textContent='from '+vidClock(start);
+still.appendChild(from);
+}
+still.appendChild(mkEl('span','screen-badge screen-len'));
+return still;
+}
+// put a still frame's picture and length in place
+function fillStill(still,src,dur){
+var img=still.querySelector('img');
+if(src&&img.getAttribute('src')!==src){img.style.display='';img.src=src;}
+var len=still.querySelector('.screen-len');
+len.textContent=dur?vidClock(dur):'';
+len.hidden=!dur;
+}
 function buildScreenCard(url,tag,ts){
 var v=videoOf(url);
 var borderTag=borderTagOf(tag);
@@ -403,23 +431,7 @@ db.type='button';
 db.hidden=true;
 sh.appendChild(db);
 sc.appendChild(sh);
-var still=mkEl('div','screen-still');
-var img=mkEl('img');
-img.alt='';
-img.loading='lazy';
-img.decoding='async';
-img.onerror=function(){img.style.display='none';};
-still.appendChild(img);
-var play=mkEl('span','screen-play');
-play.innerHTML=PLAY_SVG;
-still.appendChild(play);
-if(v&&v.start){
-var from=mkEl('span','screen-badge screen-from');
-from.textContent='from '+vidClock(v.start);
-still.appendChild(from);
-}
-still.appendChild(mkEl('span','screen-badge screen-len'));
-sc.appendChild(still);
+sc.appendChild(mkStill(v&&v.start));
 sc.appendChild(wireBody());
 var sf=mkEl('div','video-card-footer');
 var cue=mkEl('span','screen-cue');
@@ -438,11 +450,7 @@ var sig=[t,e.author,e.dur,e.image].join('|');
 if(sc.__screen===sig)return;
 sc.__screen=sig;
 sc.querySelector('.wire-who').textContent=e.author?String(e.author):site;
-var img=sc.querySelector('.screen-still img'),src=vidStill(v,e);
-if(src&&img.getAttribute('src')!==src){img.style.display='';img.src=src;}
-var len=sc.querySelector('.screen-len');
-len.textContent=e.dur?vidClock(e.dur):'';
-len.hidden=!e.dur;
+fillStill(sc.querySelector('.screen-still'),vidStill(v,e),e.dur);
 var lt=vidLength(e.dur);
 var body=sc.querySelector('.wire-text');
 body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):'wire-none');
@@ -567,11 +575,14 @@ var t=wireText(id),m=wireMedia(id);
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
 var pending=!t&&ts>0&&Date.now()-ts<WIRE_NEW_MS;
 var dk=wireDesk(id);
-var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk;
+var e=wire[bbCode(id)]||{};
+var st=m==='video'&&/^https:\/\/pbs\.twimg\.com\//.test(e.still||'')?String(e.still):'';
+var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk+'|'+st+'|'+e.dur;
 if(tc.__wire===sig)return;
 tc.__wire=sig;
 var w=t?wireSplit(t):{k:'',t:''};
 var body=tc.querySelector('.wire-text');
+wireStill(tc,body,t?st:'',e.dur);
 wireEmbed(tc,body,!t&&!pending);
 body.className='wire-text '+(t?(w.t.length<=110?'wire-s':'wire-m'):pending?'wire-none wire-pending':'wire-none');
 body.querySelector('.wire-kicker').textContent=w.k;
@@ -582,6 +593,7 @@ sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
 cue.textContent=tc.classList.contains('headline-card')?'view '+(m||'post')+' »':m; // a row shows only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
+cue.classList.toggle('is-video',m==='video');
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
 // The top post has none.
 if(tc.classList.contains('headline-card'))return;
@@ -592,6 +604,15 @@ db.hidden=!dk;
 db.setAttribute('data-desk',dk);
 if(dk){deskMark(db,dk);db.setAttribute('aria-label','show the '+dk+' desk');}
 }
+}
+// AN X POST WITH A VIDEO shows its still frame, the same as a video link.
+// Tapping it opens the post in the drawer, where X's player has the video.
+function wireStill(tc,body,src,dur){
+var still=tc.querySelector('.screen-still');
+tc.classList.toggle('has-still',!!src);
+if(!src){if(still)still.parentNode.removeChild(still);return;}
+if(!still){still=mkStill(0);body.parentNode.insertBefore(still,body);}
+fillStill(still,src,dur);
 }
 // SAFETY NET: show X's own embed in place of the wording (lazily, like before)
 function wireEmbed(tc,body,on){
