@@ -845,6 +845,7 @@ for(var j=0;j<cut;j++)if(ids[j])fresh[ids[j]]=true;
 var cs=document.querySelectorAll('.post-container[data-post-id]');
 for(var k=0;k<cs.length;k++){
 if(fresh[cs[k].getAttribute('data-post-id')]===true){
+arrive(cs[k]);
 var t=mkEl('span','bb-new-tag');
 t.textContent='new';
 // "new" goes at the start of the post's top line
@@ -865,6 +866,16 @@ var at=prevEl&&prevEl.classList.contains('bb-day')?prevEl:seen;
 var ln=mkEl('div','bb-since');
 ln.textContent='\u2191 new since your last visit';
 feed.insertBefore(ln,at);
+}
+
+// ARRIVAL: a post new to this visitor moves once, then rests. Its stamp
+// lands; a top post gets a red line traced around it (site.css; nothing
+// moves for visitors who turn motion off). Kept on the card, so a redraw
+// doesn't play it again.
+function arrive(c){
+if(c.classList.contains('bb-arrive'))return;
+c.classList.add('bb-arrive');
+if(c.classList.contains('headline-card'))c.insertAdjacentHTML('beforeend','<svg class="bb-zap" aria-hidden="true"><rect pathLength="100"/></svg>');
 }
 
 // Lazy tweet loading via IntersectionObserver.
