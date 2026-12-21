@@ -175,7 +175,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* the inner boxes step aside so their pieces join the one line */
 .bb-row :is(.rich-preview-top,.editorial-top,.video-card-header,.wire-card>.video-card-footer,.wire-card>.video-card-footer>span){display:contents}
 /* bottom lines that only said "external source", "video source", "§ editorial" */
-.bb-row :is(.rich-preview-action,.editorial-footer,.screen-card>.video-card-footer,.wire-age){display:none}
+.bb-row :is(.rich-preview-action,.editorial-footer,.wire-age){display:none}
 
 /* the top line, left to right */
 .bb-when{order:1;flex:none;color:var(--muted);white-space:nowrap}
@@ -185,7 +185,6 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-row .editorial-sigil{color:var(--accent-amber)}
 .bb-row .wire-cue{order:3;flex:none;color:var(--muted)}
 .bb-row .wire-cue:empty{display:none}
-.bb-row .wire-cue.is-video::before{content:'\25B6\FE0E';margin-right:6px;font-size:.85em;color:var(--text)} /* ▶ video: seen even with no still frame */
 .bb-hl-mark{order:4;flex:none;color:var(--accent-red)}
 .bb-row .stamp{order:5;flex:none;z-index:10;margin:0 2px;padding:2px 7px;font-family:var(--font-head);font-size:11px;font-weight:700;line-height:1;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;background:transparent;border:1.5px solid;border-radius:3px;transform:rotate(6deg);transform-origin:top right;cursor:pointer;appearance:none;-webkit-tap-highlight-color:transparent}
 .stamp-urgent{color:var(--accent-red)}
@@ -217,29 +216,8 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* X's own post, when a post's wording is missing */
 .bb-row .tweet-wrap{order:11;flex:1 1 100%;min-height:200px;display:flex;flex-direction:column;overflow:hidden}
 .tweet-wrap>.twitter-tweet{margin-left:auto!important;margin-right:auto!important} /* X lines its post up on the left */
-/* a video, or an X post with one: the still frame under the top line,
-   the headline under the still */
-.screen-still{position:relative;aspect-ratio:16/9;overflow:hidden}
-.screen-still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72;transition:opacity .2s}
-@media(hover:hover){:is(.screen-card,.has-still):hover .screen-still img{opacity:.9}}
-.screen-play{position:absolute;left:50%;top:50%;pointer-events:none}
-.screen-play svg{display:block;width:100%;height:100%}
-.screen-badge{position:absolute;font-weight:700;line-height:1;text-transform:uppercase;color:#ffffff;border-radius:3px}
-.screen-len{background:rgba(0,0,0,.82)}
-.screen-from{background:var(--red)}
-/* no still frame (or it failed): our own frame, dark, with the source's name */
-.screen-src{display:none}
-.post-container .screen-still.no-pic{background:radial-gradient(120% 90% at 30% 20%,#1c1c1c,#090909);box-shadow:inset 0 0 0 1px #262626}
-.no-pic img{display:none}
-.no-pic .screen-src{display:block;position:absolute;left:12px;top:11px;right:12px;overflow:hidden;font-family:var(--font-mono);font-size:11px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c;white-space:nowrap;text-overflow:ellipsis}
-.headline-card .no-pic .screen-src{left:16px;top:15px;font-size:12px}
-.bb-row>:is(.screen-card,.has-still)::before{content:'';order:8;flex:1 1 100%} /* the still starts a new line */
-.bb-row .screen-still{order:9;flex:1 1 100%;max-width:520px;margin:-4px 0 2px;background:var(--line);border-radius:4px}
-.bb-row .screen-card .wire-kicker{display:block;margin:0 0 5px;font-size:11px;font-weight:400}
-.bb-row .screen-play{width:52px;height:52px;margin:-26px 0 0 -26px}
-.bb-row .screen-badge{bottom:8px;padding:4px 6px;font-size:11px;letter-spacing:.06em}
-.bb-row .screen-len{right:8px}
-.bb-row .screen-from{left:8px}
+/* a video: one line under the headline, "▶ watch video · 4 min" */
+.bb-row :is(.bb-watch,.screen-card>.video-card-footer){display:block;order:12;flex:1 1 100%;font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
 
 /* hover and press: the headline dims a touch */
 @media(hover:hover){.bb-row>.rich-preview:hover .rich-preview-title,.bb-row>.video-card:hover .wire-text{opacity:.78}}
@@ -262,18 +240,11 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .headline-cue.has-media{font-weight:700} /* "view video »" */
 .headline-footer{padding:8px 0 0;color:var(--muted)}
 .headline-card .wire-kicker{display:inline}
-/* a video as the top post: its source, the still, the title, "watch video »" */
+/* a video as the top post: its source, the title, the watch line */
 .headline-card .screen-card{display:flex;flex-direction:column;overflow:hidden}
 .headline-card .screen-card>.video-card-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .headline-card .wire-who{flex:1 1 0;min-width:3.5em;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .headline-card .wire-age{display:none}
-.headline-card .screen-still{background:#000000}
-.headline-card.has-still .screen-still{margin-bottom:14px} /* an X post with a video */
-.headline-card .screen-play{width:68px;height:68px;margin:-34px 0 0 -34px}
-.headline-card .screen-badge{bottom:10px;padding:5px 8px;font-size:12px;letter-spacing:.14em}
-.headline-card .screen-len{right:10px}
-.headline-card .screen-from{left:10px}
-.headline-card .screen-card .wire-text{margin-top:12px}
 .headline-card .screen-card>.video-card-footer{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-red)}
 .headline-card .screen-cue{font-weight:700}
 
