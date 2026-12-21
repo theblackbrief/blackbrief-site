@@ -191,7 +191,8 @@
   "image": "",
   "media": "video",
   "desk": "anomaly",
-  "img": "1d4zq1m"
+  "img": "1d4zq1m",
+  "mtries": 1
  },
  "5ameo3": {
   "tries": 1,
@@ -249,7 +250,8 @@
   "image": "",
   "media": "video",
   "desk": "politics",
-  "img": "fjzw2z"
+  "img": "fjzw2z",
+  "mtries": 1
  },
  "1olvir2": {
   "tries": 1,
@@ -480,7 +482,8 @@
   "image": "",
   "media": "video",
   "desk": "world",
-  "img": "12e1xiy"
+  "img": "12e1xiy",
+  "mtries": 1
  },
  "1w36zw6": {
   "tries": 1,
@@ -569,7 +572,8 @@
   "image": "",
   "media": "video",
   "desk": "world",
-  "img": "bf73wh"
+  "img": "bf73wh",
+  "mtries": 1
  },
  "1bl3h6r": {
   "tries": 1,
@@ -578,7 +582,8 @@
   "image": "",
   "media": "video",
   "desk": "politics",
-  "img": "mhlyy"
+  "img": "mhlyy",
+  "mtries": 1
  },
  "1meh024": {
   "tries": 1,
@@ -587,7 +592,8 @@
   "image": "",
   "media": "video",
   "desk": "anomaly",
-  "img": "1wnojmx"
+  "img": "1wnojmx",
+  "mtries": 1
  },
  "1fpkx82": {
   "tries": 1,
