@@ -209,7 +209,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 
 /* the headline */
 .bb-row :is(.wire-text,.rich-preview-title,.editorial-text){order:10;flex:1 1 100%;font-family:var(--font-body);font-weight:600;font-size:19px;line-height:1.32;text-wrap:pretty}
-/* the even rhythm: a long headline stops at 5 lines on a phone (3 on a computer)
+/* the even rhythm: a long headline stops at 5 lines on a phone (4 on a computer)
    with "…"; a tap opens the whole post. Editorials can't be opened, so they never stop. */
 .bb-row :is(.wire-text,.rich-preview-title){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
 .bb-row .rich-preview-title{transition:opacity .4s ease}
@@ -377,7 +377,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* ── IPAD AND COMPUTERS ── */
 @media(min-width:641px){
 .bb-row{padding:20px 0}
-.bb-row :is(.wire-text,.rich-preview-title){font-size:21px;-webkit-line-clamp:3}
+.bb-row :is(.wire-text,.rich-preview-title){font-size:21px;-webkit-line-clamp:4}
 .bb-row .editorial-text{font-size:26px}
 .headline-card{padding:30px 34px 28px}
 .headline-card>.bb-share-btn{top:18px;right:22px}
