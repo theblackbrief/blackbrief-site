@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 9,
   "politics": 12,
-  "world": 22,
-  "money": 19,
+  "world": 23,
+  "money": 18,
   "tech": 21,
   "anomaly": 17
  },
  "filed_by": {
   "you": 0,
-  "account": 3,
-  "words": 87,
+  "account": 2,
+  "words": 88,
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
   "/money (words)  Trump extended a diesel tax break. Did it actually lower prices?",
   "/money (words)  Social Security may become insolvent sooner, researchers warn",
   "/tech (words)  Kansas declares disaster in response to AI-powered cyberattack",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…",
   "/money (words)  @Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 milli…",
   "/money (words)  @Daily_MailUS: BREAKING: America's banks under attack as cyber threats spark 'DEFCON 1' alarms 🚨",
-  "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings",
-  "/money (words)  Struggling Americans are turning to ‘buy now, pay later’ loans for groceries"
+  "unfiled (-)  Map shows countries with stockpiling advice as more nations issue warnings"
  ],
  "accounts_without_a_desk": [
   {
