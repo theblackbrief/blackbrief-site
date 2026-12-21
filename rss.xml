@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 21 Dec 2026 22:57:47 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 23:12:13 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: JUST IN: U.S. Senator &amp; former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9/11” within the next 18 months.</title>
+   <link>https://theblackbrief.com/p/1523min/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1523min/</guid>
+   <pubDate>Mon, 21 Dec 2026 23:12:13 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;@Polymarket: JUST IN: U.S. Senator &amp;amp; former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9/11” within the next 18 months.&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/Polymarket/status/2135141261191315899?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1523min/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue</title>
    <link>https://theblackbrief.com/p/4sukpc/</link>
@@ -821,14 +829,6 @@
    <pubDate>Tue, 08 Dec 2026 16:41:27 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;Justice Department Plane Takes Mystery Trip to Russia for Second Time in 3 Days: Report&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.yahoo.com/news/politics/articles/justice-department-plane-takes-mystery-124417767.html&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cr3ms8/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Total bankruptcy filings in United States jump 8% year over year in November</title>
-   <link>https://theblackbrief.com/p/11skv3p/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/11skv3p/</guid>
-   <pubDate>Tue, 08 Dec 2026 16:39:43 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;Total bankruptcy filings in United States jump 8% year over year in November&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.baltimoresun.com/2026/12/08/total-bankruptcy-filings-in-united-states-jump-8-year-over-year-in-november/&quot;&gt;read on baltimoresun.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/11skv3p/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

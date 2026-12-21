@@ -1,4 +1,13 @@
 {
+ "1523min": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: JUST IN: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9/11” within the next 18 months.",
+  "image": "",
+  "media": "",
+  "desk": "politics",
+  "img": "11v9h9h"
+ },
  "4sukpc": {
   "tries": 1,
   "done": true,
@@ -812,13 +821,5 @@
   "image": "",
   "desk": "anomaly",
   "img": "op5pl8"
- },
- "11skv3p": {
-  "tries": 1,
-  "done": true,
-  "title": "Total bankruptcy filings in United States jump 8% year over year in November",
-  "image": "",
-  "desk": "money",
-  "img": "1uibij7"
  }
 }
