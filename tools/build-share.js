@@ -29,7 +29,7 @@ const vid = require('./video');
 const CARDS = path.join(ROOT, 'cards');
 // CARD_LOOK: raise it after changing the share picture's design, so every
 // picture is redrawn on the next run.
-const CARD_LOOK = 2;
+const CARD_LOOK = 3;
 const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the next run
 // VIDEO_LOOK: raise it after changing what a video lookup finds, so every
 // video is looked up again on the next run.
