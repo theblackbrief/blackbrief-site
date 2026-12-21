@@ -1,4 +1,13 @@
 {
+ "l6b2fk": {
+  "tries": 1,
+  "done": true,
+  "title": "@remarks: JUST IN: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some schools to shut down.",
+  "image": "",
+  "media": "media",
+  "desk": "anomaly",
+  "img": "1cnco2u"
+ },
  "1vsh8u8": {
   "tries": 1,
   "done": true,
@@ -811,14 +820,5 @@
   "image": "",
   "desk": "world",
   "img": "1ae8cf0"
- },
- "mtphz8": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: BREAKING: U.S. State Department hit by major cyberattack, forcing the shutdown of its global payment system. — NBC",
-  "image": "",
-  "media": "",
-  "desk": "world",
-  "img": "112ublx"
  }
 }

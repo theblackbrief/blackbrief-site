@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 9,
   "politics": 12,
-  "world": 23,
+  "world": 22,
   "money": 17,
   "tech": 22,
-  "anomaly": 17
+  "anomaly": 18
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  @remarks: JUST IN: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some…",
   "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
   "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI",
   "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro",
@@ -38,13 +39,12 @@
   "unfiled (-)  Nocookies | News24",
   "unfiled (-)  US population grows at lowest rate since records began, as more people leave than enter",
   "/anomaly (words)  @rawsalerts: 🚨 #BREAKING: Zoomers are more depressed than ever, with 87% reporting mental health issues & mo…",
-  "/anomaly (words)  Nigeria blackout: National grid collapse leaves millions without power",
-  "/money (words)  For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a ye…"
+  "/anomaly (words)  Nigeria blackout: National grid collapse leaves millions without power"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 7,
+   "posts": 6,
    "filed_by_words": [
     "money",
     "tech",
@@ -137,6 +137,13 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
+   ]
+  },
+  {
+   "handle": "@remarks",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
    ]
   },
   {
