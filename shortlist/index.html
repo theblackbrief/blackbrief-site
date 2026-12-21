@@ -5,48 +5,58 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="robots" content="noindex,nofollow"/>
 <meta name="theme-color" content="#000000"/>
-<title>shortlist // the black brief</title>
+<title>shortlist · the black brief</title>
 <!-- SHORTLIST (Dec 2026): stories already posted are hidden (see POSTED STORIES below). Ryan's private list of story suggestions, written
      every 3 hours into the private repo blackbrief-shortlist (see PRIVATE PICKS). Not linked
      from the site and hidden from search engines. Nothing here posts by
      itself: "post" hands the link to Ryan's own Shortcut (tbb/post). -->
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet"/>
 <style>
-:root{--bg:#000;--card:#0d0d0d;--line:#222;--text:#e8e8e8;--dim:#8a8a8a;--red:#cc2222;--amber:#ffaa00;--green:#44dd77;
---world:#d8f05a;--politics:#a58cff;--money:#79d4e6;--tech:#4fa8ff;--anomaly:#ff7ae0}
-@media (prefers-color-scheme: light){:root{--bg:#f5f5f5;--card:#fff;--line:#ddd;--text:#111;--dim:#666;--amber:#c46a00;--green:#228844;
+/* the site's look (assets/site.css): black page, hairlines, mono labels, one accent */
+:root{--bg:#000;--line:#1f1f1f;--text:#f2f2f2;--sub:#b4b4b4;--muted:#8c8c8c;--red:#ff4040;--brand:#cc2222;--amber:#ffaa00;
+--world:#d8f05a;--politics:#a58cff;--money:#79d4e6;--tech:#4fa8ff;--anomaly:#ff7ae0;
+--serif:'Source Serif 4',Georgia,serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:light){:root{--bg:#f5f5f5;--line:#dedede;--text:#121212;--sub:#5c5c5c;--muted:#5c5c5c;--red:#cc1111;--amber:#c46a00;
 --world:#6a7000;--politics:#5a2dff;--money:#00728f;--tech:#0058c8;--anomaly:#b8149a}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:'Source Serif 4',serif;-webkit-text-size-adjust:100%}
-header{padding:18px 16px 6px;max-width:680px;margin:0 auto}
-h1{font-family:'Zilla Slab',serif;font-weight:700;font-size:22px;margin:0;letter-spacing:.5px}
-h1 span{color:var(--red)}
-.sub{color:var(--dim);font-size:13px;margin-top:4px}
-main{max-width:680px;margin:0 auto;padding:0 12px 40px}
-h2{font-family:'Zilla Slab',serif;font-size:14px;font-weight:600;color:var(--dim);text-transform:lowercase;margin:22px 4px 8px;letter-spacing:.5px}
-.card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--dk,var(--line));border-radius:6px;padding:12px 12px 10px;margin:0 0 10px}
-.card.done{opacity:.38}
-.top{display:flex;justify-content:space-between;gap:8px;font-family:'Zilla Slab',serif;font-size:13px;color:var(--dim)}
-.desk{color:var(--dk);font-weight:600}
-.title{font-size:17px;line-height:1.35;margin:6px 0 6px;font-weight:600}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);-webkit-text-size-adjust:100%}
+header,main{max-width:680px;margin:0 auto;padding:0 18px}
+header{padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+h1{margin:0;font:700 24px/1 'Zilla Slab',serif}
+h1 b{color:var(--brand);margin:0 .22em}
+/* every label: mono, capitals, a little spacing */
+.label,h2,.sub,.top,.btns a,.empty,.keymsg,.keyform button{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;line-height:1.4}
+h1 .label{margin-left:12px;color:var(--muted);vertical-align:middle}
+.sub{color:var(--muted);margin-top:10px}
+main{padding-bottom:48px}
+h2{margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--muted)}
+.row{padding:16px 0;border-bottom:1px solid var(--line);transition:opacity .2s}
+.row.done{opacity:.38}
+.top{display:flex;align-items:center;gap:10px;color:var(--muted);white-space:nowrap}
+.top .who{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.top .tag{color:var(--amber)}
+.top .tag.red{color:var(--red)}
+.top .desk{color:var(--text)}
+.top .desk b{font-weight:400;color:var(--dk,var(--muted))}
+.title{margin:8px 0 0;font-size:18px;line-height:1.3;font-weight:600}
 .title a{color:inherit;text-decoration:none}
-.why{font-size:13px;color:var(--dim);font-style:italic}
-.tag{color:var(--amber);font-family:'Zilla Slab',serif;font-size:13px;margin-left:6px;font-style:normal}
-.tag.red{color:var(--red)}
-.btns{display:flex;gap:8px;margin-top:10px}
-.btns a{flex:1;text-align:center;font-family:'Zilla Slab',serif;font-size:14px;padding:9px 0;border:1px solid var(--line);border-radius:5px;color:var(--text);text-decoration:none}
-.btns a.post{border-color:var(--red);color:var(--red);font-weight:700}
-.empty{color:var(--dim);padding:30px 6px;text-align:center}
-.keyform{padding:30px 6px;text-align:center}
-.keymsg{color:var(--dim);font-size:14px;margin-bottom:14px}
-.keyform input{width:100%;max-width:340px;font:16px 'Source Serif 4',serif;padding:10px;border:1px solid var(--line);border-radius:5px;background:var(--card);color:var(--text)}
-.keyform button{display:block;margin:12px auto 0;font:600 15px 'Zilla Slab',serif;padding:9px 28px;border:1px solid var(--red);border-radius:5px;background:none;color:var(--red)}
+.why{margin-top:6px;font-size:14px;line-height:1.4;font-style:italic;color:var(--sub)}
+.btns{display:flex;gap:22px;margin:4px 0 -10px}
+.btns a{padding:10px 0;color:var(--muted);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.btns a.post{color:var(--red);font-weight:600}
+@media(hover:hover){.btns a:hover{color:var(--text)}.btns a.post:hover{color:var(--red);text-decoration:underline}}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+.keyform{padding:40px 0;text-align:center}
+.keymsg{color:var(--muted);margin-bottom:16px}
+.keyform input{width:100%;max-width:340px;font:16px var(--mono);padding:10px 12px;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--text)}
+.keyform input:focus{outline:none;border-color:var(--muted)}
+.keyform button{display:block;margin:14px auto 0;padding:10px 28px;border:1px solid var(--red);border-radius:0;background:none;color:var(--red);font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
 <header>
-<h1>the / black brief <span>§</span> shortlist</h1>
+<h1>the<b>/</b>black brief<span class="label">shortlist</span></h1>
 <div class="sub" id="sub">loading…</div>
 </header>
 <main id="list"></main>
@@ -64,14 +74,14 @@ return day+', '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}
 function xSearch(t){var w=String(t).replace(/^odds swing: /i,'').replace(/[^\w\s'-]/g,' ').split(/\s+/).filter(function(x){return x.length>3;});
 w.sort(function(a,b){return b.length-a.length;});return 'https://x.com/search?f=live&q='+encodeURIComponent(w.slice(0,4).join(' '));}
 function card(it){
-var key=it.link,cls='card'+(done[key]?' done':'');
-var tag=it.tag?'<span class="tag'+(it.tag==='urgent'||it.tag==='headline'?' red':'')+'">#'+esc(it.tag)+'</span>':'';
+var key=it.link,cls='row'+(done[key]?' done':'');
+var tag=it.tag?'<span class="tag'+(it.tag==='urgent'||it.tag==='headline'?' red':'')+'">'+esc(it.tag)+'</span>':'';
 var post='shortcuts://run-shortcut?name='+encodeURIComponent(SHORTCUT)+'&input=text&text='+encodeURIComponent(it.link);
 return '<div class="'+cls+'" style="--dk:var(--'+esc(it.desk)+')" data-k="'+esc(key)+'">'+
-'<div class="top"><span>'+esc(it.source)+(it.time?' // '+ago(it.time):'')+'</span><span class="desk">/'+esc(it.desk)+'</span></div>'+
+'<div class="top"><span class="who">'+esc(it.source)+(it.time?' · '+ago(it.time):'')+'</span>'+tag+'<span class="desk"><b>/</b>'+esc(it.desk)+'</span></div>'+
 '<div class="title"><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></div>'+
-'<div class="why">'+esc(it.why)+tag+'</div>'+
-'<div class="btns"><a class="post" href="'+esc(post)+'">post</a><a href="'+esc(it.link)+'" target="_blank" rel="noopener">read</a><a href="'+esc(xSearch(it.title))+'" target="_blank" rel="noopener">find on X</a></div></div>';}
+'<div class="why">'+esc(it.why)+'</div>'+
+'<div class="btns"><a class="post" href="'+esc(post)+'">post »</a><a href="'+esc(it.link)+'" target="_blank" rel="noopener">read</a><a href="'+esc(xSearch(it.title))+'" target="_blank" rel="noopener">find on X</a></div></div>';}
 // POSTED STORIES (Dec 8, 2026): a story that is already in posts.txt or
 // old-posts.txt is hidden on every device. The list is checked again when the
 // page comes back into view (after the Shortcut) and every minute.
@@ -91,12 +101,12 @@ var html='',shown=0,used=0;
 runs.forEach(function(r){
 var cards='';
 r.items.forEach(function(it){if(posted[same(it.link)]){used++;return;}shown++;cards+=card(it);});
-if(cards)html+='<h2>'+esc(when(r.at))+' // from '+r.looked_at+' stories</h2>'+cards;
+if(cards)html+='<h2>'+esc(when(r.at))+' · from '+r.looked_at+' stories</h2>'+cards;
 });
 if(!runs.length)html='<div class="empty">no picks yet. the first run fills this page.</div>';
 else if(!shown)html='<div class="empty">all caught up. new picks arrive every 3 hours, 6 am to 9 pm.</div>';
 document.getElementById('list').innerHTML=html;
-document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+' // '+shown+' waiting'+(used?', '+used+' already posted':'')+'. tap post to send a story through your Shortcut.':'';
+document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+' · '+shown+' waiting'+(used?' · '+used+' already posted':''):'';
 }
 // PRIVATE PICKS (Dec 13, 2026): the picks live in the private repo
 // theblackbrief/blackbrief-shortlist (data.json). This page reads them with a
@@ -139,7 +149,7 @@ function refresh(){if(document.hidden||!runs.length)return;loadPosted().then(dra
 document.addEventListener('visibilitychange',refresh);
 setInterval(refresh,60000);
 // tapping "post" dims that story right away; it disappears once it is in posts.txt
-document.addEventListener('click',function(e){var a=e.target.closest('.btns a.post');if(!a)return;var c=a.closest('.card');done[c.getAttribute('data-k')]=Date.now();
+document.addEventListener('click',function(e){var a=e.target.closest('.btns a.post');if(!a)return;var c=a.closest('.row');done[c.getAttribute('data-k')]=Date.now();
 var cut=Date.now()-14*864e5;for(var k in done)if(done[k]<cut)delete done[k];save();c.classList.add('done');});
 })();
 </script>
