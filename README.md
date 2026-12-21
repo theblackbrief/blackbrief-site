@@ -41,8 +41,8 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 ## Visit counter
 
 `index.html` has a GoatCounter counter (cookie-free, no IP addresses, totals
-only). It stays off until a GoatCounter code is put in `CODE` at the bottom of
-`index.html`. `site.js` then sends a few anonymous taps (`bbCount`): opens,
+only). The dashboard is theblackbrief.goatcounter.com (`CODE` at the bottom
+of `index.html`). `site.js` also sends a few anonymous taps (`bbCount`): opens,
 shares, archives, filters, returning visitors, how far people scroll.
 
 ## What GitHub does by itself
