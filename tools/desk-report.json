@@ -6,15 +6,16 @@
   "world": 23,
   "money": 17,
   "tech": 22,
-  "anomaly": 16
+  "anomaly": 17
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 86,
+  "words": 87,
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  @TheInsiderPaper: JUST IN - WHO is investigating the source of three infections in China with a deadly corona…",
   "unfiled (-)  ‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity",
   "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…",
   "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI",
@@ -38,8 +39,7 @@
   "/money (words)  For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a ye…",
   "/politics (words)  @disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.",
   "/world (words)  Automatic registration for military draft takes effect this week",
-  "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave",
-  "/world (words)  Outrage after Israeli strike on UN facility in Syria kills four"
+  "/tech (words)  US Justice Department Breached as Part of AI-Powered Hacking Wave"
  ],
  "accounts_without_a_desk": [
   {
@@ -137,6 +137,13 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
+   ]
+  },
+  {
+   "handle": "@theinsiderpaper",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
    ]
   }
  ]
