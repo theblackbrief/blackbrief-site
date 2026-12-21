@@ -227,6 +227,12 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .screen-badge{position:absolute;font-weight:700;line-height:1;text-transform:uppercase;color:#ffffff;border-radius:3px}
 .screen-len{background:rgba(0,0,0,.82)}
 .screen-from{background:var(--red)}
+/* no still frame (or it failed): our own frame, dark, with the source's name */
+.screen-src{display:none}
+.post-container .screen-still.no-pic{background:radial-gradient(120% 90% at 30% 20%,#1c1c1c,#090909);box-shadow:inset 0 0 0 1px #262626}
+.no-pic img{display:none}
+.no-pic .screen-src{display:block;position:absolute;left:12px;top:11px;right:12px;overflow:hidden;font-family:var(--font-mono);font-size:11px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:#8c8c8c;white-space:nowrap;text-overflow:ellipsis}
+.headline-card .no-pic .screen-src{left:16px;top:15px;font-size:12px}
 .bb-row>:is(.screen-card,.has-still)::before{content:'';order:8;flex:1 1 100%} /* the still starts a new line */
 .bb-row .screen-still{order:9;flex:1 1 100%;max-width:520px;margin:-4px 0 2px;background:var(--line);border-radius:4px}
 .bb-row .screen-card .wire-kicker{display:block;margin:0 0 5px;font-size:11px;font-weight:400}

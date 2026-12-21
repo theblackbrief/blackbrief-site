@@ -388,15 +388,19 @@ if(v&&v.site==='youtube')return'https'+'://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg
 return'';
 }
 var PLAY_SVG='<svg viewBox="0 0 68 68" width="68" height="68" aria-hidden="true"><circle cx="34" cy="34" r="32" fill="rgba(0,0,0,.55)" stroke="#fff" stroke-width="2"/><path d="M28 22 48 34 28 46Z" fill="#fff"/></svg>';
-// the still frame: picture, play button, length (and start time, if any)
+// THE VIDEO BOX: every video, from any site, gets the same 16:9 box with a
+// play button and its length (and start time, if any). The real still frame
+// fills it when there is one; when there is none, or it fails to load, the
+// box is our own frame instead ("no-pic"): dark, with the source's name.
 function mkStill(start){
-var still=mkEl('div','screen-still');
+var still=mkEl('div','screen-still no-pic');
 var img=mkEl('img');
 img.alt='';
 img.loading='lazy';
 img.decoding='async';
-img.onerror=function(){img.style.display='none';};
+img.onerror=function(){still.classList.add('no-pic');};
 still.appendChild(img);
+still.appendChild(mkEl('span','screen-src'));
 var play=mkEl('span','screen-play');
 play.innerHTML=PLAY_SVG;
 still.appendChild(play);
@@ -408,10 +412,12 @@ still.appendChild(from);
 still.appendChild(mkEl('span','screen-badge screen-len'));
 return still;
 }
-// put a still frame's picture and length in place
-function fillStill(still,src,dur){
+// put a box's picture, source name and length in place
+function fillStill(still,src,dur,from){
 var img=still.querySelector('img');
-if(src&&img.getAttribute('src')!==src){img.style.display='';img.src=src;}
+if(!src){still.classList.add('no-pic');img.removeAttribute('src');}
+else if(img.getAttribute('src')!==src){still.classList.remove('no-pic');img.src=src;}
+still.querySelector('.screen-src').textContent=from||'';
 var len=still.querySelector('.screen-len');
 len.textContent=dur?vidClock(dur):'';
 len.hidden=!dur;
@@ -449,8 +455,9 @@ var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
 var sig=[t,e.author,e.dur,e.image].join('|');
 if(sc.__screen===sig)return;
 sc.__screen=sig;
-sc.querySelector('.wire-who').textContent=e.author?String(e.author):site;
-fillStill(sc.querySelector('.screen-still'),vidStill(v,e),e.dur);
+var who=e.author?String(e.author):site;
+sc.querySelector('.wire-who').textContent=who;
+fillStill(sc.querySelector('.screen-still'),vidStill(v,e),e.dur,who);
 var lt=vidLength(e.dur);
 var body=sc.querySelector('.wire-text');
 body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):'wire-none');
@@ -582,7 +589,7 @@ if(tc.__wire===sig)return;
 tc.__wire=sig;
 var w=t?wireSplit(t):{k:'',t:''};
 var body=tc.querySelector('.wire-text');
-wireStill(tc,body,t?st:'',e.dur);
+wireStill(tc,body,!!t&&m==='video',st,e.dur);
 wireEmbed(tc,body,!t&&!pending);
 body.className='wire-text '+(t?(w.t.length<=110?'wire-s':'wire-m'):pending?'wire-none wire-pending':'wire-none');
 body.querySelector('.wire-kicker').textContent=w.k;
@@ -605,14 +612,16 @@ db.setAttribute('data-desk',dk);
 if(dk){deskMark(db,dk);db.setAttribute('aria-label','show the '+dk+' desk');}
 }
 }
-// AN X POST WITH A VIDEO shows its still frame, the same as a video link.
-// Tapping it opens the post in the drawer, where X's player has the video.
-function wireStill(tc,body,src,dur){
+// AN X POST WITH A VIDEO gets the same video box as a video link, with
+// X's still frame when GitHub could get one (none for posts X marks
+// sensitive). Tapping it opens the post in the drawer, where X's player
+// has the video.
+function wireStill(tc,body,on,src,dur){
 var still=tc.querySelector('.screen-still');
-tc.classList.toggle('has-still',!!src);
-if(!src){if(still)still.parentNode.removeChild(still);return;}
+tc.classList.toggle('has-still',on);
+if(!on){if(still)still.parentNode.removeChild(still);return;}
 if(!still){still=mkStill(0);body.parentNode.insertBefore(still,body);}
-fillStill(still,src,dur);
+fillStill(still,src,dur,twHandle(tc.getAttribute('data-wire-id')));
 }
 // SAFETY NET: show X's own embed in place of the wording (lazily, like before)
 function wireEmbed(tc,body,on){
