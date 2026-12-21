@@ -1,4 +1,12 @@
 {
+ "1nj3qp4": {
+  "tries": 1,
+  "done": true,
+  "title": "Kansas declares disaster in response to AI-powered cyberattack",
+  "image": "",
+  "desk": "tech",
+  "img": "kkzz3s"
+ },
  "16r3m5w": {
   "tries": 1,
   "done": true,
@@ -814,13 +822,5 @@
   "image": "",
   "desk": "tech",
   "img": "bp7lef"
- },
- "cj1t38": {
-  "tries": 1,
-  "done": true,
-  "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-  "image": "",
-  "desk": "world",
-  "img": "14ubuee"
  }
 }

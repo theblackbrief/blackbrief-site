@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 21 Dec 2026 20:29:08 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:21:45 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Kansas declares disaster in response to AI-powered cyberattack</title>
+   <link>https://theblackbrief.com/p/1nj3qp4/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1nj3qp4/</guid>
+   <pubDate>Mon, 21 Dec 2026 21:21:45 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;Kansas declares disaster in response to AI-powered cyberattack&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.washingtonexaminer.com/policy/technology/4841704/kansas-disaster-declaration-ai-cyberattack-unemployment&quot;&gt;read on washingtonexaminer.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1nj3qp4/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>China warns US it will take &quot;all necessary measures&quot; to protect Cuba</title>
    <link>https://theblackbrief.com/p/16r3m5w/</link>
@@ -821,14 +829,6 @@
    <pubDate>Tue, 08 Dec 2026 08:37:51 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;401(k) Giant Struggles to Restore Access After Cyber Incident&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://finance.yahoo.com/markets/options/articles/401-k-giant-struggles-restore-015832008.html&quot;&gt;read on finance.yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ftlfml/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down</title>
-   <link>https://theblackbrief.com/p/cj1t38/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/cj1t38/</guid>
-   <pubDate>Tue, 08 Dec 2026 08:37:25 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.bbc.com/news/articles/cmn503dlkgezo&quot;&gt;read on bbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cj1t38/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
