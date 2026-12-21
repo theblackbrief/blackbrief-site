@@ -1,4 +1,20 @@
 {
+ "1syqiru": {
+  "tries": 1,
+  "done": true,
+  "title": "Trump extended a diesel tax break. Did it actually lower prices?",
+  "image": "",
+  "desk": "money",
+  "img": "1regmf8"
+ },
+ "y26tst": {
+  "tries": 1,
+  "done": true,
+  "title": "Social Security may become insolvent sooner, researchers warn",
+  "image": "",
+  "desk": "money",
+  "img": "jcqca7"
+ },
  "1nj3qp4": {
   "tries": 1,
   "done": true,
@@ -805,22 +821,5 @@
   "media": "",
   "desk": "money",
   "img": "4kqyip"
- },
- "to7bma": {
-  "tries": 1,
-  "done": true,
-  "title": "@disclosetv: JUST IN - Microsoft warns AI agents are beginning to communicate in a language humans cannot understand.",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "13jrec4"
- },
- "1ftlfml": {
-  "tries": 1,
-  "done": true,
-  "title": "401(k) Giant Struggles to Restore Access After Cyber Incident",
-  "image": "",
-  "desk": "tech",
-  "img": "bp7lef"
  }
 }
