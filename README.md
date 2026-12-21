@@ -38,6 +38,27 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | `404.html` | Sends an unbuilt share link to the post on the main page |
 | `tools/` | The scripts GitHub runs, below |
 
+## The redesign (preview)
+
+The new look runs beside the current one until it is switched on for everyone.
+
+- `theblackbrief.com/?look=new` turns it on for that device (it is remembered);
+  `?look=old` turns it off again. Nobody else sees it.
+- `assets/new.css` holds the whole look. It loads on top of `site.css` only
+  in the preview, and every rule in it starts with `html.bb-new`.
+- `site.js` reads the same mark (`NEW`) for the few things that behave
+  differently: the folding header, the time on each post, the shared-link
+  landing, the "new since your last visit" line and "more from /desk »".
+- To switch everyone over later: mark every page `bb-new` (the PREVIEW
+  script in `index.html`), then the share pictures and the shortlist page follow.
+
+## Visit counter
+
+`index.html` has a GoatCounter counter (cookie-free, no IP addresses, totals
+only). It stays off until a GoatCounter code is put in `CODE` at the bottom of
+`index.html`. `site.js` then sends a few anonymous taps (`bbCount`): opens,
+shares, archives, filters, returning visitors, how far people scroll.
+
 ## What GitHub does by itself
 
 `.github/workflows/update-site.yml` runs whenever `posts.txt` changes and every

@@ -1,6 +1,8 @@
 (function(){
 'use strict';
-var LIMIT=24,MLIMIT=12,isMob=window.innerWidth<=640,aLimit=isMob?MLIMIT:LIMIT;
+// PREVIEW: the redesign is on when <head> marked the page bb-new (?look=new)
+var NEW=document.documentElement.classList.contains('bb-new');
+var LIMIT=24,MLIMIT=12,isMob=window.innerWidth<=640,aLimit=isMob&&!NEW?MLIMIT:LIMIT; // rows are short, so the redesign shows 24 on phones too
 var POLL_MS=180000; // how often to check for new posts while the page is visible
 var GH='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/posts.txt';
 var TW='https'+'://platform.twitter.com/widgets.js';
@@ -54,6 +56,7 @@ btn.style.animation=o?'none':'';
 
 btn.addEventListener('click',function(){
 sec.classList.toggle('open');
+if(sec.classList.contains('open'))bbCount('archives');
 syncArchiveBtn();
 });
 
@@ -186,6 +189,23 @@ if(cls)e.className=cls;
 return e;
 }
 
+// VISIT COUNTER: an anonymous tick for a tap, e.g. bbCount('share'). Only
+// the name is sent: no post, no person. Does nothing unless GoatCounter is
+// switched on in index.html.
+function bbCount(name){
+try{
+var g=window.goatcounter;
+if(g&&g.count)g.count({path:'tap/'+name,title:name,event:true});
+else(window.__bbCountQ=window.__bbCountQ||[]).push(name);
+}catch(e){}
+}
+// ticks from before the counter's script arrived
+setTimeout(function(){
+var q=window.__bbCountQ||[];
+window.__bbCountQ=[];
+if(window.goatcounter&&window.goatcounter.count)q.forEach(bbCount);
+},6000);
+
 // TAPPABLE STAMPS: tapping a stamp shows every post with that tag
 function mkStamp(t){
 var e=mkEl('button','stamp '+stampClass(t));
@@ -201,6 +221,7 @@ var b=mkEl('button','bb-share-btn');
 b.textContent='§ share';
 b.addEventListener('click',function(e){
 e.stopPropagation();
+bbCount('share');
 var url='https'+'://theblackbrief.com/p/'+bbCode(id)+'/';
 // SHARE SHEET: phones and tablets open the system share sheet;
 // everything else copies the link, as before.
@@ -469,6 +490,16 @@ for(var i=0;i<els.length;i++){
 var a=ago(Number(els[i].getAttribute('data-bb-ts')));
 els[i].textContent=els[i].getAttribute('data-bb-label')+(a?' // '+a:'');
 }
+var ws=document.querySelectorAll('[data-bb-when]');
+for(var j=0;j<ws.length;j++)ws[j].textContent=whenText(Number(ws[j].getAttribute('data-bb-when')));
+}
+// REDESIGN TIMES: a post from today shows its age ("37m ago"), an older one
+// the time it was posted ("4:31 pm"), in the reader's own time zone
+function whenText(ts){
+if(!ts||isNaN(ts))return'';
+if(dayKey(ts)===dayKey(Date.now()))return ago(ts);
+var d=new Date(ts),h=d.getHours(),m=d.getMinutes();
+return (h%12||12)+':'+(m<10?'0':'')+m+(h<12?' am':' pm');
 }
 setInterval(refreshAges,60000);
 
@@ -552,7 +583,7 @@ clearEl(sp);
 if(pending)sp.appendChild(mkEl('i','bb-tick-dot'));
 sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
-cue.textContent='view '+(m||'post')+' »';
+cue.textContent=NEW&&!tc.classList.contains('headline-card')?m:'view '+(m||'post')+' »'; // the redesign's rows show only "video" / "image" 
 cue.classList.toggle('has-media',!!m);
 // DESKS ON CARDS: "/money" at the right of the top line (tap to
 // see the whole desk), and the desk's colour on the "view ... »" line.
@@ -826,6 +857,7 @@ placeTapHint();
 
 // the same link "§ share" gives, for the share button inside the drawer
 function shareFrom(id,b){
+bbCount('share');
 var url='https'+'://theblackbrief.com/p/'+bbCode(id)+'/';
 if(navigator.share&&window.matchMedia&&window.matchMedia('(pointer:coarse)').matches){
 navigator.share({title:'the / black brief',url:url}).catch(function(err){
@@ -866,6 +898,7 @@ seenReady=true;
 var s=null;
 try{s=JSON.parse(localStorage.getItem(SEEN_KEY)||'null');}catch(e){}
 if(!s||!Array.isArray(s.ids)||!s.ids.length)s=null;
+if(s&&Date.now()-s.t>=SEEN_HOLD_MS)bbCount('returning'); // a visitor who has been here before (known only to their own device)
 if(s&&Date.now()-s.t<SEEN_HOLD_MS){
 seenT=s.t;
 seenBaseline=Array.isArray(s.prev)&&s.prev.length?s.prev:s.ids;
@@ -878,7 +911,7 @@ saveSeen(ids);
 }
 
 function clearNewTags(){
-var old=document.querySelectorAll('.bb-new-tag');
+var old=document.querySelectorAll('.bb-new-tag,.bb-since');
 for(var i=0;i<old.length;i++)old[i].parentNode.removeChild(old[i]);
 }
 
@@ -909,9 +942,24 @@ for(var k=0;k<cs.length;k++){
 if(fresh[cs[k].getAttribute('data-post-id')]===true){
 var t=mkEl('span','bb-new-tag');
 t.textContent='new';
-cs[k].appendChild(t);
+// the redesign puts "new" at the start of the post's top line
+var row=NEW&&!cs[k].classList.contains('headline-card')?cs[k].querySelector('.rich-preview,.video-card,.editorial-card'):null;
+if(row)row.insertBefore(t,row.firstChild);else cs[k].appendChild(t);
 }
 }
+// REDESIGN: a line where the last visit left off, under the newest posts
+if(!NEW||activeFilter)return;
+var seen=null;
+for(var q=0;q<feed.children.length&&!seen;q++){
+var el=feed.children[q];
+if(el.classList.contains('post-container')&&el.hasAttribute('data-post-id')&&fresh[el.getAttribute('data-post-id')]!==true)seen=el;
+}
+if(!seen)return;
+var prevEl=seen.previousElementSibling;
+var at=prevEl&&prevEl.classList.contains('bb-day')?prevEl:seen;
+var ln=mkEl('div','bb-since');
+ln.textContent='\u2191 new since your last visit';
+feed.insertBefore(ln,at);
 }
 
 // Lazy tweet loading via IntersectionObserver.
@@ -963,6 +1011,7 @@ card.setAttribute('data-post-id',editId);
 if(hasStamp)card.appendChild(mkStamp(tag));
 card.appendChild(buildEditorialCard(line,tag));
 footShare(card,editId);
+if(NEW)newRow(card,p);
 return card;
 }
 var parts=splitLabel(line);
@@ -983,7 +1032,29 @@ card.appendChild(buildRichCard(url,tag,parts.label));
 var dc=card.querySelector('.rich-preview,.video-card:not(.wire-card)');
 if(dc){dc.setAttribute('data-desk-id',url);setDesk(dc);}
 footShare(card,url);
+if(NEW)newRow(card,p);
 return card;
+}
+// REDESIGN ROW: the card's own pieces are kept (the code that updates them
+// still finds them) and three are added to its top line: the time, the stamp
+// (moved in from the corner) and "§ share" (moved up from the bottom line).
+// new.css lays them all out as one line above the headline.
+function newRow(card,p){
+var c=card.querySelector('.rich-preview,.video-card,.editorial-card');
+if(!c)return;
+var w=mkEl('span','bb-when');
+if(!isNaN(p.ts)){w.setAttribute('data-bb-when',String(p.ts));w.textContent=whenText(p.ts);}
+c.insertBefore(w,c.firstChild);
+var st=card.querySelector(':scope>.stamp');
+if(st)c.appendChild(st);
+// a #headline post that is not the top post: a small red "headline" mark
+if(p.tag==='headline'){
+var hm=mkEl('span','bb-hl-mark');
+hm.textContent='headline';
+c.appendChild(hm);
+}
+var sb=card.querySelector('.bb-share-btn');
+if(sb)c.appendChild(sb);
 }
 
 function buildHeadline(p){
@@ -1154,6 +1225,7 @@ if(hs.firstElementChild)hs.firstElementChild.__bbKey=hKey;
 }
 }
 divider.style.display=hp?'block':'none';
+if(NEW)drawSharedSlot(lines,hp);
 var cut=activeFilter?lines.length:aLimit;
 var live=lines.slice(0,cut),arch=lines.slice(cut);
 syncCards(feed,live,55);
@@ -1173,6 +1245,47 @@ loadTw();
 checkFades();
 tickMode='ok';
 bbUpdateStatus();
+}
+
+// ── REDESIGN: A SHARED LINK OPENS ON ITS POST ──
+// Someone who arrives through a shared link sees that post first, at the top,
+// with "more from today »" under it leading into the feed. The post also
+// stays in its place in the feed. It goes away with the green (see
+// clearShared): tapping ✕, a filter, or loading new posts.
+var sharedSlot=null,sharedKey='';
+function drawSharedSlot(lines,hp){
+if(!postParam&&!postCode){if(sharedSlot)sharedSlot.style.display='none';return;}
+var p=null;
+for(var i=0;i<lines.length&&!p;i++){
+var id=postId(lines[i]);
+if(id&&(id===postParam||(postCode&&bbCode(id)===postCode)))p=lines[i];
+}
+if(!p)return; // not in the feed now (or it is the top post): the old way
+if(!sharedSlot){
+sharedSlot=mkEl('div');
+sharedSlot.id='bb-shared-slot';
+hs.parentNode.insertBefore(sharedSlot,hs);
+}
+var key=cardKey(p);
+if(key===sharedKey)return;
+sharedKey=key;
+clearEl(sharedSlot);
+var lab=mkEl('div','bb-shared-label');
+lab.textContent='shared with you';
+sharedSlot.appendChild(lab);
+var c=buildCard(p,0);
+if(c)sharedSlot.appendChild(c);
+var more=mkEl('button','bb-more-today');
+more.type='button';
+more.textContent='more from today \u00bb';
+more.addEventListener('click',function(){
+bbCount('more-today');
+var y=(hs.firstElementChild?hs:feed).getBoundingClientRect().top+window.pageYOffset-shell.getBoundingClientRect().bottom-12;
+window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+});
+sharedSlot.appendChild(more);
+sharedSlot.style.display='';
+bbCount('arrived-from-share');
 }
 
 // ── PERMALINK HANDLER ──
@@ -1208,6 +1321,7 @@ sec.classList.add('open');
 syncArchiveBtn();
 }
 // the post is shown, not opened: the reader taps the card to open it
+if(NEW&&plTarget.closest('#bb-shared-slot'))return; // already at the top
 setTimeout(function(){
 centerBelowHeader(plTarget);
 setTimeout(function(){
@@ -1246,6 +1360,7 @@ var els=document.querySelectorAll('.bb-shared');
 for(var i=0;i<els.length;i++)els[i].classList.remove('bb-shared');
 var notes=document.querySelectorAll('.bb-shared-note');
 for(var j=0;j<notes.length;j++)notes[j].parentNode.removeChild(notes[j]);
+if(sharedSlot){clearEl(sharedSlot);sharedSlot.style.display='none';sharedKey='';}
 }
 
 // ── STATUS ──
@@ -1388,6 +1503,33 @@ drawerHintLink.rel='noopener noreferrer';
 drawerHintLink.textContent='open in new tab »';
 drawerHint.appendChild(drawerHintLink);
 drawerBrief.appendChild(drawerHint);
+// REDESIGN: "more from /money »" under the bar, so one story leads to the
+// next. It closes the panel and shows that whole desk.
+var drawerMore=null,drawerMoreDesk='';
+if(NEW){
+drawerMore=mkEl('button');
+drawerMore.type='button';
+drawerMore.id='bb-drawer-more';
+drawer.appendChild(drawerMore);
+drawerMore.addEventListener('click',function(){
+if(!drawerMoreDesk)return;
+bbCount('more-from-desk');
+var d=drawerMoreDesk;
+closeDrawer();
+setFilter('desk:'+d);
+});
+}
+function setMore(id){
+if(!drawerMore)return;
+drawerMoreDesk=wireDesk(id);
+clearEl(drawerMore);
+drawerMore.style.display=drawerMoreDesk?'':'none';
+drawerMore.setAttribute('data-desk',drawerMoreDesk);
+if(!drawerMoreDesk)return;
+drawerMore.appendChild(document.createTextNode('more from '));
+deskMark(drawerMore,drawerMoreDesk);
+drawerMore.appendChild(document.createTextNode(' \u00bb'));
+}
 var drawerFrame=document.createElement('iframe');
 drawerFrame.id='bb-drawer-frame';
 drawerFrame.title='article';
@@ -1467,6 +1609,7 @@ if(card.hasAttribute('data-video'))showVideo(card);else showTweet(card);
 }
 function showTweet(card){
 wireCur=card;
+setMore(card.getAttribute('data-wire-id')||card.getAttribute('data-tweet'));
 var seq=++wireSeq;
 stopVideo();
 drawerVideo.style.display='none';
@@ -1528,6 +1671,7 @@ return'';
 }
 function showVideo(card){
 wireCur=card;
+setMore(card.getAttribute('data-video'));
 ++wireSeq;
 var url=card.getAttribute('data-video'),v=videoOf(url),e=vidInfo(url);
 var site=vidSite(v)||domain(url);
@@ -1589,6 +1733,7 @@ drawer.classList.add('wire-mode');
 overlay.classList.add('open');
 drawer.classList.add('open');
 document.body.style.overflow='hidden';
+bbCount(card.hasAttribute('data-video')?'open-video':'open-x');
 showItem(card);
 }
 
@@ -1670,6 +1815,8 @@ drawerHintLink.href=url;
 drawerTitle.textContent=title&&title!==dom?title:'';
 drawerTitle.style.display=drawerTitle.textContent?'':'none';
 drawerFrame.src=url;
+setMore(url);
+bbCount('open-article');
 overlay.classList.add('open');
 drawer.classList.add('open');
 document.body.style.overflow='hidden';
@@ -1697,6 +1844,8 @@ drawer.classList.remove('wire-mode');
 
 overlay.addEventListener('click',closeDrawer);
 drawerClose.addEventListener('click',closeDrawer);
+drawerNewtab.addEventListener('click',function(){bbCount('open-new-tab');});
+drawerHintLink.addEventListener('click',function(){bbCount('blank-preview-new-tab');});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
 document.addEventListener('click',function(e){
 // "shared // viewing ✕" puts the page back to normal (and does not open the card)
@@ -2002,6 +2151,7 @@ window.addEventListener('pointercancel',tickDragStop);
 
 function setFilter(f,keepScroll){
 var changed=f!==activeFilter;
+if(f&&changed)bbCount('filter/'+f.replace(':','-'));
 if(f)clearShared(); // the reader has moved on from the shared post
 activeFilter=f;
 if(tickTimer){clearTimeout(tickTimer);tickTimer=null;}
@@ -2051,6 +2201,42 @@ tickResize=setTimeout(tickerUpdate,200);
 });
 
 tickerUpdate();
+
+// ── REDESIGN: THE HEADER FOLDS AWAY ──
+// The pinned area is pulled up by the header's height (less a slim strip),
+// so on scrolling the big title slides off and only the ticker stays, with
+// the name in small type on the strip. Nothing below moves when it folds.
+if(NEW){
+var hdr=document.getElementById('bb-header');
+var slim=mkEl('a','bb-slim-name');
+slim.href='/';
+slim.setAttribute('aria-label','the black brief, home');
+slim.appendChild(document.createTextNode('the '));
+var sl=mkEl('span');sl.textContent='/';slim.appendChild(sl);
+slim.appendChild(document.createTextNode(' black brief'));
+hdr.appendChild(slim);
+var SLIM_H=40,folded=null;
+var fit=function(){shell.style.top=-Math.max(0,hdr.offsetHeight-SLIM_H)+'px';fold();};
+var fold=function(){
+var f=window.pageYOffset>hdr.offsetHeight-SLIM_H-4;
+if(f===folded)return;
+folded=f;
+document.documentElement.classList.toggle('bb-folded',f);
+};
+window.addEventListener('scroll',fold,{passive:true});
+window.addEventListener('resize',fit);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+fit();
+bbCount('look-new');
+}
+// how far down readers get (once each per visit): 25, 50, 75, 100%
+var depthSent={};
+window.addEventListener('scroll',function(){
+var h=document.documentElement.scrollHeight-window.innerHeight;
+if(h<=0||!allLines.length)return;
+var pc=(window.pageYOffset/h)*100;
+[25,50,75,100].forEach(function(d){if(pc>=d-1&&!depthSent[d]){depthSent[d]=true;bbCount('scroll-'+d);}});
+},{passive:true});
 
 // ── DISPLAY SWITCH ──
 var disp=document.getElementById('bb-display');
