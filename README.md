@@ -28,7 +28,7 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | | |
 |---|---|
 | `index.html` | The page: its words, links and layout |
-| `assets/site.css` | The look. Every colour and typeface is named once at the top; the December 2026 look (THE LOOK) is the last section and sits on top of the older rules |
+| `assets/site.css` | The look, in one file: the colour list first, then the page from top to bottom |
 | `assets/site.js` | The behaviour: reading posts, rows, ticker, drawer, filters, the folding header |
 | `posts.txt` | The feed, one post per line |
 | `old-posts.txt` | Posts housekeeping has taken out. Move a line back to restore it |
@@ -63,6 +63,7 @@ shares, archives, filters, returning visitors, how far people scroll.
 ## Changing things
 
 - **The look:** start with the colour list at the top of `assets/site.css`.
+  Light mode is mostly that list changing its values.
   After changing `site.css` or `site.js`, raise the `?v=` number where
   `index.html` loads them, so returning visitors get the new file straight away.
 - **The share pictures** are drawn separately, in `tools/share-image.js`, with
