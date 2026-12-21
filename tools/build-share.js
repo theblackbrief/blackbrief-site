@@ -464,7 +464,7 @@ function page(code, post, c) {
     posts.push({ code, post: p });
   }
 
-  let looked = 0, got = 0, marked = 0;
+  let looked = 0, got = 0, marked = 0, stills = 0;
   const next = {};
   for (const { code, post } of posts) {
     let entry = cache[code] || { tries: 0, done: false };
@@ -516,14 +516,18 @@ function page(code, post, c) {
     const relook = entry.media === 'video' && entry.mv !== MEDIA_LOOK;
     if (post.kind === 'tweet' && (entry.media === undefined || relook) && (entry.mtries || 0) < MAX_TRIES) {
       const m = await mediaOf(post);
-      if (m === null) entry.mtries = (entry.mtries || 0) + 1;
-      else if (m !== undefined) {
+      if (m === null || (relook && m && m.media !== 'video')) {
+        // no answer, or a second look that could not see the video again
+        // (X's oEmbed only says "some media"): keep the mark, try again
+        // next run, at most MAX_TRIES runs
+        entry.mtries = (entry.mtries || 0) + 1;
+      } else if (m !== undefined) {
         if (!relook) marked++;
         entry.media = m.media;
         delete entry.mtries; delete entry.still; delete entry.dur; delete entry.mv;
         if (m.media === 'video') {
           entry.mv = MEDIA_LOOK;
-          if (m.still) entry.still = m.still;
+          if (m.still) { entry.still = m.still; stills++; }
           if (m.dur) entry.dur = m.dur;
         }
       }
@@ -602,7 +606,7 @@ function page(code, post, c) {
     newest: recent,
     accounts_without_a_desk: accounts
   }, null, 1) + '\n');
-  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark');
+  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark, ' + stills + ' X video stills found');
   console.log('share pictures: ' + Object.keys(pics).length + ' in use, ' + drawn + ' drawn this run' + (failed ? ', ' + failed + ' failed' : '') + (chrome ? '' : ' (Chrome not found; using the shared image)'));
   console.log('desks: ' + DESKS.map(d => d + ' ' + counts[d]).join(', ') + ', unfiled ' + counts.unfiled);
   for (const h of Object.keys(strikes)) if (strikes[h] >= 4) console.log('note: lookups for "' + h + '" were failing, so the rest were skipped this run');
