@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 22 Dec 2026 03:20:14 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:22:09 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@PolymarketMoney: BREAKING: Poland's national power grid operator shuts down its website after a cyberattack.</title>
+   <link>https://theblackbrief.com/p/8ow1hv/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/8ow1hv/</guid>
+   <pubDate>Tue, 22 Dec 2026 03:22:09 GMT</pubDate>
+   <category>tech</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;@PolymarketMoney: BREAKING: Poland's national power grid operator shuts down its website after a cyberattack.&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://x.com/PolymarketMoney/status/2135165168359256554?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/8ow1hv/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 2025 to November 2026, far below DHS's 2.2 million c…</title>
    <link>https://theblackbrief.com/p/jafj07/</link>
@@ -822,13 +831,6 @@
    <pubDate>Wed, 09 Dec 2026 01:44:33 GMT</pubDate>
    <category>money</category>
    <description>&lt;p&gt;@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/rawsalerts/status/2130477742051426465?a=UYcCimv_v6_3SxCvxz0&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/vfe6x9/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.</title>
-   <link>https://theblackbrief.com/p/s8la28/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/s8la28/</guid>
-   <pubDate>Tue, 08 Dec 2026 17:31:46 GMT</pubDate>
-   <description>&lt;p&gt;@disclosetv: NEW - U.S. Strategic Petroleum Reserve reaches the lowest level since records began.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/disclosetv/status/2130340914749112786?a=E1cIxWczLSPOrjGQfv4&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/s8la28/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
