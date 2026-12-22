@@ -54,6 +54,9 @@ shares, archives, filters, returning visitors, how far people scroll.
 2. `tools/build-share.js` looks up headlines, X wording and video details. It
    files each post under a desk and writes the share pages. Its results are kept
    in `tools/share-cache.json`, which the page reads too. `tools/desk-report.json` shows how posts were filed.
+   For an article it also saves the publisher's own short summary, and whether
+   the site lets its page be shown inside another. Most refuse, so a tap shows a
+   summary card with a link to the full story instead of a blank panel.
 3. `tools/share-image.js` draws the share pictures, using the typefaces in `tools/fonts/`.
 4. `tools/build-rss.js` writes `rss.xml`.
 

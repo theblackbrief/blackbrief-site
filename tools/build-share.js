@@ -34,6 +34,10 @@ const MAX_DRAW = 80; // pictures drawn per run at most; the rest wait for the ne
 // VIDEO_LOOK: raise it after changing what a video lookup finds, so every
 // video is looked up again on the next run.
 const VIDEO_LOOK = 2;
+// ARTICLE_LOOK: the same, for what an article's page says about itself (see
+// ABOUT AN ARTICLE). At most MAX_ARTICLES are asked per run; the rest wait.
+const ARTICLE_LOOK = 1;
+const MAX_ARTICLES = 80;
 
 // ── DESKS ──
 // Every post is filed under ONE subject desk, shown in the ticker as
@@ -203,6 +207,7 @@ async function getJson(host, url) {
       signal: AbortSignal.timeout(6000),
       headers: { 'user-agent': 'Mozilla/5.0 (compatible; blackbrief-share/1.0; +' + SITE + ')' }
     });
+    if (r.status === 429) { strikes[host] = 4; return undefined; } // over its limit: stop asking this run
     if (r.status === 404 || r.status === 403) { strikes[host] = 0; return { gone: true }; }
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const j = await r.json();
@@ -289,22 +294,98 @@ async function stillOf(c) {
   return '';
 }
 
-async function pageTitle(url) {
+// The article page itself, as a browser would ask for it, fetched once per run
+// → { ok, headers, html } or null when the site did not answer
+const pages = {};
+function getPage(url) {
+  return pages[url] || (pages[url] = fetchPage(url));
+}
+async function fetchPage(url) {
   try {
     const r = await fetch(url, {
       signal: AbortSignal.timeout(8000),
       headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15' }
     });
-    if (!r.ok) return '';
-    const html = (await r.text()).slice(0, 300000);
-    const m = html.match(/<meta[^>]+property=["']og:title["'][^>]*content=["']([^"']+)["']/i) ||
-      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:title["']/i) ||
-      html.match(/<title[^>]*>([^<]+)<\/title>/i);
-    if (!m) return '';
-    const t = m[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
-      .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
-    return isJunkTitle(t) ? '' : t;
-  } catch (e) { return ''; }
+    return { ok: r.ok, headers: Object.fromEntries(r.headers), html: r.ok ? (await r.text()).slice(0, 300000) : '' };
+  } catch (e) { return null; }
+}
+// one <meta> value, by its name or property ("og:title")
+function meta(html, name) {
+  for (const tag of html.match(/<meta\s[^>]*>/gi) || []) {
+    const at = {};
+    for (const m of tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)) at[m[1].toLowerCase()] = m[2] !== undefined ? m[2] : m[3];
+    if ((at.property || at.name || '').toLowerCase() === name && at.content) return plain(at.content);
+  }
+  return '';
+}
+function plain(s) { return decode(String(s || '').replace(/&apos;/g, "'")).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); }
+
+async function pageTitle(url) {
+  const p = await getPage(url);
+  if (!p || !p.ok) return '';
+  const t = meta(p.html, 'og:title') || plain((p.html.match(/<title[^>]*>([^<]+)<\/title>/i) || [])[1]);
+  return isJunkTitle(t) ? '' : t;
+}
+
+// ── ABOUT AN ARTICLE ──
+// What the main site's panel shows when an article is tapped:
+//   frame  true when the publisher lets its page be shown inside another site.
+//          Most news sites refuse, and the panel would be blank, so anything
+//          but true gets the summary card instead.
+//   sum    the publisher's own short summary, the line it writes for link
+//          previews. Left out when it is missing or says next to nothing.
+//   pub    the publisher's name, for the credit under the summary.
+// The page itself is asked first, then microlink for whatever is missing.
+const SUM_MIN = 60, SUM_MAX = 300;
+function microlink(url) {
+  return mlSeen[url] || (mlSeen[url] = getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(url)));
+}
+const mlSeen = {};
+
+// → true (may be shown here) | false (refuses) | undefined (can't tell)
+function frameRule(url, headers, ok) {
+  if (!headers) return undefined;
+  const list = (String(headers['content-security-policy'] || '').match(/frame-ancestors([^;,]*)/i) || [])[1];
+  // a refused request may be answered by a bot check with rules of its own:
+  // believe it only when the rule names the publisher's own site
+  if (!ok) return list && list.includes(domain(url).split('.').slice(-2).join('.')) ? false : undefined;
+  if (!/^https:/i.test(url)) return false; // browsers don't load http inside https
+  if (list !== undefined) return /(^|\s)(\*|https:)(\s|$)/i.test(list) || list.includes(domain(SITE));
+  return !/deny|sameorigin/i.test(headers['x-frame-options'] || '');
+}
+
+function cleanSummary(s, title) {
+  const t = plain(s);
+  const same = x => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  if (t.length < SUM_MIN || isJunkTitle(t) || same(t) === same(title)) return '';
+  if (/enable (javascript|cookies)|verify(ing)? you are|unusual traffic|(accept|use of) cookies/i.test(t)) return '';
+  if (t.length <= SUM_MAX) return t;
+  // too long: stop after the last whole sentence that fits, or at a word
+  const cut = t.slice(0, SUM_MAX), end = cut.match(/^[\s\S]{60,}[.!?]["'”’]?(?=\s)/);
+  return end ? end[0] : cut.replace(/\s+\S*$/, '') + '…';
+}
+
+// → { frame, sum, pub }, with later: true when it's worth asking again next run
+async function aboutArticle(url, title) {
+  const out = {};
+  const p = await getPage(url);
+  if (p) {
+    out.frame = frameRule(url, p.headers, p.ok);
+    out.sum = cleanSummary(meta(p.html, 'og:description') || meta(p.html, 'description'), title);
+    out.pub = meta(p.html, 'og:site_name');
+  }
+  if (out.frame === undefined || !out.sum || !out.pub) {
+    const j = await microlink(url);
+    if (!j) out.later = true; // busy or over its limit
+    if (j && j.status === 'success' && j.data && !isJunkTitle(j.data.title)) {
+      if (out.frame === undefined && j.headers) out.frame = frameRule(url, j.headers, j.statusCode === 200);
+      if (!out.sum) out.sum = cleanSummary(j.data.description, title);
+      if (!out.pub) out.pub = plain(j.data.publisher);
+    }
+  }
+  if (out.pub && (out.pub.length > 40 || isJunkTitle(out.pub))) out.pub = '';
+  out.later = !out.sum && (out.later || out.frame === undefined);
+  return out;
 }
 
 function oembedUrl(post) {
@@ -331,7 +412,7 @@ async function lookup(post) {
   if (post.kind === 'article' && !post.label) {
     // ARTICLE TITLES: microlink first; some sites (CNBC, for one) refuse it,
     // so the article page itself (its og:title or <title>) comes next.
-    const j = await getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(post.url));
+    const j = await microlink(post.url);
     const t = j && !j.gone && j.status === 'success' && j.data && j.data.title;
     if (t && !isJunkTitle(t)) return { title: cleanTitle(t) };
     const other = await pageTitle(post.url);
@@ -452,7 +533,7 @@ function page(code, post, c) {
     posts.push({ code, post: p });
   }
 
-  let looked = 0, got = 0, marked = 0;
+  let looked = 0, got = 0, marked = 0, asked = 0;
   const next = {};
   for (const { code, post } of posts) {
     let entry = cache[code] || { tries: 0, done: false };
@@ -470,7 +551,8 @@ function page(code, post, c) {
       const f = await lookup(post);
       if (f !== undefined) { // undefined = service skipped this run; try again next time
         looked++;
-        const keep = { media: entry.media, mtries: entry.mtries };
+        const keep = {};
+        for (const k of ['media', 'mtries', 'about', 'atries', 'frame', 'sum', 'pub']) if (entry[k] !== undefined) keep[k] = entry[k];
         if (f && f.gone) { entry = { tries: entry.tries + 1, done: true }; if (post.kind === 'video') entry.vv = VIDEO_LOOK; }
         else if (f) {
           entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' };
@@ -487,8 +569,7 @@ function page(code, post, c) {
           if (f.title) got++;
         }
         else entry = { tries: entry.tries + 1, done: false };
-        if (keep.media !== undefined) entry.media = keep.media;
-        if (keep.mtries !== undefined) entry.mtries = keep.mtries;
+        Object.assign(entry, keep);
         await new Promise(r => setTimeout(r, 120));
       }
     }
@@ -499,6 +580,13 @@ function page(code, post, c) {
     if (post.kind === 'article' && !post.label && !entry.title && (entry.done || entry.tries >= MAX_TRIES)) {
       const t = slugTitle(post.url);
       if (t) { entry.title = t; entry.guess = true; entry.done = true; got++; }
+    }
+    if (post.kind === 'article' && entry.about !== ARTICLE_LOOK && (entry.atries || 0) < MAX_TRIES && asked < MAX_ARTICLES) {
+      const a = await aboutArticle(post.url, post.label || entry.title);
+      asked++;
+      for (const k of ['frame', 'sum', 'pub']) { if (a[k] || a[k] === false) entry[k] = a[k]; else delete entry[k]; }
+      if (a.later) entry.atries = (entry.atries || 0) + 1;
+      else { entry.about = ARTICLE_LOOK; delete entry.atries; }
     }
     if (post.kind === 'tweet' && entry.media === undefined && (entry.mtries || 0) < MAX_TRIES) {
       const m = await mediaOf(post);
@@ -579,7 +667,7 @@ function page(code, post, c) {
     newest: recent,
     accounts_without_a_desk: accounts
   }, null, 1) + '\n');
-  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark');
+  console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark; ' + asked + ' articles asked about themselves');
   console.log('share pictures: ' + Object.keys(pics).length + ' in use, ' + drawn + ' drawn this run' + (failed ? ', ' + failed + ' failed' : '') + (chrome ? '' : ' (Chrome not found; using the shared image)'));
   console.log('desks: ' + DESKS.map(d => d + ' ' + counts[d]).join(', ') + ', unfiled ' + counts.unfiled);
   for (const h of Object.keys(strikes)) if (strikes[h] >= 4) console.log('note: lookups for "' + h + '" were failing, so the rest were skipped this run');
