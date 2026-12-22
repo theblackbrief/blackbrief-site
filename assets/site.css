@@ -188,7 +188,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-hl-mark{order:4;flex:none;color:var(--accent-red)}
 .bb-row .stamp{order:5;flex:none;z-index:10;margin:0 2px;padding:2px 7px;font-family:var(--font-head);font-size:11px;font-weight:700;line-height:1;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;background:transparent;border:1.5px solid;border-radius:3px;transform:rotate(6deg);transform-origin:top right;cursor:pointer;appearance:none;-webkit-tap-highlight-color:transparent}
 /* a stamp lands the first time it comes into view (once a visit), then rests */
-@media(prefers-reduced-motion:no-preference){.bb-row .stamp.bb-land{animation:bb-land .55s cubic-bezier(.2,.9,.3,1.3) .15s backwards}}
+@media(prefers-reduced-motion:no-preference){.bb-row .stamp.bb-land{animation:bb-land .7s cubic-bezier(.2,.9,.3,1.3) .2s backwards}}
 @keyframes bb-land{0%{opacity:0;transform:rotate(-10deg) scale(2.2)}70%{opacity:1;transform:rotate(8deg) scale(.92)}100%{transform:rotate(6deg) scale(1)}}
 .stamp-urgent{color:var(--accent-red)}
 .stamp-sus,.stamp-custom{color:var(--accent-amber)}
@@ -238,6 +238,10 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 @media(prefers-reduced-motion:no-preference){
 :is(.headline-card,.bb-sum-go)>.bb-zap{display:block;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;animation:bb-zap-fade .5s ease-in 1.5s forwards}
 .bb-zap rect{x:.75px;y:.75px;width:calc(100% - 1.5px);height:calc(100% - 1.5px);rx:6px;fill:none;stroke:var(--accent-red);stroke-width:1.5px;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px var(--accent-red));animation:bb-zap 1.1s cubic-bezier(.5,0,.3,1) .2s forwards}
+/* on the top post it waits for the page to settle, then traces slowly enough
+   to be seen; the panel's button keeps the quick trace (it answers a tap) */
+.headline-card>.bb-zap{animation:bb-zap-fade .6s ease-in 2.8s forwards}
+.headline-card>.bb-zap rect{animation:bb-zap 1.8s cubic-bezier(.45,0,.25,1) .6s forwards}
 }
 @keyframes bb-zap{to{stroke-dashoffset:0}}
 @keyframes bb-zap-fade{to{opacity:0}}
