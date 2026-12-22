@@ -349,7 +349,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* an article's summary card: headline, the publisher's summary, and the way
    to the full story, which stays in view when a small phone has to scroll */
 #bb-drawer-brief{padding:20px 16px 22px;overflow-y:auto;overscroll-behavior:contain;border-bottom:1px solid var(--line)}
-#bb-drawer-title{font-family:var(--font-body);font-weight:600;font-size:23px;line-height:1.28;color:var(--head)}
+:is(#bb-drawer-title,.bb-x-words){font-family:var(--font-body);font-weight:600;font-size:23px;line-height:1.28;color:var(--head)}
 .bb-sum{margin-top:14px;font-family:var(--font-body);font-size:17px;line-height:1.5;color:var(--text)}
 .bb-sum-by{margin-top:10px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
 :is(.bb-sum,.bb-sum-by):empty{display:none}
@@ -359,6 +359,10 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 #bb-drawer.wire-drag{transition:none}
 #bb-drawer-tweet{flex:1 1 auto;min-height:200px;display:none;padding:14px 10px 18px;overflow-y:auto;overscroll-behavior:contain;background:var(--card)}
 #bb-drawer-tweet>div{max-width:550px;margin:0 auto}
+/* X would not show the post: its wording, set like an article's card */
+#bb-drawer-tweet:has(.bb-x-words){min-height:0;padding:20px 16px 22px}
+#bb-drawer-tweet:has(.bb-x-words)>div{max-width:none}
+#bb-drawer-tweet>.bb-sum-by{margin-top:14px}
 .wire-status{padding:60px 20px;text-align:center;color:#888888}
 #bb-drawer-nav{flex-shrink:0;display:none;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:var(--card);border-top:1px solid var(--line)}
 #bb-drawer.wire-mode #bb-drawer-nav{display:flex}
@@ -398,7 +402,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-slim-name{font-size:26px}
 /* the panel is as wide as the feed, its text in line with the top post's */
 #bb-drawer{max-width:760px;margin:0 auto;border:1px solid var(--line-strong);border-bottom:0}
-#bb-drawer-brief{padding:26px 34px 28px}
+:is(#bb-drawer-brief,#bb-drawer-tweet:has(.bb-x-words)){padding:26px 34px 28px}
 :is(#bb-drawer-bar,#bb-drawer-nav,.bb-player-info){padding-left:34px;padding-right:34px}
 #bb-drawer-row button{padding:0 34px}
 }
