@@ -1,4 +1,13 @@
 {
+ "1jimgy2": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation accounts for less than 50% of America’s gross domestic income.",
+  "image": "",
+  "media": "",
+  "desk": "money",
+  "img": "o64jda"
+ },
  "veyx51": {
   "tries": 1,
   "done": true,
@@ -45,7 +54,7 @@
   "guess": true,
   "atries": 3,
   "img": "1x2muxc",
-  "aitries": 1
+  "aitries": 2
  },
  "2ai8bp": {
   "tries": 1,
@@ -57,7 +66,7 @@
   "sum": "Major US lenders suspect foreign hackers may be gathering intelligence on America’s financial infrastructure to disrupt banking operations during a future conflict.",
   "pub": "Yahoo! Finance",
   "about": 1,
-  "aitries": 1
+  "aitries": 2
  },
  "jafj07": {
   "tries": 1,
@@ -259,7 +268,7 @@
   "img": "1mmsswu",
   "pub": "Charter97.org",
   "about": 1,
-  "aitries": 1
+  "aitries": 2
  },
  "30gqih": {
   "tries": 1,
@@ -283,7 +292,7 @@
   "sum": "The DOJ confirmed an emergency system breach and the State Department shut down systems amid AI cyberattacks exploiting NemesIIS.",
   "pub": "Android Headlines",
   "about": 1,
-  "aitries": 1
+  "aitries": 2
  },
  "9c1ot": {
   "tries": 1,
@@ -333,7 +342,7 @@
   "sum": "Misinformation related to routine testing of an emergency alert system, as well as a U.S. military preparedness operation, has stoked fears — and panic buying.",
   "pub": "Yahoo! Finance",
   "about": 1,
-  "aitries": 1
+  "aitries": 2
  },
  "12n06cj": {
   "tries": 1,
@@ -398,7 +407,7 @@
   "desk": "world",
   "img": "ytysh",
   "atries": 3,
-  "aitries": 1
+  "aitries": 2
  },
  "y27i7z": {
   "tries": 1,
@@ -784,7 +793,7 @@
   "desk": "money",
   "img": "dnfa99",
   "atries": 3,
-  "aitries": 1
+  "aitries": 2
  },
  "rd5v63": {
   "tries": 1,
@@ -796,7 +805,7 @@
   "sum": "The Social Security Administration has cut off computer connections from state unemployment insurance programs to protect its data from cyberattacks affecting state systems earlier this month.",
   "pub": "AP News",
   "about": 1,
-  "aitries": 1
+  "aitries": 2
  },
  "4rad16": {
   "tries": 1,
@@ -858,7 +867,7 @@
   "desk": "tech",
   "img": "uyvenf",
   "atries": 3,
-  "aitries": 1
+  "aitries": 2
  },
  "i1pqaj": {
   "tries": 1,
@@ -898,7 +907,7 @@
   "desk": "politics",
   "img": "3etug4",
   "atries": 3,
-  "aitries": 1
+  "aitries": 2
  },
  "1x4l1iz": {
   "tries": 1,
@@ -908,7 +917,7 @@
   "desk": "anomaly",
   "img": "1pkoop2",
   "atries": 3,
-  "aitries": 1
+  "aitries": 2
  },
  "1g43lti": {
   "tries": 1,
@@ -1110,19 +1119,6 @@
   "pub": "Daily Mail",
   "about": 1,
   "ai": "Defence Minister Martin Herem, on a London visit, urged NATO allies to speed up war preparations. Up to 100 British army engineers have helped fortify Estonia's border with Russia, where 200 bunkers are planned by the end of 2026.",
-  "aiv": 1
- },
- "lccb9t": {
-  "tries": 1,
-  "done": true,
-  "title": "US 'nuke sniffer' plane is scrambled to the Arctic, days after arriving in Britain following mystery explosion at Russian nuclear research centre",
-  "image": "",
-  "desk": "world",
-  "img": "ryq66o",
-  "sum": "The US Air Force Boeing WC-135R Constant Phoenix is specially equipped to detect radioactive particles and gases in the atmosphere.",
-  "pub": "Daily Mail",
-  "about": 1,
-  "ai": "The US Air Force WC-135R, which detects radioactive particles, flew from RAF Mildenhall on Dec. 9. Its mission is undisclosed. Russia says a Dec. 3 blast that killed five in Sarov posed no threat, but some defence experts say a leak could be being hidden.",
   "aiv": 1
  }
 }
