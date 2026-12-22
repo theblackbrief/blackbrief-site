@@ -58,6 +58,8 @@ shares, archives, filters, returning visitors, how far people scroll.
    a link to the full story. `tools/ai-summary.js` has Claude write it from the
    article's text (about $1 a month, secret `ANTHROPIC_API_KEY`); when it can't,
    the card shows the publisher's own line.
+   A headline that could only be read from the link gets its capitals and
+   punctuation back the same way.
 3. `tools/share-image.js` draws the share pictures, using the typefaces in `tools/fonts/`.
 4. `tools/build-rss.js` writes `rss.xml`.
 
