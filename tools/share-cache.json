@@ -1,4 +1,13 @@
 {
+ "fwbn2r": {
+  "tries": 1,
+  "done": true,
+  "title": "@Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
+  "image": "",
+  "media": "",
+  "desk": "tech",
+  "img": "1lwgjw4"
+ },
  "1jimgy2": {
   "tries": 1,
   "done": true,
@@ -1110,19 +1119,6 @@
   "pub": "CNBC",
   "about": 1,
   "ai": "CNBC estimates Trump's Nvidia-linked holdings gained up to $38.5 million on paper Nov. 23, when Huang returned as CEO. The White House says they are independently managed; ethics experts see potential conflicts. Lawmakers are probing the reinstatement.",
-  "aiv": 1
- },
- "i6yi65": {
-  "tries": 1,
-  "done": true,
-  "title": "War with Russia 'could come by 2028' if NATO does not strengthen its defences, Estonia warns - as British troops arrive to dig miles of trenches",
-  "image": "",
-  "desk": "world",
-  "img": "6s5lzc",
-  "sum": "The chilling message came from Estonia's defence minister, who said Nato had to increase its preparations to be ready for any potential Russian invasion of the Baltics.",
-  "pub": "Daily Mail",
-  "about": 1,
-  "ai": "Defence Minister Martin Herem, on a London visit, urged NATO allies to speed up war preparations. Up to 100 British army engineers have helped fortify Estonia's border with Russia, where 200 bunkers are planned by the end of 2026.",
   "aiv": 1
  }
 }

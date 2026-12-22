@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 8,
   "politics": 14,
-  "world": 23,
+  "world": 22,
   "money": 16,
-  "tech": 23,
+  "tech": 24,
   "anomaly": 16
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
   "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…",
   "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
   "/tech (words)  Astronauts need armed guards because space isn't safe, Nasa claims",
@@ -38,8 +39,7 @@
   "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…",
   "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI",
   "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
-  "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies",
-  "/world (words)  Germany mandates reserve training for those up to 65"
+  "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies"
  ],
  "accounts_without_a_desk": [
   {
@@ -64,6 +64,14 @@
    "handle": "@disclosetv",
    "posts": 2,
    "filed_by_words": [
+    "politics"
+   ]
+  },
+  {
+   "handle": "@kalshi",
+   "posts": 2,
+   "filed_by_words": [
+    "tech",
     "politics"
    ]
   },
@@ -97,13 +105,6 @@
   },
   {
    "handle": "@juliandorey",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
-   ]
-  },
-  {
-   "handle": "@kalshi",
    "posts": 1,
    "filed_by_words": [
     "politics"
