@@ -120,7 +120,7 @@ const DESK_WORDS = {
   anomaly: ['ufo', 'ufos', 'uap', 'uaps', 'alien', 'aliens', 'extraterrestrial', 'earthquake', 'earthquakes',
     'quake', 'quakes', 'magnitude', 'volcano', 'eruption', 'tsunami', 'flood', 'floods', 'flooding', 'hurricane',
     'tornado', 'storm', 'blizzard', 'heat wave', 'wildfire', 'wildfires', 'landslide', 'sinkhole', 'outbreak',
-    'virus', 'pandemic', 'epidemic', 'plague', 'pneumonic', 'pneumonia', 'quarantine', 'quarantines', 'pathogen',
+    'virus', 'covid', 'covid-19', 'coronavirus', 'pandemic', 'epidemic', 'plague', 'pneumonic', 'pneumonia', 'quarantine', 'quarantines', 'pathogen',
     'measles', 'bird flu', 'h5n1', 'cdc', 'infection', 'infections', 'disease', 'vaccine', 'vaccines', 'cancer',
     'mysterious', 'mystery', 'unexplained', 'unknown', 'missing', 'meteor', 'asteroid', 'solar flare', 'strange',
     'bizarre', 'anomaly', 'fireball', 'sighting', 'disappeared', 'weather modification', 'weather-modification',
@@ -618,6 +618,15 @@ function page(code, post, c) {
   }
 
   const wrote = await aiSummaries(posts, next);
+  // a headline guessed from the address gets its capitals and punctuation back
+  for (const { post, code } of posts) {
+    const entry = next[code];
+    if (!entry.guess || entry.tidy || post.label) continue;
+    const t = await ai.headline(entry.title);
+    if (t === null) continue; // Claude couldn't be asked: next run
+    if (t) entry.title = t;
+    entry.tidy = true;
+  }
 
   // DESKS: file every post, every run (no lookups, so this is quick)
   const counts = { unfiled: 0 }, by = {}, unfiled = {}, recent = [];
