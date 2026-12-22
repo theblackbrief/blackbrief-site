@@ -4,7 +4,7 @@
   "done": true,
   "title": "Its looking like a covid christmas as the mutated perijove variant spreads across the us",
   "guess": true,
-  "atries": 1,
+  "atries": 2,
   "img": "1x2muxc"
  },
  "2ai8bp": {
@@ -281,7 +281,10 @@
   "image": "",
   "desk": "anomaly",
   "img": "1mxo38k",
-  "atries": 1
+  "frame": false,
+  "sum": "Misinformation related to routine testing of an emergency alert system, as well as a U.S. military preparedness operation, has stoked fears — and panic buying.",
+  "pub": "Yahoo! Finance",
+  "about": 1
  },
  "12n06cj": {
   "tries": 1,
@@ -344,7 +347,7 @@
   "guess": true,
   "desk": "world",
   "img": "ytysh",
-  "atries": 1
+  "atries": 2
  },
  "y27i7z": {
   "tries": 1,
@@ -386,7 +389,8 @@
   "desk": "money",
   "img": "14iy6lx",
   "frame": false,
-  "atries": 1
+  "pub": "MarketWatch",
+  "about": 1
  },
  "1axrjap": {
   "tries": 1,
@@ -417,7 +421,6 @@
   "desk": "tech",
   "img": "1hp87jr",
   "frame": false,
-  "sum": "US News is a recognized leader in college, grad school, hospital, mutual fund, and car rankings. Track elected officials, research health conditions, and find news you can use in politics, business, health, and education.",
   "pub": "US News & World Report",
   "about": 1
  },
@@ -631,7 +634,9 @@
   "desk": "money",
   "img": "zet7js",
   "frame": true,
-  "atries": 1
+  "sum": "Pressures are piling up across the country, from Atlanta to Seattle, exposing a housing market increasingly divided by geography and wealth.",
+  "pub": "The Seattle Times",
+  "about": 1
  },
  "1t9u3ix": {
   "tries": 1,
@@ -710,7 +715,7 @@
   "image": "",
   "desk": "money",
   "img": "dnfa99",
-  "atries": 1
+  "atries": 2
  },
  "rd5v63": {
   "tries": 1,
@@ -719,7 +724,10 @@
   "image": "",
   "desk": "politics",
   "img": "1b0qxg0",
-  "atries": 1
+  "frame": false,
+  "sum": "The Social Security Administration has cut off computer connections from state unemployment insurance programs to protect its data from cyberattacks affecting state systems earlier this month.",
+  "pub": "AP News",
+  "about": 1
  },
  "4rad16": {
   "tries": 1,
@@ -759,7 +767,9 @@
   "desk": "money",
   "img": "1vjh2y3",
   "frame": false,
-  "atries": 1
+  "sum": "CNBC’s All-America Economic Survey found voter approval of Trump’s handling of inflation and the cost of living fell to a record low.",
+  "pub": "CNBC",
+  "about": 1
  },
  "ld9lty": {
   "tries": 1,
@@ -767,8 +777,7 @@
   "title": "Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "image": "",
   "img": "18266o5",
-  "frame": true,
-  "atries": 1
+  "atries": 2
  },
  "1sefj1j": {
   "tries": 1,
@@ -777,7 +786,7 @@
   "image": "",
   "desk": "tech",
   "img": "uyvenf",
-  "atries": 1
+  "atries": 2
  },
  "i1pqaj": {
   "tries": 1,
@@ -787,7 +796,7 @@
   "desk": "world",
   "img": "m81sg8",
   "frame": false,
-  "atries": 1
+  "atries": 2
  },
  "co8run": {
   "tries": 1,
@@ -806,7 +815,7 @@
   "img": "1j5wkg8",
   "frame": false,
   "pub": "AOL.com",
-  "atries": 1
+  "atries": 2
  },
  "1ba8ugi": {
   "tries": 1,
@@ -815,7 +824,7 @@
   "image": "",
   "desk": "politics",
   "img": "3etug4",
-  "atries": 1
+  "atries": 2
  },
  "1x4l1iz": {
   "tries": 1,
@@ -824,7 +833,7 @@
   "image": "",
   "desk": "anomaly",
   "img": "1pkoop2",
-  "atries": 1
+  "atries": 2
  },
  "1g43lti": {
   "tries": 1,
@@ -960,7 +969,7 @@
   "img": "pqoehu",
   "frame": true,
   "pub": "ZeroHedge",
-  "atries": 1
+  "atries": 2
  },
  "rem4xb": {
   "tries": 1,
@@ -1059,6 +1068,6 @@
   "image": "",
   "desk": "money",
   "img": "12922uz",
-  "atries": 1
+  "atries": 2
  }
 }
