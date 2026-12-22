@@ -187,8 +187,8 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-row .wire-cue:empty{display:none}
 .bb-hl-mark{order:4;flex:none;color:var(--accent-red)}
 .bb-row .stamp{order:5;flex:none;z-index:10;margin:0 2px;padding:2px 7px;font-family:var(--font-head);font-size:11px;font-weight:700;line-height:1;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;background:transparent;border:1.5px solid;border-radius:3px;transform:rotate(6deg);transform-origin:top right;cursor:pointer;appearance:none;-webkit-tap-highlight-color:transparent}
-/* a tagged post new to this visitor: its stamp lands once, then rests */
-@media(prefers-reduced-motion:no-preference){.bb-arrive .stamp{animation:bb-land .55s cubic-bezier(.2,.9,.3,1.3) .3s backwards}}
+/* a stamp lands the first time it comes into view (once a visit), then rests */
+@media(prefers-reduced-motion:no-preference){.bb-row .stamp.bb-land{animation:bb-land .55s cubic-bezier(.2,.9,.3,1.3) .15s backwards}}
 @keyframes bb-land{0%{opacity:0;transform:rotate(-10deg) scale(2.2)}70%{opacity:1;transform:rotate(8deg) scale(.92)}100%{transform:rotate(6deg) scale(1)}}
 .stamp-urgent{color:var(--accent-red)}
 .stamp-sus,.stamp-custom{color:var(--accent-amber)}
@@ -232,11 +232,11 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 
 /* ── THE TOP POST: a #headline under a day old, in a box of its own ── */
 .headline-card{position:relative;padding:22px 20px 20px;background:var(--card);border:1px solid var(--line-strong);border-color:color-mix(in srgb,var(--accent-red) 45%,transparent);border-radius:6px;text-align:left}
-/* the zap line: a red line traces an outline once, then settles. On a top post
-   new to this visitor, and on "read the full story" in the open-post panel */
+/* the zap line: a red line traces an outline once, then settles. On the top
+   post once a visit, and on "read the full story" in the open-post panel */
 .bb-zap{display:none}
 @media(prefers-reduced-motion:no-preference){
-:is(.bb-arrive,.bb-sum-go)>.bb-zap{display:block;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;animation:bb-zap-fade .5s ease-in 1.5s forwards}
+:is(.headline-card,.bb-sum-go)>.bb-zap{display:block;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;animation:bb-zap-fade .5s ease-in 1.5s forwards}
 .bb-zap rect{x:.75px;y:.75px;width:calc(100% - 1.5px);height:calc(100% - 1.5px);rx:6px;fill:none;stroke:var(--accent-red);stroke-width:1.5px;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px var(--accent-red));animation:bb-zap 1.1s cubic-bezier(.5,0,.3,1) .2s forwards}
 }
 @keyframes bb-zap{to{stroke-dashoffset:0}}

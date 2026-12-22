@@ -832,6 +832,7 @@ seenT=Date.now();
 seenBaseline=topIds(ids);
 saveSeen(ids);
 clearNewTags();
+playMotion(); // a new visit: the top post is traced again
 });
 
 function markNew(ids){
@@ -845,7 +846,6 @@ for(var j=0;j<cut;j++)if(ids[j])fresh[ids[j]]=true;
 var cs=document.querySelectorAll('.post-container[data-post-id]');
 for(var k=0;k<cs.length;k++){
 if(fresh[cs[k].getAttribute('data-post-id')]===true){
-arrive(cs[k]);
 var t=mkEl('span','bb-new-tag');
 t.textContent='new';
 // "new" goes at the start of the post's top line
@@ -868,14 +868,52 @@ ln.textContent='\u2191 new since your last visit';
 feed.insertBefore(ln,at);
 }
 
-// ARRIVAL: a post new to this visitor moves once, then rests. Its stamp
-// lands; a top post gets a red line traced around it (site.css; nothing
-// moves for visitors who turn motion off). Kept on the card, so a redraw
-// doesn't play it again.
-function arrive(c){
-if(c.classList.contains('bb-arrive'))return;
-c.classList.add('bb-arrive');
-if(c.classList.contains('headline-card'))zap(c);
+// MOTION, ONCE PER VISIT: two small moves, then everything rests (and
+// nothing moves for visitors who turn motion off; see site.css).
+//  - the top post is traced with the zap line when a visit starts, and
+//    again when a new top post arrives while the page is open;
+//  - a stamp lands the first time it comes into view, on posts from the
+//    last 24 hours.
+// What has played this visit is kept on the device, so a reload in the same
+// visit stays still.
+var MOTION_KEY='bb-motion-v1';
+function motionLog(){
+var m=null;
+try{m=JSON.parse(localStorage.getItem(MOTION_KEY)||'null');}catch(e){}
+return m&&m.v===seenT&&Array.isArray(m.stamps)?m:{v:seenT,top:'',stamps:[]};
+}
+function motionSave(m){try{localStorage.setItem(MOTION_KEY,JSON.stringify(m));}catch(e){}}
+var stampWatch='IntersectionObserver' in window?new IntersectionObserver(function(entries){
+entries.forEach(function(en){
+if(!en.isIntersecting)return;
+var st=en.target;
+stampWatch.unobserve(st);
+var id=(st.closest('[data-post-id]')||st).getAttribute('data-post-id');
+var m=motionLog();
+if(m.stamps.indexOf(id)!==-1)return;
+m.stamps.push(id);
+motionSave(m);
+st.classList.add('bb-land');
+});
+},{threshold:1,rootMargin:'-12% 0px -8% 0px'}):null; // fully in view, clear of the header
+function playMotion(){
+var hc=hs.querySelector('.headline-card');
+var m=motionLog();
+if(hc&&m.top!==hc.getAttribute('data-post-id')){
+m.top=hc.getAttribute('data-post-id');
+motionSave(m);
+zap(hc);
+}
+if(!stampWatch)return;
+var ss=document.querySelectorAll('.bb-row .stamp');
+for(var i=0;i<ss.length;i++){
+if(ss[i].__watched)continue;
+var w=ss[i].parentNode.querySelector('.bb-when');
+var ts=w?Number(w.getAttribute('data-bb-when')):NaN;
+if(isNaN(ts)||Date.now()-ts>EXPIRE_MS)continue;
+ss[i].__watched=true;
+stampWatch.observe(ss[i]);
+}
 }
 // ZAP LINE: a red line traces the outline of a box once, then settles
 function zap(el){
@@ -1160,6 +1198,7 @@ aw.style.display='none';
 totalCount=lines.length;
 dressFeed();
 markNew(ids);
+playMotion();
 applyPermalink();
 loadTw();
 tickMode='ok';
