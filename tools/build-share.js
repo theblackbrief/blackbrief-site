@@ -358,6 +358,8 @@ function cleanSummary(s, title) {
   const t = plain(s);
   const same = x => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
   if (t.length < SUM_MIN || isJunkTitle(t) || same(t) === same(title)) return '';
+  // a line about the site itself, not the story ("US News is a recognized leader in...")
+  if (/recognized leader|(latest|breaking) news (and|from|on|in)\b|\bfind news\b|news, (sports?|weather|videos?)\b/i.test(t)) return '';
   if (/enable (javascript|cookies)|verify(ing)? you are|unusual traffic|(accept|use of) cookies/i.test(t)) return '';
   if (t.length <= SUM_MAX) return t;
   // too long: stop after the last whole sentence that fits, or at a word
@@ -370,7 +372,9 @@ async function aboutArticle(url, title) {
   const out = {};
   const p = await getPage(url);
   if (p) {
-    out.frame = frameRule(url, p.headers, p.ok);
+    // no headline on it: not the article but a bot check, whose rules say nothing
+    const real = p.ok && !isJunkTitle(meta(p.html, 'og:title'));
+    out.frame = frameRule(url, p.headers, real);
     out.sum = cleanSummary(meta(p.html, 'og:description') || meta(p.html, 'description'), title);
     out.pub = meta(p.html, 'og:site_name');
   }
@@ -581,6 +585,7 @@ function page(code, post, c) {
       const t = slugTitle(post.url);
       if (t) { entry.title = t; entry.guess = true; entry.done = true; got++; }
     }
+    if (entry.sum && !cleanSummary(entry.sum, post.label || entry.title)) delete entry.sum;
     if (post.kind === 'article' && entry.about !== ARTICLE_LOOK && (entry.atries || 0) < MAX_TRIES && asked < MAX_ARTICLES) {
       const a = await aboutArticle(post.url, post.label || entry.title);
       asked++;
