@@ -875,7 +875,13 @@ feed.insertBefore(ln,at);
 function arrive(c){
 if(c.classList.contains('bb-arrive'))return;
 c.classList.add('bb-arrive');
-if(c.classList.contains('headline-card'))c.insertAdjacentHTML('beforeend','<svg class="bb-zap" aria-hidden="true"><rect pathLength="100"/></svg>');
+if(c.classList.contains('headline-card'))zap(c);
+}
+// ZAP LINE: a red line traces the outline of a box once, then settles
+function zap(el){
+var old=el.querySelector('.bb-zap');
+if(old)el.removeChild(old);
+el.insertAdjacentHTML('beforeend','<svg class="bb-zap" aria-hidden="true"><rect pathLength="100"/></svg>');
 }
 
 // Lazy tweet loading via IntersectionObserver.
@@ -1396,24 +1402,25 @@ var drawerClose=document.createElement('button');
 drawerClose.id='bb-drawer-close';
 drawerClose.textContent='✕ close';
 dAct.appendChild(drawerClose);
-// Brief panel: headline + a standing way out. Browsers do not let a page tell
-// whether another site refused to load in a frame, so this is always shown
-// instead of guessing "embedding restricted".
-var drawerBrief=document.createElement('div');
+// Brief panel: the headline above an article. Most news sites refuse to be
+// shown inside another site, which would leave the panel blank, so for those
+// this is the whole panel (SUMMARY CARD): headline, the publisher's own short
+// summary with credit, and a way to the full story.
+var drawerBrief=mkEl('div');
 drawerBrief.id='bb-drawer-brief';
 drawer.appendChild(drawerBrief);
-var drawerTitle=document.createElement('div');
+var drawerTitle=mkEl('div');
 drawerTitle.id='bb-drawer-title';
 drawerBrief.appendChild(drawerTitle);
-var drawerHint=document.createElement('div');
-drawerHint.id='bb-drawer-hint';
-drawerHint.appendChild(document.createTextNode('blank below? this source blocks previews. '));
-var drawerHintLink=document.createElement('a');
-drawerHintLink.target='_blank';
-drawerHintLink.rel='noopener noreferrer';
-drawerHintLink.textContent='open in new tab »';
-drawerHint.appendChild(drawerHintLink);
-drawerBrief.appendChild(drawerHint);
+var drawerSum=mkEl('div','bb-sum');
+drawerBrief.appendChild(drawerSum);
+var drawerSumBy=mkEl('div','bb-sum-by');
+drawerBrief.appendChild(drawerSumBy);
+var drawerGo=mkEl('a','bb-sum-go');
+drawerGo.target='_blank';
+drawerGo.rel='noopener noreferrer';
+drawerGo.textContent='read the full story »';
+drawerBrief.appendChild(drawerGo);
 // "more from /money »" under the bar, so one story leads to the
 // next. It closes the panel and shows that whole desk.
 var drawerMore,drawerMoreDesk='';
@@ -1526,7 +1533,6 @@ var open=url.replace('twitter.com','x.com');
 var a=ago(Number(card.getAttribute('data-wire-ts'))||0);
 drawerDomain.textContent=twHandle(url)+(a?' // '+a:'');
 drawerNewtab.href=open;
-drawerHintLink.href=open;
 var list=wireList(),i=wireIndex(list);
 navPrev.disabled=i<=0;
 navNext.disabled=i===-1||i>=list.length-1;
@@ -1634,6 +1640,7 @@ drawerFrame.src='';
 clearEl(drawerTweet);
 drawerTweet.style.minHeight='';
 drawer.style.transform='';
+drawer.classList.remove('sum-mode');
 drawer.classList.add('wire-mode');
 overlay.classList.add('open');
 drawer.classList.add('open');
@@ -1711,15 +1718,22 @@ drawerVideo.style.display='none';
 drawer.classList.remove('wire-mode');
 drawerNewtab.textContent='open in new tab »';
 drawer.style.transform='';
-drawerFrame.style.display='';
+// the article itself only when GitHub has seen that its site allows it
+var e=wire[bbCode(url)]||{};
+var framed=e.frame===true;
+drawer.classList.toggle('sum-mode',!framed);
+drawerFrame.style.display=framed?'':'none';
 drawerBrief.style.display='';
 if(!dom){try{dom=new URL(url).hostname.replace('www.','');}catch(ex){dom='';}}
 drawerDomain.textContent=dom;
 drawerNewtab.href=url;
-drawerHintLink.href=url;
+drawerGo.href=url;
 drawerTitle.textContent=title&&title!==dom?title:'';
 drawerTitle.style.display=drawerTitle.textContent?'':'none';
-drawerFrame.src=url;
+drawerSum.textContent=e.sum?String(e.sum):'';
+drawerSumBy.textContent=e.sum?'summary by '+(e.pub||dom):'';
+drawerFrame.src=framed?url:'';
+if(!framed)zap(drawerGo);
 setMore(url);
 bbCount('open-article');
 overlay.classList.add('open');
@@ -1750,7 +1764,7 @@ drawer.classList.remove('wire-mode');
 overlay.addEventListener('click',closeDrawer);
 drawerClose.addEventListener('click',closeDrawer);
 drawerNewtab.addEventListener('click',function(){bbCount('open-new-tab');});
-drawerHintLink.addEventListener('click',function(){bbCount('blank-preview-new-tab');});
+drawerGo.addEventListener('click',function(){bbCount('read-full-story');});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
 document.addEventListener('click',function(e){
 // "shared // viewing ✕" puts the page back to normal (and does not open the card)

@@ -91,7 +91,7 @@
 .bb-when,.wire-who,.rich-preview-domain,.editorial-sigil,.wire-cue,.bb-hl-mark,.bb-row .bb-desk-btn,.bb-share-btn,
 .bb-day,.bb-since,.bb-tap-hint,.headline-sigil,.headline-domain,.headline-footer,.headline-cue,
 .bb-shared-note,.bb-shared-label,.bb-more-today,#bb-archive-btn,#bb-display,#bb-filter-bar,#bb-new-pill,.bb-new-tag,
-#bb-drawer-domain,#bb-drawer-newtab,#bb-drawer-close,#bb-drawer-hint,#bb-drawer-more,#bb-drawer-nav button,
+#bb-drawer-domain,#bb-drawer-newtab,#bb-drawer-close,#bb-drawer-more,#bb-drawer-nav button,
 .bb-player-hint,.wire-status,.bb-notice{
   font-family:var(--font-mono);font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;line-height:1.3
 }
@@ -232,10 +232,11 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 
 /* ── THE TOP POST: a #headline under a day old, in a box of its own ── */
 .headline-card{position:relative;padding:22px 20px 20px;background:var(--card);border:1px solid var(--line-strong);border-color:color-mix(in srgb,var(--accent-red) 45%,transparent);border-radius:6px;text-align:left}
-/* a top post new to this visitor: a red line traces its outline once, then settles */
+/* the zap line: a red line traces an outline once, then settles. On a top post
+   new to this visitor, and on "read the full story" in the open-post panel */
 .bb-zap{display:none}
 @media(prefers-reduced-motion:no-preference){
-.bb-arrive>.bb-zap{display:block;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;animation:bb-zap-fade .5s ease-in 1.5s forwards}
+:is(.bb-arrive,.bb-sum-go)>.bb-zap{display:block;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;animation:bb-zap-fade .5s ease-in 1.5s forwards}
 .bb-zap rect{x:.75px;y:.75px;width:calc(100% - 1.5px);height:calc(100% - 1.5px);rx:6px;fill:none;stroke:var(--accent-red);stroke-width:1.5px;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 4px var(--accent-red));animation:bb-zap 1.1s cubic-bezier(.5,0,.3,1) .2s forwards}
 }
 @keyframes bb-zap{to{stroke-dashoffset:0}}
@@ -334,13 +335,23 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 #bb-drawer-more .bb-desk-slash{color:var(--desk)}
 #bb-drawer-more .bb-desk{font-weight:400;color:inherit}
 @media(hover:hover){#bb-drawer-more:hover{background:var(--bg)}}
-/* an article: its headline, the hint, the page itself */
+/* an article: its headline, then the page itself */
 #bb-drawer-brief{flex-shrink:0;padding:14px 16px;border-bottom:1px solid var(--line)}
 #bb-drawer-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:var(--font-body);font-weight:600;font-size:18px;line-height:1.32;color:var(--text)}
-#bb-drawer-hint{margin-top:8px;font-size:10.5px;color:var(--muted)}
-#bb-drawer-hint a,.bb-player-hint a{color:var(--accent-red);text-decoration:none;white-space:nowrap}
-#bb-drawer-hint a:hover{color:var(--urgent)}
+.bb-player-hint a{color:var(--accent-red);text-decoration:none;white-space:nowrap}
 #bb-drawer-frame{flex:1;width:100%;background:#ffffff;border:none}
+/* the summary card, for a site that can't be shown here: headline, the
+   publisher's summary, and the way to the full story */
+:is(.bb-sum,.bb-sum-by,.bb-sum-go){display:none}
+#bb-drawer.sum-mode{height:auto;max-height:90%}
+.sum-mode #bb-drawer-newtab{display:none}
+.sum-mode #bb-drawer-brief{flex-shrink:1;padding:20px 16px 22px;overflow-y:auto;overscroll-behavior:contain}
+.sum-mode #bb-drawer-brief>*{max-width:680px}
+.sum-mode #bb-drawer-title{display:block;font-size:23px;line-height:1.28;color:var(--head)}
+.sum-mode .bb-sum:not(:empty){display:block;margin-top:14px;font-family:var(--font-body);font-size:17px;line-height:1.5;color:var(--text)}
+.sum-mode .bb-sum-by:not(:empty){display:block;margin-top:10px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+.sum-mode .bb-sum-go{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:22px;font-family:var(--font-mono);font-size:14px;letter-spacing:.06em;color:var(--accent-red);text-decoration:none;border:1px solid var(--line-strong);border-color:color-mix(in srgb,var(--accent-red) 45%,transparent);border-radius:6px;-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.sum-mode .bb-sum-go:hover{color:var(--urgent);border-color:var(--accent-red)}}
 /* an X post: only as tall as the post, with « prev · § share · next » */
 #bb-drawer.wire-mode{height:auto;max-height:90%}
 #bb-drawer.wire-drag{transition:none}
