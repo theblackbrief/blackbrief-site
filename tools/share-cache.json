@@ -1,4 +1,16 @@
 {
+ "veyx51": {
+  "tries": 1,
+  "done": true,
+  "title": "Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
+  "image": "",
+  "frame": false,
+  "sum": "Jared Kushner has said Europe must make a deal to prevent future wars with Russia for the US to consider providing security guarantees for post-war Ukraine.",
+  "pub": "Yahoo News",
+  "about": 1,
+  "desk": "world",
+  "img": "53hnzo"
+ },
  "1dtdtsu": {
   "tries": 1,
   "done": true,
@@ -1063,14 +1075,5 @@
   "sum": "The US Air Force Boeing WC-135R Constant Phoenix is specially equipped to detect radioactive particles and gases in the atmosphere.",
   "pub": "Daily Mail",
   "about": 1
- },
- "1ks04bv": {
-  "tries": 1,
-  "done": true,
-  "title": "@rawsalerts: 🚨 #BREAKING: Vercel CEO publicly exposes Cloudflare for a “misconfigured TLS stack” & accuses Cloudflare CEO of acting “very irresponsibly” amid rumors of a severe data breach.",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "ra10gf"
  }
 }

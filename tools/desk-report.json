@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 9,
   "politics": 14,
-  "world": 23,
+  "world": 24,
   "money": 15,
-  "tech": 24,
+  "tech": 23,
   "anomaly": 15
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
   "/tech (words)  Astronauts need armed guards because space isn't safe, Nasa claims",
   "/tech (words)  Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
   "unfiled (-)  Its looking like a covid christmas as the mutated perijove variant spreads across the us",
@@ -38,8 +39,7 @@
   "/politics (words)  Trump announces election fraud report is complete — but keeps it classified",
   "/world (words)  “Prepare For War”: NATO Has Issued A Call To Large Companies",
   "/world (words)  Germany mandates reserve training for those up to 65",
-  "/tech (words)  State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack",
-  "/money (words)  Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex…"
+  "/tech (words)  State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack"
  ],
  "accounts_without_a_desk": [
   {
@@ -65,14 +65,6 @@
    "posts": 2,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@rawsalerts",
-   "posts": 2,
-   "filed_by_words": [
-    "anomaly",
-    "tech"
    ]
   },
   {
@@ -136,6 +128,13 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
+   ]
+  },
+  {
+   "handle": "@rawsalerts",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
    ]
   },
   {
