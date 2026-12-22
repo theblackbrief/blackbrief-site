@@ -1,10 +1,22 @@
 {
+ "2gabse": {
+  "tries": 1,
+  "done": true,
+  "title": "Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
+  "image": "",
+  "frame": false,
+  "sum": "Companies worldwide are taking emergency precautions against increasingly sophisticated AI-assisted cyberattacks, while recent breaches have affected financial firms, government agencies, NASA and U.S...",
+  "pub": "Yahoo News",
+  "about": 1,
+  "desk": "tech",
+  "img": "1vtgb18"
+ },
  "z10iqv": {
   "tries": 3,
   "done": true,
   "title": "Its looking like a covid christmas as the mutated perijove variant spreads across the us",
   "guess": true,
-  "atries": 2,
+  "atries": 3,
   "img": "1x2muxc"
  },
  "2ai8bp": {
@@ -347,7 +359,7 @@
   "guess": true,
   "desk": "world",
   "img": "ytysh",
-  "atries": 2
+  "atries": 3
  },
  "y27i7z": {
   "tries": 1,
@@ -715,7 +727,7 @@
   "image": "",
   "desk": "money",
   "img": "dnfa99",
-  "atries": 2
+  "atries": 3
  },
  "rd5v63": {
   "tries": 1,
@@ -777,7 +789,7 @@
   "title": "Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
   "image": "",
   "img": "18266o5",
-  "atries": 2
+  "atries": 3
  },
  "1sefj1j": {
   "tries": 1,
@@ -786,7 +798,7 @@
   "image": "",
   "desk": "tech",
   "img": "uyvenf",
-  "atries": 2
+  "atries": 3
  },
  "i1pqaj": {
   "tries": 1,
@@ -796,7 +808,7 @@
   "desk": "world",
   "img": "m81sg8",
   "frame": false,
-  "atries": 2
+  "atries": 3
  },
  "co8run": {
   "tries": 1,
@@ -815,7 +827,7 @@
   "img": "1j5wkg8",
   "frame": false,
   "pub": "AOL.com",
-  "atries": 2
+  "atries": 3
  },
  "1ba8ugi": {
   "tries": 1,
@@ -824,7 +836,7 @@
   "image": "",
   "desk": "politics",
   "img": "3etug4",
-  "atries": 2
+  "atries": 3
  },
  "1x4l1iz": {
   "tries": 1,
@@ -833,7 +845,7 @@
   "image": "",
   "desk": "anomaly",
   "img": "1pkoop2",
-  "atries": 2
+  "atries": 3
  },
  "1g43lti": {
   "tries": 1,
@@ -969,7 +981,7 @@
   "img": "pqoehu",
   "frame": true,
   "pub": "ZeroHedge",
-  "atries": 2
+  "atries": 3
  },
  "rem4xb": {
   "tries": 1,
@@ -1060,14 +1072,5 @@
   "sum": "Iran has ordered a 24-hour nationwide shutdown to curb a flu outbreak and conserve fuel as the country grapples with energy shortages.",
   "pub": "Yahoo News",
   "about": 1
- },
- "g55cza": {
-  "tries": 1,
-  "done": true,
-  "title": "Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you prepared?",
-  "image": "",
-  "desk": "money",
-  "img": "12922uz",
-  "atries": 2
  }
 }
