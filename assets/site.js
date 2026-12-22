@@ -1423,12 +1423,23 @@ drawerGo.textContent='read the full story »';
 drawerBrief.appendChild(drawerGo);
 // "more from /money »" under the bar, so one story leads to the
 // next. It closes the panel and shows that whole desk.
-var drawerMore,drawerMoreDesk='';
+var drawerMore,drawerMoreDesk='',artUrl='';
 {
 drawerMore=mkEl('button');
 drawerMore.type='button';
 drawerMore.id='bb-drawer-more';
-drawer.appendChild(drawerMore);
+var drawerRow=mkEl('div');
+drawerRow.id='bb-drawer-row';
+drawer.appendChild(drawerRow);
+drawerRow.appendChild(drawerMore);
+// an article's own "§ share", at the end of that line (an X post or a video
+// has one in the row at the bottom)
+var artShare=mkEl('button');
+artShare.type='button';
+artShare.id='bb-drawer-artshare';
+artShare.textContent='§ share';
+artShare.addEventListener('click',function(){if(artUrl)shareFrom(artUrl,artShare);});
+drawerRow.appendChild(artShare);
 drawerMore.addEventListener('click',function(){
 if(!drawerMoreDesk)return;
 bbCount('more-from-desk');
@@ -1442,6 +1453,7 @@ if(!drawerMore)return;
 drawerMoreDesk=wireDesk(id);
 clearEl(drawerMore);
 drawerMore.style.display=drawerMoreDesk?'':'none';
+drawerMore.parentNode.classList.toggle('no-desk',!drawerMoreDesk);
 drawerMore.setAttribute('data-desk',drawerMoreDesk);
 if(!drawerMoreDesk)return;
 drawerMore.appendChild(document.createTextNode('more from '));
@@ -1728,6 +1740,7 @@ if(!dom){try{dom=new URL(url).hostname.replace('www.','');}catch(ex){dom='';}}
 drawerDomain.textContent=dom;
 drawerNewtab.href=url;
 drawerGo.href=url;
+artUrl=url;
 drawerTitle.textContent=title&&title!==dom?title:'';
 drawerTitle.style.display=drawerTitle.textContent?'':'none';
 drawerSum.textContent=e.sum?String(e.sum):'';
