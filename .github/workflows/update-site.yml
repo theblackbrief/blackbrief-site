@@ -33,7 +33,12 @@ jobs:
       CHECK_DEAD: ${{ github.event_name != 'push' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
+      - name: install the Claude library (for the AI summaries)
+        # without it the site still updates; new cards show the publisher's line
+        run: npm install --no-save --no-package-lock @anthropic-ai/sdk || true
       - name: build
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           node tools/housekeep.js
           node tools/build-share.js
@@ -42,6 +47,8 @@ jobs:
         # If posts.txt changed while this run was working, what was built here
         # is out of date. Start again from the latest main, rebuild, and try
         # once more (up to 3 tries in all).
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           git config user.name "blackbrief-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

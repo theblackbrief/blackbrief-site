@@ -26,6 +26,7 @@ const IMAGE = SITE + '/BB_Share_Image.png';
 const MAX_TRIES = 3; // per post, across runs, before giving up on a lookup
 const shot = require('./share-image');
 const vid = require('./video');
+const ai = require('./ai-summary');
 const CARDS = path.join(ROOT, 'cards');
 // CARD_LOOK: raise it after changing the share picture's design, so every
 // picture is redrawn on the next run.
@@ -38,6 +39,9 @@ const VIDEO_LOOK = 2;
 // ABOUT AN ARTICLE). At most MAX_ARTICLES are asked per run; the rest wait.
 const ARTICLE_LOOK = 1;
 const MAX_ARTICLES = 80;
+// AI_LOOK: raise it after changing how AI summaries are written (tools/ai-summary.js),
+// so every article gets a new one on the next run.
+const AI_LOOK = 1;
 
 // ── DESKS ──
 // Every post is filed under ONE subject desk, shown in the ticker as
@@ -306,7 +310,7 @@ async function fetchPage(url) {
       signal: AbortSignal.timeout(8000),
       headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15' }
     });
-    return { ok: r.ok, html: r.ok ? (await r.text()).slice(0, 300000) : '' };
+    return { ok: r.ok, html: r.ok ? (await r.text()).slice(0, 3000000) : '' };
   } catch (e) { return null; }
 }
 // one <meta> value, by its name or property ("og:title")
@@ -332,6 +336,8 @@ async function pageTitle(url) {
 //   sum  the publisher's own short summary, the line it writes for link
 //        previews. Left out when it is missing or says next to nothing.
 //   pub  the publisher's name, for the credit under the summary.
+//   ai   our own summary, written by Claude (tools/ai-summary.js). Shown in
+//        place of sum when there is one.
 // The page itself is asked first, then microlink for whatever is missing.
 const SUM_MIN = 60, SUM_MAX = 300;
 function microlink(url) {
@@ -374,6 +380,30 @@ async function aboutArticle(url, title) {
   if (out.pub && (out.pub.length > 40 || isJunkTitle(out.pub))) out.pub = '';
   out.later = !out.sum && !read;
   return out;
+}
+
+// AI SUMMARIES: each article once, a few at a time. One whose page can't be
+// read, or that Claude couldn't be asked about, is tried again on later runs.
+async function aiSummaries(posts, entries) {
+  if (!ai.ready()) return 0;
+  const todo = posts.filter(({ code, post }) => post.kind === 'article' &&
+    entries[code].aiv !== AI_LOOK && (entries[code].aitries || 0) < MAX_TRIES);
+  let wrote = 0;
+  await Promise.all([0, 1, 2, 3].map(async () => {
+    for (let p = todo.shift(); p; p = todo.shift()) {
+      const entry = entries[p.code], url = p.post.url, title = p.post.label || entry.title;
+      const page = await getPage(url);
+      if (!page || !page.ok) { entry.aitries = (entry.aitries || 0) + 1; continue; }
+      const text = title ? ai.articleText(page.html, plain) : '';
+      const date = meta(page.html, 'article:published_time') || (p.post.ts ? 'around ' + new Date(p.post.ts).toISOString() : '');
+      const s = text ? await ai.summarise(title, text, date) : '';
+      if (s === null) continue; // Claude couldn't be asked: next run
+      if (s) { entry.ai = s; wrote++; } else delete entry.ai;
+      entry.aiv = AI_LOOK;
+      delete entry.aitries;
+    }
+  }));
+  return wrote;
 }
 
 function oembedUrl(post) {
@@ -540,7 +570,7 @@ function page(code, post, c) {
       if (f !== undefined) { // undefined = service skipped this run; try again next time
         looked++;
         const keep = {};
-        for (const k of ['media', 'mtries', 'about', 'atries', 'sum', 'pub']) if (entry[k] !== undefined) keep[k] = entry[k];
+        for (const k of ['media', 'mtries', 'about', 'atries', 'sum', 'pub', 'ai', 'aiv', 'aitries']) if (entry[k] !== undefined) keep[k] = entry[k];
         if (f && f.gone) { entry = { tries: entry.tries + 1, done: true }; if (post.kind === 'video') entry.vv = VIDEO_LOOK; }
         else if (f) {
           entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' };
@@ -586,6 +616,8 @@ function page(code, post, c) {
     }
     next[code] = entry;
   }
+
+  const wrote = await aiSummaries(posts, next);
 
   // DESKS: file every post, every run (no lookups, so this is quick)
   const counts = { unfiled: 0 }, by = {}, unfiled = {}, recent = [];
@@ -658,6 +690,7 @@ function page(code, post, c) {
     accounts_without_a_desk: accounts
   }, null, 1) + '\n');
   console.log(posts.length + ' share pages written; ' + looked + ' lookups this run, ' + got + ' returned a title; ' + marked + ' X posts given a media mark; ' + asked + ' articles asked about themselves');
+  console.log('ai summaries: ' + wrote + ' written, ' + ai.report());
   console.log('share pictures: ' + Object.keys(pics).length + ' in use, ' + drawn + ' drawn this run' + (failed ? ', ' + failed + ' failed' : '') + (chrome ? '' : ' (Chrome not found; using the shared image)'));
   console.log('desks: ' + DESKS.map(d => d + ' ' + counts[d]).join(', ') + ', unfiled ' + counts.unfiled);
   for (const h of Object.keys(strikes)) if (strikes[h] >= 4) console.log('note: lookups for "' + h + '" were failing, so the rest were skipped this run');
