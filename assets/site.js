@@ -1401,8 +1401,9 @@ var drawerClose=document.createElement('button');
 drawerClose.id='bb-drawer-close';
 drawerClose.textContent='✕ close';
 dAct.appendChild(drawerClose);
-// SUMMARY CARD, for every article: headline, the publisher's own short summary
-// with credit, and a way to the full story. The article's page is never opened
+// SUMMARY CARD, for every article: headline, a short summary (ours, written by
+// AI and labelled so, or else the publisher's own line) with credit, and a way
+// to the full story. The article's page is never opened
 // in here: most news sites refuse it, and the rest bring their ads and pop-ups.
 var drawerBrief=mkEl('div');
 drawerBrief.id='bb-drawer-brief';
@@ -1727,8 +1728,8 @@ drawerGo.href=url;
 artUrl=url;
 drawerTitle.textContent=title&&title!==dom?title:'';
 drawerTitle.style.display=drawerTitle.textContent?'':'none';
-drawerSum.textContent=e.sum?String(e.sum):'';
-drawerSumBy.textContent=e.sum?'summary by '+(e.pub||dom):'';
+drawerSum.textContent=String(e.ai||e.sum||'');
+drawerSumBy.textContent=e.ai?'AI summary of '+(e.pub||dom)+'\u2019s article':e.sum?'summary by '+(e.pub||dom):'';
 zap(drawerGo);
 setMore(url);
 bbCount('open-article');

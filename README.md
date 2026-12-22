@@ -54,8 +54,10 @@ shares, archives, filters, returning visitors, how far people scroll.
 2. `tools/build-share.js` looks up headlines, X wording and video details. It
    files each post under a desk and writes the share pages. Its results are kept
    in `tools/share-cache.json`, which the page reads too. `tools/desk-report.json` shows how posts were filed.
-   For an article it also saves the publisher's own short summary, which a tap
-   shows on a card with a link to the full story.
+   For an article it also saves a short summary, which a tap shows on a card with
+   a link to the full story. `tools/ai-summary.js` has Claude write it from the
+   article's text (about $1 a month, secret `ANTHROPIC_API_KEY`); when it can't,
+   the card shows the publisher's own line.
 3. `tools/share-image.js` draws the share pictures, using the typefaces in `tools/fonts/`.
 4. `tools/build-rss.js` writes `rss.xml`.
 
