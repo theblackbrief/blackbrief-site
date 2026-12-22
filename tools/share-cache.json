@@ -1,4 +1,17 @@
 {
+ "jyoap2": {
+  "tries": 1,
+  "done": true,
+  "title": "FBI Staff Redact Russia- and 2016-Era Records Ahead of Democratic Takeover of Congress",
+  "image": "",
+  "sum": "FBI headquarters staff reportedly worked through the weekend to redact Russia-related and 2016-era investigative records as Republicans push for declassification before Democrats take control of Congress.",
+  "pub": "Latin Times",
+  "about": 1,
+  "ai": "FBI headquarters staff spent the weekend of Dec. 19 redacting files slated for declassification, CNN reported, citing sources. The records include Trump-related probes dating to 2016, such as the Russia inquiry. Democrats take over Congress in early January.",
+  "aiv": 1,
+  "desk": "politics",
+  "img": "ib3vku"
+ },
  "fwbn2r": {
   "tries": 1,
   "done": true,
@@ -1106,19 +1119,6 @@
   "pub": "ZeroHedge",
   "about": 1,
   "ai": "CNN reports that Adm. Brad Cooper, head of U.S. Central Command, has asked staff to propose what the White House might count as victory. One U.S. official told CNN this shows there is no strategic plan. The U.S. blockade of Iranian ports remains in effect.",
-  "aiv": 1
- },
- "1jq65hc": {
-  "tries": 1,
-  "done": true,
-  "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-  "image": "",
-  "desk": "money",
-  "img": "1xu3td1",
-  "sum": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-  "pub": "CNBC",
-  "about": 1,
-  "ai": "CNBC estimates Trump's Nvidia-linked holdings gained up to $38.5 million on paper Nov. 23, when Huang returned as CEO. The White House says they are independently managed; ethics experts see potential conflicts. Lawmakers are probing the reinstatement.",
   "aiv": 1
  }
 }
