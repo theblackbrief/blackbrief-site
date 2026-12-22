@@ -295,7 +295,7 @@ async function stillOf(c) {
 }
 
 // The article page itself, as a browser would ask for it, fetched once per run
-// → { ok, headers, html } or null when the site did not answer
+// → { ok, html } or null when the site did not answer
 const pages = {};
 function getPage(url) {
   return pages[url] || (pages[url] = fetchPage(url));
@@ -306,7 +306,7 @@ async function fetchPage(url) {
       signal: AbortSignal.timeout(8000),
       headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15' }
     });
-    return { ok: r.ok, headers: Object.fromEntries(r.headers), html: r.ok ? (await r.text()).slice(0, 300000) : '' };
+    return { ok: r.ok, html: r.ok ? (await r.text()).slice(0, 300000) : '' };
   } catch (e) { return null; }
 }
 // one <meta> value, by its name or property ("og:title")
@@ -329,30 +329,15 @@ async function pageTitle(url) {
 
 // ── ABOUT AN ARTICLE ──
 // What the main site's panel shows when an article is tapped:
-//   frame  true when the publisher lets its page be shown inside another site.
-//          Most news sites refuse, and the panel would be blank, so anything
-//          but true gets the summary card instead.
-//   sum    the publisher's own short summary, the line it writes for link
-//          previews. Left out when it is missing or says next to nothing.
-//   pub    the publisher's name, for the credit under the summary.
+//   sum  the publisher's own short summary, the line it writes for link
+//        previews. Left out when it is missing or says next to nothing.
+//   pub  the publisher's name, for the credit under the summary.
 // The page itself is asked first, then microlink for whatever is missing.
 const SUM_MIN = 60, SUM_MAX = 300;
 function microlink(url) {
   return mlSeen[url] || (mlSeen[url] = getJson('ml', 'https://api.microlink.io?url=' + encodeURIComponent(url)));
 }
 const mlSeen = {};
-
-// → true (may be shown here) | false (refuses) | undefined (can't tell)
-function frameRule(url, headers, ok) {
-  if (!headers) return undefined;
-  const list = (String(headers['content-security-policy'] || '').match(/frame-ancestors([^;,]*)/i) || [])[1];
-  // a refused request may be answered by a bot check with rules of its own:
-  // believe it only when the rule names the publisher's own site
-  if (!ok) return list && list.includes(domain(url).split('.').slice(-2).join('.')) ? false : undefined;
-  if (!/^https:/i.test(url)) return false; // browsers don't load http inside https
-  if (list !== undefined) return /(^|\s)(\*|https:)(\s|$)/i.test(list) || list.includes(domain(SITE));
-  return !/deny|sameorigin/i.test(headers['x-frame-options'] || '');
-}
 
 function cleanSummary(s, title) {
   const t = plain(s);
@@ -367,28 +352,27 @@ function cleanSummary(s, title) {
   return end ? end[0] : cut.replace(/\s+\S*$/, '') + '…';
 }
 
-// → { frame, sum, pub }, with later: true when it's worth asking again next run
+// → { sum, pub }, with later: true when it's worth asking again next run
 async function aboutArticle(url, title) {
   const out = {};
   const p = await getPage(url);
-  if (p) {
-    // no headline on it: not the article but a bot check, whose rules say nothing
-    const real = p.ok && !isJunkTitle(meta(p.html, 'og:title'));
-    out.frame = frameRule(url, p.headers, real);
+  // no headline on it: not the article but a bot check
+  let read = !!p && p.ok && !isJunkTitle(meta(p.html, 'og:title'));
+  if (read) {
     out.sum = cleanSummary(meta(p.html, 'og:description') || meta(p.html, 'description'), title);
     out.pub = meta(p.html, 'og:site_name');
   }
-  if (out.frame === undefined || !out.sum || !out.pub) {
+  if (!out.sum || !out.pub) {
     const j = await microlink(url);
-    if (!j) out.later = true; // busy or over its limit
+    if (!j) read = false; // busy or over its limit
     if (j && j.status === 'success' && j.data && !isJunkTitle(j.data.title)) {
-      if (out.frame === undefined && j.headers) out.frame = frameRule(url, j.headers, j.statusCode === 200);
+      read = true;
       if (!out.sum) out.sum = cleanSummary(j.data.description, title);
       if (!out.pub) out.pub = plain(j.data.publisher);
     }
   }
   if (out.pub && (out.pub.length > 40 || isJunkTitle(out.pub))) out.pub = '';
-  out.later = !out.sum && (out.later || out.frame === undefined);
+  out.later = !out.sum && !read;
   return out;
 }
 
@@ -556,7 +540,7 @@ function page(code, post, c) {
       if (f !== undefined) { // undefined = service skipped this run; try again next time
         looked++;
         const keep = {};
-        for (const k of ['media', 'mtries', 'about', 'atries', 'frame', 'sum', 'pub']) if (entry[k] !== undefined) keep[k] = entry[k];
+        for (const k of ['media', 'mtries', 'about', 'atries', 'sum', 'pub']) if (entry[k] !== undefined) keep[k] = entry[k];
         if (f && f.gone) { entry = { tries: entry.tries + 1, done: true }; if (post.kind === 'video') entry.vv = VIDEO_LOOK; }
         else if (f) {
           entry = { tries: entry.tries + 1, done: true, title: f.title || '', image: f.image || '' };
@@ -585,11 +569,12 @@ function page(code, post, c) {
       const t = slugTitle(post.url);
       if (t) { entry.title = t; entry.guess = true; entry.done = true; got++; }
     }
+    delete entry.frame; // no longer used: every article gets the summary card
     if (entry.sum && !cleanSummary(entry.sum, post.label || entry.title)) delete entry.sum;
     if (post.kind === 'article' && entry.about !== ARTICLE_LOOK && (entry.atries || 0) < MAX_TRIES && asked < MAX_ARTICLES) {
       const a = await aboutArticle(post.url, post.label || entry.title);
       asked++;
-      for (const k of ['frame', 'sum', 'pub']) { if (a[k] || a[k] === false) entry[k] = a[k]; else delete entry[k]; }
+      for (const k of ['sum', 'pub']) { if (a[k]) entry[k] = a[k]; else delete entry[k]; }
       if (a.later) entry.atries = (entry.atries || 0) + 1;
       else { entry.about = ARTICLE_LOOK; delete entry.atries; }
     }

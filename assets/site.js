@@ -1396,16 +1396,14 @@ var drawerNewtab=document.createElement('a');
 drawerNewtab.id='bb-drawer-newtab';
 drawerNewtab.target='_blank';
 drawerNewtab.rel='noopener noreferrer';
-drawerNewtab.textContent='open in new tab »';
 dAct.appendChild(drawerNewtab);
 var drawerClose=document.createElement('button');
 drawerClose.id='bb-drawer-close';
 drawerClose.textContent='✕ close';
 dAct.appendChild(drawerClose);
-// Brief panel: the headline above an article. Most news sites refuse to be
-// shown inside another site, which would leave the panel blank, so for those
-// this is the whole panel (SUMMARY CARD): headline, the publisher's own short
-// summary with credit, and a way to the full story.
+// SUMMARY CARD, for every article: headline, the publisher's own short summary
+// with credit, and a way to the full story. The article's page is never opened
+// in here: most news sites refuse it, and the rest bring their ads and pop-ups.
 var drawerBrief=mkEl('div');
 drawerBrief.id='bb-drawer-brief';
 drawer.appendChild(drawerBrief);
@@ -1460,11 +1458,6 @@ drawerMore.appendChild(document.createTextNode('more from '));
 deskMark(drawerMore,drawerMoreDesk);
 drawerMore.appendChild(document.createTextNode(' \u00bb'));
 }
-var drawerFrame=document.createElement('iframe');
-drawerFrame.id='bb-drawer-frame';
-drawerFrame.title='article';
-drawerFrame.src='';
-drawer.appendChild(drawerFrame);
 
 // ── WIRE CARDS: the drawer can also hold a real X post ──
 // In that mode it rises only as far as the post needs, has a bottom row with
@@ -1647,12 +1640,9 @@ function openTweet(card){
 tapDone();
 wireFirst=card;
 drawerBrief.style.display='none';
-drawerFrame.style.display='none';
-drawerFrame.src='';
 clearEl(drawerTweet);
 drawerTweet.style.minHeight='';
 drawer.style.transform='';
-drawer.classList.remove('sum-mode');
 drawer.classList.add('wire-mode');
 overlay.classList.add('open');
 drawer.classList.add('open');
@@ -1728,25 +1718,18 @@ drawerTweet.style.display='none';
 stopVideo();
 drawerVideo.style.display='none';
 drawer.classList.remove('wire-mode');
-drawerNewtab.textContent='open in new tab »';
 drawer.style.transform='';
-// the article itself only when GitHub has seen that its site allows it
 var e=wire[bbCode(url)]||{};
-var framed=e.frame===true;
-drawer.classList.toggle('sum-mode',!framed);
-drawerFrame.style.display=framed?'':'none';
 drawerBrief.style.display='';
 if(!dom){try{dom=new URL(url).hostname.replace('www.','');}catch(ex){dom='';}}
 drawerDomain.textContent=dom;
-drawerNewtab.href=url;
 drawerGo.href=url;
 artUrl=url;
 drawerTitle.textContent=title&&title!==dom?title:'';
 drawerTitle.style.display=drawerTitle.textContent?'':'none';
 drawerSum.textContent=e.sum?String(e.sum):'';
 drawerSumBy.textContent=e.sum?'summary by '+(e.pub||dom):'';
-drawerFrame.src=framed?url:'';
-if(!framed)zap(drawerGo);
+zap(drawerGo);
 setMore(url);
 bbCount('open-article');
 overlay.classList.add('open');
@@ -1768,7 +1751,6 @@ stopVideo(); // the sound stops the moment the drawer closes
 if(back&&document.body.contains(back)&&!(back.closest('#bb-archive-section')&&!sec.classList.contains('open')))back.scrollIntoView({block:'center'});
 setTimeout(function(){
 if(drawer.classList.contains('open'))return;
-drawerFrame.src='';
 clearEl(drawerTweet);
 drawer.classList.remove('wire-mode');
 },400);
