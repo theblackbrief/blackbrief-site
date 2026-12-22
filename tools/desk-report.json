@@ -5,17 +5,16 @@
   "politics": 14,
   "world": 23,
   "money": 17,
-  "tech": 22,
+  "tech": 21,
   "anomaly": 16
  },
  "filed_by": {
   "you": 0,
   "account": 2,
-  "words": 89,
+  "words": 88,
   "words_over_account": 1
  },
  "newest": [
-  "/tech (words)  @PolymarketMoney: BREAKING: Poland's national power grid operator shuts down its website after a cyberattack.",
   "/politics (words)  @disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 20…",
   "/politics (words)  @Polymarket: JUST IN: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9…",
   "/world (words)  Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -39,7 +38,8 @@
   "/money (words)  Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex…",
   "/anomaly (words)  Americans urged to prepare emergency supplies now as powerful winter storms threaten six states",
   "/world (words)  Cuba prepares for war as US military to send hundreds of troops",
-  "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…"
+  "/anomaly (words)  Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper p…",
+  "/money (words)  @Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 milli…"
  ],
  "accounts_without_a_desk": [
   {
@@ -137,13 +137,6 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
-   ]
-  },
-  {
-   "handle": "@polymarketmoney",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {
