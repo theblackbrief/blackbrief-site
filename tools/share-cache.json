@@ -1,4 +1,8 @@
 {
+ "z10iqv": {
+  "tries": 1,
+  "done": false
+ },
  "2ai8bp": {
   "tries": 1,
   "done": true,
@@ -813,14 +817,5 @@
   "image": "",
   "desk": "money",
   "img": "12922uz"
- },
- "vfe6x9": {
-  "tries": 1,
-  "done": true,
-  "title": "@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.",
-  "image": "",
-  "media": "",
-  "desk": "money",
-  "img": "2jv6yu"
  }
 }

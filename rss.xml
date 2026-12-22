@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 22 Dec 2026 03:53:40 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:53:53 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>gizmodo.com</title>
+   <link>https://theblackbrief.com/p/z10iqv/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/z10iqv/</guid>
+   <pubDate>Tue, 22 Dec 2026 03:53:53 GMT</pubDate>
+   <description>&lt;p&gt;gizmodo.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gizmodo.com/its-looking-like-a-covid-christmas-as-the-mutated-perijove-variant-spreads-across-the-us-2000854785&quot;&gt;read on gizmodo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/z10iqv/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>US Banks Suspect China Is Behind A Wave Of AI-Powered Cyberattacks. They Fear The Motive Goes Beyond Stealing Money.</title>
    <link>https://theblackbrief.com/p/2ai8bp/</link>
@@ -822,14 +829,6 @@
    <pubDate>Wed, 09 Dec 2026 01:56:33 GMT</pubDate>
    <category>money</category>
    <description>&lt;p&gt;Major US bank collapse triggers blunt warning from ex-Fed president: ‘Probably more failures’ ahead. Are you prepared?&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://finance.yahoo.com/economy/policy/articles/major-us-bank-collapse-triggers-120000859.html&quot;&gt;read on finance.yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/g55cza/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.</title>
-   <link>https://theblackbrief.com/p/vfe6x9/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/vfe6x9/</guid>
-   <pubDate>Wed, 09 Dec 2026 01:44:33 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;@rawsalerts: 🚨 #BREAKING: Rumors are swirling of a massive Cloudflare outage or data leak, amidst the aftermath of their CEO vaugeposting crypto doomerism.&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/rawsalerts/status/2130477742051426465?a=UYcCimv_v6_3SxCvxz0&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/vfe6x9/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
