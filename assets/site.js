@@ -1592,9 +1592,17 @@ drawerTweet.appendChild(st);
 var box=mkEl('div');
 drawerTweet.appendChild(box);
 function settle(){if(seq===wireSeq)drawerTweet.style.minHeight='';}
+// X would not show the post: its wording, which the card already has, stands in
 function fail(){
 if(seq!==wireSeq)return;
-st.textContent='this post is not available on x right now.';
+var t=card.querySelector('.wire-text:not(.wire-none)>span'),words=t?t.textContent.trim():'';
+if(words){
+var w=mkEl('div','bb-x-words');
+w.textContent=words;
+drawerTweet.insertBefore(w,st);
+st.className='bb-sum-by';
+st.textContent='X isn\u2019t loading this post. Here is its wording.';
+}else st.textContent='this post is not available on x right now.';
 st.style.display='';
 settle();
 }
