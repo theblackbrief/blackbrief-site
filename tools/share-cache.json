@@ -4,7 +4,6 @@
   "done": true,
   "title": "Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
   "image": "",
-  "frame": false,
   "sum": "Jared Kushner has said Europe must make a deal to prevent future wars with Russia for the US to consider providing security guarantees for post-war Ukraine.",
   "pub": "Yahoo News",
   "about": 1,
@@ -16,7 +15,6 @@
   "done": true,
   "title": "Astronauts need armed guards because space isn't safe, Nasa claims",
   "image": "",
-  "frame": true,
   "sum": "American astronauts need guards for future missions because space is no longer safe, Nasa has claimed.",
   "pub": "Daily Mail",
   "about": 1,
@@ -28,7 +26,6 @@
   "done": true,
   "title": "Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
   "image": "",
-  "frame": false,
   "sum": "Companies worldwide are taking emergency precautions against increasingly sophisticated AI-assisted cyberattacks, while recent breaches have affected financial firms, government agencies, NASA and U.S...",
   "pub": "Yahoo News",
   "about": 1,
@@ -50,7 +47,6 @@
   "image": "",
   "desk": "tech",
   "img": "1k4en3r",
-  "frame": false,
   "sum": "Major US lenders suspect foreign hackers may be gathering intelligence on America’s financial infrastructure to disrupt banking operations during a future conflict.",
   "pub": "Yahoo! Finance",
   "about": 1
@@ -80,7 +76,6 @@
   "image": "",
   "desk": "world",
   "img": "4odaom",
-  "frame": false,
   "sum": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
   "pub": "CNBC",
   "about": 1
@@ -92,7 +87,6 @@
   "image": "",
   "desk": "money",
   "img": "1regmf8",
-  "frame": false,
   "sum": "Trump extended a diesel tax break through March 2027. Diesel prices have fallen but remain above $5 a gallon. Did the policy make a difference?",
   "pub": "Yahoo News",
   "about": 1
@@ -104,7 +98,6 @@
   "image": "",
   "desk": "money",
   "img": "jcqca7",
-  "frame": false,
   "sum": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month.",
   "pub": "CBS News",
   "about": 1
@@ -116,7 +109,6 @@
   "image": "",
   "desk": "tech",
   "img": "kkzz3s",
-  "frame": true,
   "sum": "Gov. Laura Kelly (D-KS) signed an executive order waiving the two-week period that Kansans have to file unemployment claims.",
   "pub": "Washington Examiner",
   "about": 1
@@ -128,7 +120,6 @@
   "image": "",
   "desk": "world",
   "img": "wkix40",
-  "frame": false,
   "sum": "The White House has squeezed the island with sanctions and repeatedly hinted at a possible military takeover in the last month.",
   "pub": "Newsweek",
   "about": 1
@@ -157,7 +148,6 @@
   "image": "",
   "desk": "world",
   "img": "15o3nj",
-  "frame": false,
   "sum": "U.S. Pacific Command leader Adm. Samuel Paparo said the Iran war has drawn 19,000 Pacific troops and strained missile defense stockpiles.",
   "pub": "Military.com",
   "about": 1
@@ -169,7 +159,6 @@
   "image": "",
   "desk": "world",
   "img": "1b13gli",
-  "frame": false,
   "sum": "About 25,000 nurses across California are going on strike for the next couple of days over the use of artificial intelligence.",
   "pub": "California Post",
   "about": 1
@@ -181,7 +170,6 @@
   "image": "",
   "desk": "world",
   "img": "zepf9h",
-  "frame": true,
   "sum": "Greenland’s prime minister says he feared the U.S. would capture him earlier this year.",
   "pub": "Boston Herald",
   "about": 1
@@ -201,7 +189,6 @@
   "title": "‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity",
   "image": "",
   "img": "22nazk",
-  "frame": false,
   "sum": "\"Literally, there's no plan for this\" | How an exercise of caring for service members in a simulated large-scale war laid bare the state of the U.S. medical system",
   "pub": "KMBC",
   "about": 1
@@ -222,7 +209,6 @@
   "image": "",
   "desk": "tech",
   "img": "1ljwkl8",
-  "frame": false,
   "sum": "“If we do not slow down, I am not confident we will notice before it’s too late,” the former Google technician said.",
   "pub": "New York Post",
   "about": 1
@@ -234,7 +220,6 @@
   "image": "",
   "desk": "politics",
   "img": "e5x66o",
-  "frame": false,
   "sum": "The White House’s push to declassify evidence of election fraud has produced a new report that is itself classified, at least for now, President Trump announced Sunday. “We have submitt…",
   "pub": "New York Post",
   "about": 1
@@ -246,7 +231,6 @@
   "image": "",
   "desk": "world",
   "img": "1mmsswu",
-  "frame": true,
   "pub": "Charter97.org",
   "about": 1
  },
@@ -257,7 +241,6 @@
   "image": "",
   "desk": "world",
   "img": "14a882",
-  "frame": false,
   "sum": "Germany, which is rearming itself in preparation for war with Russia, is striving to secure reserve forces, including by raising the maximum age for reserve training call-ups to 65.",
   "pub": "THE CHOSUNILBO",
   "about": 1
@@ -269,7 +252,6 @@
   "image": "",
   "desk": "tech",
   "img": "q8fag6",
-  "frame": false,
   "sum": "The DOJ confirmed an emergency system breach and the State Department shut down systems amid AI cyberattacks exploiting NemesIIS.",
   "pub": "Android Headlines",
   "about": 1
@@ -281,7 +263,6 @@
   "image": "",
   "desk": "money",
   "img": "1kiquge",
-  "frame": true,
   "sum": "Amazon's Bee Frontier feeds transcripts of everything that was said into an AI model to \"create a CIA-style dossier about your life.\"",
   "pub": "Futurism",
   "about": 1
@@ -293,7 +274,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "jcvpr8",
-  "frame": true,
   "sum": "Americans have been urged to prepare emergency supplies as powerful winter storms threaten to unleash heavy snow and potentially life-threatening conditions.",
   "pub": "Daily Mail",
   "about": 1
@@ -305,7 +285,6 @@
   "image": "",
   "desk": "world",
   "img": "1tauzfo",
-  "frame": false,
   "sum": "As Cuba raises combat readiness, one expert told Newsweek the country \"could make things miserable for any occupation force.\"",
   "pub": "Newsweek",
   "about": 1
@@ -317,7 +296,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "1mxo38k",
-  "frame": false,
   "sum": "Misinformation related to routine testing of an emergency alert system, as well as a U.S. military preparedness operation, has stoked fears — and panic buying.",
   "pub": "Yahoo! Finance",
   "about": 1
@@ -346,7 +324,6 @@
   "title": "Map shows countries with stockpiling advice as more nations issue warnings",
   "image": "",
   "img": "1mwuwlp",
-  "frame": false,
   "sum": "A number of major countries across the world have issued stockpiling advice as concerns escalate.",
   "pub": "Newsweek",
   "about": 1
@@ -358,7 +335,6 @@
   "image": "",
   "desk": "money",
   "img": "j64ilt",
-  "frame": true,
   "sum": "With high food prices and the availability of buy now, pay later loans, U.S. consumers are paying their grocery bills in installments.",
   "pub": "NPR",
   "about": 1
@@ -370,7 +346,6 @@
   "image": "",
   "desk": "tech",
   "img": "hh0gqr",
-  "frame": false,
   "sum": "Power grid operators across the U.S. are considering the possibility of cutting electricity to data centers during emergencies.",
   "pub": "Newsweek",
   "about": 1
@@ -391,7 +366,6 @@
   "title": "US population grows at lowest rate since records began, as more people leave than enter",
   "image": "",
   "img": "xd80hm",
-  "frame": false,
   "sum": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
   "pub": "BBC News",
   "about": 1
@@ -412,7 +386,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "5ar291",
-  "frame": false,
   "sum": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
   "pub": "BBC News",
   "about": 1
@@ -424,7 +397,6 @@
   "image": "",
   "desk": "money",
   "img": "14iy6lx",
-  "frame": false,
   "pub": "MarketWatch",
   "about": 1
  },
@@ -444,7 +416,6 @@
   "image": "",
   "desk": "world",
   "img": "ox2x11",
-  "frame": true,
   "sum": "The new rule will register men automatically rather than require them to register themselves within 30 days of their 18th birthdays.",
   "pub": "Stars and Stripes",
   "about": 1
@@ -456,7 +427,6 @@
   "image": "",
   "desk": "tech",
   "img": "1hp87jr",
-  "frame": false,
   "pub": "US News & World Report",
   "about": 1
  },
@@ -467,7 +437,6 @@
   "image": "",
   "desk": "world",
   "img": "js4clf",
-  "frame": false,
   "sum": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
   "pub": "Al Jazeera",
   "about": 1
@@ -496,7 +465,6 @@
   "image": "",
   "desk": "tech",
   "img": "ikfhli",
-  "frame": false,
   "sum": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
   "pub": "TechCrunch",
   "about": 1
@@ -517,7 +485,6 @@
   "image": "",
   "desk": "tech",
   "img": "2y7ug6",
-  "frame": false,
   "sum": "Canadians should be prepared for times when essential services are disrupted and reliable information is difficult to access.",
   "pub": "Canadian Centre for Cyber Security",
   "about": 1
@@ -529,7 +496,6 @@
   "image": "",
   "desk": "tech",
   "img": "bej02s",
-  "frame": true,
   "sum": "The chief of Microsoft has issued a dire warning that Americans need to prepare for a major attack by early 2027, saying that humans were dealing with technology they cannot control.",
   "pub": "Daily Mail",
   "about": 1
@@ -541,7 +507,6 @@
   "image": "",
   "desk": "money",
   "img": "10ydyh6",
-  "frame": true,
   "sum": "Nvidia CEO Jensen Huang reportedly admitted at a closed-door congressional hearing last week to having sex with more foreign women than just alleged Chinese spy Alice Huang.",
   "pub": "news.com.au",
   "about": 1
@@ -553,7 +518,6 @@
   "image": "",
   "desk": "world",
   "img": "ktagh4",
-  "frame": false,
   "sum": "No military operation on the island nation has been ordered. The troops plan to conduct military exercises at the U.S. base located in Cuba, the officials said.",
   "pub": "NBC News",
   "about": 1
@@ -565,7 +529,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "6hk9rf",
-  "frame": false,
   "sum": "KANSAS CITY, Mo. — Missouri is now the second state in the past week to declare a state of emergency in response to growing cybersecurity threats. This comes one week after artificial intelligence (AI...",
   "pub": "Yahoo News",
   "about": 1
@@ -604,7 +567,6 @@
   "image": "",
   "desk": "money",
   "img": "hm8rfu",
-  "frame": false,
   "sum": "A new fear has climbed to the top of the list of worries causing at least one top US economic officials to lose sleep: A destabilizing tech outage that disrupts the economy.",
   "about": 1
  },
@@ -615,7 +577,6 @@
   "image": "",
   "desk": "politics",
   "img": "1r8cprt",
-  "frame": false,
   "sum": "“ICE Air is now offering FREE self-deportation flights and a $3,000 Christmas bonus!” the immigration enforcement agency posted on X.",
   "pub": "New York Post",
   "about": 1
@@ -627,7 +588,6 @@
   "image": "",
   "desk": "world",
   "img": "uh352x",
-  "frame": false,
   "sum": "\"The situation is more dangerous than I have known during my career\"",
   "pub": "Manchester Evening News",
   "about": 1
@@ -648,7 +608,6 @@
   "image": "",
   "desk": "politics",
   "img": "ki77ei",
-  "frame": true,
   "sum": "A congressional aide alleges the White House offered concessions to Republican senators to block legislation allowing legal challenges over withheld or redacted Epstein-related records.",
   "pub": "International Business Times UK",
   "about": 1
@@ -669,7 +628,6 @@
   "guess": true,
   "desk": "money",
   "img": "zet7js",
-  "frame": true,
   "sum": "Pressures are piling up across the country, from Atlanta to Seattle, exposing a housing market increasingly divided by geography and wealth.",
   "pub": "The Seattle Times",
   "about": 1
@@ -681,7 +639,6 @@
   "image": "",
   "desk": "world",
   "img": "1lqih1z",
-  "frame": false,
   "sum": "The Sarmat will replace Cold War-era Soviet weapons that have been in service for decades.",
   "pub": "Yahoo News",
   "about": 1
@@ -693,7 +650,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "19yhcj7",
-  "frame": false,
   "sum": "This year's El Niño climate phenomenon is the strongest since modern records began in 1950, according to the UN's World Meteorological Organisation.",
   "pub": "euronews",
   "about": 1
@@ -705,7 +661,6 @@
   "image": "",
   "desk": "world",
   "img": "fi96h8",
-  "frame": false,
   "sum": "NATO’s top general has ordered its forces to prepare for a Russian attack – just as UK forces reach their weakest after years of hollowing out. Air Chief Marshal Sir Richard Knighton, the commander…",
   "about": 1
  },
@@ -716,7 +671,6 @@
   "image": "",
   "desk": "tech",
   "img": "j17s82",
-  "frame": true,
   "sum": "A mysterious social media account has gone viral after claiming there were just hours left before the internet shuts down and society descends into chaos.",
   "pub": "Daily Mail",
   "about": 1
@@ -728,7 +682,6 @@
   "image": "",
   "desk": "tech",
   "img": "27p1h9",
-  "frame": false,
   "sum": "Microsoft and Meta suffered widespread outages in the past 24 hours that disrupted services for users of Instagram, WhatsApp and Microsoft’s Azure platform.",
   "about": 1
  },
@@ -739,7 +692,6 @@
   "image": "",
   "desk": "politics",
   "img": "dpu9zp",
-  "frame": false,
   "sum": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
   "pub": "CNBC",
   "about": 1
@@ -760,7 +712,6 @@
   "image": "",
   "desk": "politics",
   "img": "1b0qxg0",
-  "frame": false,
   "sum": "The Social Security Administration has cut off computer connections from state unemployment insurance programs to protect its data from cyberattacks affecting state systems earlier this month.",
   "pub": "AP News",
   "about": 1
@@ -772,7 +723,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "19ai266",
-  "frame": false,
   "sum": "A sprawling El Niño-driven system continues to threaten Florida with severe thunderstorms and flash flooding before bringing wind-driven rain to the East Coast and the chance for accumulating snow in the Midwest and Great Lakes.",
   "pub": "FOX Weather",
   "about": 1
@@ -802,7 +752,6 @@
   "image": "",
   "desk": "money",
   "img": "1vjh2y3",
-  "frame": false,
   "sum": "CNBC’s All-America Economic Survey found voter approval of Trump’s handling of inflation and the cost of living fell to a record low.",
   "pub": "CNBC",
   "about": 1
@@ -831,7 +780,6 @@
   "image": "",
   "desk": "world",
   "img": "m81sg8",
-  "frame": false,
   "atries": 3
  },
  "co8run": {
@@ -849,7 +797,6 @@
   "title": "Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'",
   "image": "",
   "img": "1j5wkg8",
-  "frame": false,
   "pub": "AOL.com",
   "atries": 3
  },
@@ -878,7 +825,6 @@
   "image": "",
   "desk": "tech",
   "img": "2me06q",
-  "frame": false,
   "sum": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
   "about": 1
  },
@@ -925,7 +871,6 @@
   "image": "",
   "desk": "tech",
   "img": "115q7wg",
-  "frame": false,
   "sum": "Iran's Turntag malware hit 300+ U.S. water utility PLCs using basic Python tools, exploiting direct internet exposure rather than advanced intrusion techniques.",
   "pub": "Yahoo News",
   "about": 1
@@ -937,7 +882,6 @@
   "image": "",
   "desk": "tech",
   "img": "ffjzax",
-  "frame": false,
   "sum": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.",
   "pub": "BleepingComputer",
   "about": 1
@@ -949,7 +893,6 @@
   "image": "",
   "desk": "anomaly",
   "img": "9v9jsr",
-  "frame": false,
   "sum": "KINSHASA, Congo (AP) — The fast-moving Ebola outbreak in eastern Congo has topped 13,000 confirmed cases, government data showed Friday, as violence continues to obstruct efforts to contain the diseas...",
   "pub": "Yahoo News",
   "about": 1
@@ -979,7 +922,6 @@
   "image": "",
   "desk": "tech",
   "img": "p27r6m",
-  "frame": false,
   "sum": "It comes after up to 14 million Australians - more than half of the country's population - have had their private information hacked as the biggest supermarket chain Down Under was targeted by a cyberattack",
   "pub": "Daily Mirror",
   "about": 1
@@ -991,7 +933,6 @@
   "image": "",
   "desk": "money",
   "img": "gxv6no",
-  "frame": true,
   "sum": "President Donald Trump blasted the Federal Reserve after it hiked interest rates for the second time in three months, a move Fed Chair Kevin Warsh insists is critical to tame inflation.",
   "pub": "ABC News",
   "about": 1
@@ -1003,7 +944,6 @@
   "image": "",
   "desk": "world",
   "img": "pqoehu",
-  "frame": true,
   "pub": "ZeroHedge",
   "atries": 3
  },
@@ -1014,7 +954,6 @@
   "image": "",
   "desk": "tech",
   "img": "vc4ibb",
-  "frame": false,
   "sum": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Pre...",
   "pub": "Yahoo News",
   "about": 1
@@ -1035,7 +974,6 @@
   "image": "",
   "desk": "world",
   "img": "19d1zbj",
-  "frame": true,
   "sum": "Report highlights deep confusion & frustration within the US military command...",
   "pub": "ZeroHedge",
   "about": 1
@@ -1047,7 +985,6 @@
   "image": "",
   "desk": "money",
   "img": "1xu3td1",
-  "frame": false,
   "sum": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
   "pub": "CNBC",
   "about": 1
@@ -1059,7 +996,6 @@
   "image": "",
   "desk": "world",
   "img": "6s5lzc",
-  "frame": true,
   "sum": "The chilling message came from Estonia's defence minister, who said Nato had to increase its preparations to be ready for any potential Russian invasion of the Baltics.",
   "pub": "Daily Mail",
   "about": 1
@@ -1071,7 +1007,6 @@
   "image": "",
   "desk": "world",
   "img": "ryq66o",
-  "frame": true,
   "sum": "The US Air Force Boeing WC-135R Constant Phoenix is specially equipped to detect radioactive particles and gases in the atmosphere.",
   "pub": "Daily Mail",
   "about": 1
