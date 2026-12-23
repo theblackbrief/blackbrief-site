@@ -1,4 +1,16 @@
 {
+ "acmfxx": {
+  "tries": 1,
+  "done": true,
+  "title": "Trump admin clamps down on info to amp up the anxiety on next military target: insider",
+  "image": "",
+  "sum": "Donald Trump’s administration is enforcing a blackout on any background information about a potential military operation as the Pentagon makes behind-the-scenes moves.",
+  "pub": "Raw Story",
+  "about": 1,
+  "aiv": 1,
+  "desk": "world",
+  "img": "1fdqr50"
+ },
  "maloe": {
   "tries": 1,
   "done": true,
@@ -1116,19 +1128,6 @@
   "pub": "ZeroHedge",
   "atries": 3,
   "ai": "Grid operator TransnetBW asked Baden-Württemberg customers to voluntarily use less power from 7 to 9 p.m., Bloomberg reported. Transmission limits hinder northern wind power from reaching the south. Southwest renewables trail demand by about 7 gigawatts.",
-  "aiv": 1
- },
- "rem4xb": {
-  "tries": 1,
-  "done": true,
-  "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-  "image": "",
-  "desk": "tech",
-  "img": "vc4ibb",
-  "sum": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Pre...",
-  "pub": "Yahoo News",
-  "about": 1,
-  "ai": "A government official says the attacks began Dec. 4, with spikes in claims from dead people and unusual changes to claimants' email and bank details. On Dec. 9, AP found sites down in at least nine states, though not all may be tied to the attacks.",
   "aiv": 1
  }
 }

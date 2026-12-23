@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 8,
   "politics": 14,
-  "world": 21,
+  "world": 22,
   "money": 19,
-  "tech": 24,
+  "tech": 23,
   "anomaly": 14
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  Trump admin clamps down on info to amp up the anxiety on next military target: insider",
   "/money (words)  Stocks were supposed to have a great year in 2026. What happened?",
   "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
   "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
@@ -38,8 +39,7 @@
   "/world (words)  China warns US it will take \"all necessary measures\" to protect Cuba",
   "unfiled (-)  @LeadingReport: CIA is reportedly using smart TVs, smartphones, and cars to spy on their owners, according to…",
   "/anomaly (words)  @remarks: JUST IN: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some…",
-  "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
-  "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI"
+  "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low"
  ],
  "accounts_without_a_desk": [
   {
