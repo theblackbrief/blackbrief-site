@@ -1,4 +1,17 @@
 {
+ "1x4efud": {
+  "tries": 1,
+  "done": true,
+  "title": "NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
+  "image": "",
+  "sum": "Federal data show prices in the New York metro area — which includes Long Island, Westchester County, Newark and Jersey City — climbing 21% faster than the national average since he took office.…",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "Prices in the 25-county New York metro area rose 4.5% from December 2025 through November 2026, versus 3.7% nationally, federal data show. The gap predates Mayor Mamdani. His proposed tax hike on the wealthy needs Gov. Kathy Hochul's approval.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "3xx1st"
+ },
  "6pq8ps": {
   "tries": 1,
   "done": true,
@@ -7,7 +20,7 @@
   "sum": "A classified U.S. intelligence assessment affirmed the security of the midterm elections, according to two incoming Democratic committee chairmen, contradicting suggestions by President Donald Trump that the report uncovered fraud.Virginia Sen.",
   "pub": "News From The States",
   "about": 1,
-  "aitries": 1,
+  "aitries": 2,
   "desk": "politics",
   "img": "1ql4asw"
  },

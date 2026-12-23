@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 23 Dec 2026 04:24:37 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 04:24:55 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>NYC prices have risen 21% faster than US average since Mamdani took over, data shows</title>
+   <link>https://theblackbrief.com/p/1x4efud/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1x4efud/</guid>
+   <pubDate>Wed, 23 Dec 2026 04:24:55 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;NYC prices have risen 21% faster than US average since Mamdani took over, data shows&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://nypost.com/2026/12/22/us-news/nyc-area-prices-have-risen-21-faster-than-us-average-since-zohran-mamdani-took-over-data-shows/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1x4efud/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure</title>
    <link>https://theblackbrief.com/p/6pq8ps/</link>

@@ -4,17 +4,18 @@
   "unfiled": 8,
   "politics": 15,
   "world": 22,
-  "money": 16,
+  "money": 17,
   "tech": 24,
   "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 90,
+  "words": 91,
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
   "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure",
   "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack",
   "/money (words)  @TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in…",
@@ -38,8 +39,7 @@
   "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
   "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI",
   "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro",
-  "/anomaly (words)  @TheInsiderPaper: JUST IN - WHO is investigating the source of three infections in China with a deadly corona…",
-  "unfiled (-)  ‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity"
+  "/anomaly (words)  @TheInsiderPaper: JUST IN - WHO is investigating the source of three infections in China with a deadly corona…"
  ],
  "accounts_without_a_desk": [
   {
