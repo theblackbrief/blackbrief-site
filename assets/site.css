@@ -23,7 +23,7 @@
 
    In order: colours and type · the page · header · ticker · a row ·
    the top post · day lines and hints · a shared link · filter bar, pill,
-   archives, display switch · the open-post panel · iPad and computers.
+   show more, display switch · the open-post panel · iPad and computers.
    ══════════════════════════════════════════════════════════════════════ */
 
 
@@ -290,7 +290,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-more-today{display:flex;align-items:center;width:100%;min-height:44px;margin-top:4px;color:var(--accent-red);text-align:left;background:none;border:0;border-top:1px solid var(--line);cursor:pointer;-webkit-tap-highlight-color:transparent}
 
 
-/* ── FILTER BAR, PILL, ARCHIVES, DISPLAY SWITCH ── */
+/* ── FILTER BAR, PILL, SHOW MORE, DISPLAY SWITCH ── */
 #bb-filter-bar{margin:0 0 6px;padding:13px 14px;color:var(--text);text-align:left;background:transparent;border:1px solid var(--line-strong);border-radius:4px;cursor:pointer;appearance:none}
 #bb-filter-bar b{font-weight:400;color:var(--accent-red);white-space:nowrap}
 #bb-filter-bar :is(.bb-desk,.bb-desk-slash){font-weight:400}
@@ -303,12 +303,10 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 #bb-new-pill.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 #bb-new-pill:hover{background:var(--red-hover)}
 
-#bb-archive-wrap{margin-top:36px}
-#bb-archive-btn{width:100%;padding:15px 20px;font-size:12px;letter-spacing:.12em;color:var(--text);background:transparent;border:1px solid var(--line-strong);border-radius:6px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+/* older posts wait, built but hidden, until "show more" asks for them */
+[hidden]{display:none!important}
+#bb-archive-btn{width:100%;margin-top:36px;padding:15px 20px;font-size:12px;letter-spacing:.12em;color:var(--text);background:transparent;border:1px solid var(--line-strong);border-radius:6px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
 @media(hover:hover){#bb-archive-btn:hover{color:var(--head);border-color:var(--muted)}}
-#bb-archive-section{max-height:0;overflow:hidden;transition:max-height .6s cubic-bezier(.4,0,.2,1)}
-#bb-archive-section.open{max-height:none;overflow:visible}
-#bb-archive-feed{padding-top:6px}
 
 /* "auto  dark  light" at the very bottom (the choice itself is made in index.html) */
 #bb-display{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:28px;color:var(--muted);white-space:nowrap}
