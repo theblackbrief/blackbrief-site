@@ -1,4 +1,16 @@
 {
+ "maloe": {
+  "tries": 1,
+  "done": true,
+  "title": "Stocks were supposed to have a great year in 2026. What happened?",
+  "image": "",
+  "sum": "Corporate earnings soared in 2026. The stock market should have followed suit. Here’s why that didn’t happen.",
+  "pub": "USA TODAY",
+  "about": 1,
+  "aiv": 1,
+  "desk": "money",
+  "img": "sohadr"
+ },
  "19f9nlp": {
   "tries": 1,
   "done": true,
@@ -1118,14 +1130,5 @@
   "about": 1,
   "ai": "A government official says the attacks began Dec. 4, with spikes in claims from dead people and unusual changes to claimants' email and bank details. On Dec. 9, AP found sites down in at least nine states, though not all may be tied to the attacks.",
   "aiv": 1
- },
- "1r1wjod": {
-  "tries": 1,
-  "done": true,
-  "title": "@Kalshi: BREAKING: Iran orders nationwide shutdown",
-  "image": "",
-  "media": "",
-  "desk": "politics",
-  "img": "1pw5dh7"
  }
 }

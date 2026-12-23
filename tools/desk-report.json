@@ -2,9 +2,9 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 15,
+  "politics": 14,
   "world": 21,
-  "money": 18,
+  "money": 19,
   "tech": 24,
   "anomaly": 14
  },
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  Stocks were supposed to have a great year in 2026. What happened?",
   "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
   "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
   "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure",
@@ -38,8 +39,7 @@
   "unfiled (-)  @LeadingReport: CIA is reportedly using smart TVs, smartphones, and cars to spy on their owners, according to…",
   "/anomaly (words)  @remarks: JUST IN: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some…",
   "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
-  "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI",
-  "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro"
+  "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI"
  ],
  "accounts_without_a_desk": [
   {
@@ -64,14 +64,6 @@
    "handle": "@disclosetv",
    "posts": 2,
    "filed_by_words": [
-    "politics"
-   ]
-  },
-  {
-   "handle": "@kalshi",
-   "posts": 2,
-   "filed_by_words": [
-    "tech",
     "politics"
    ]
   },
@@ -123,6 +115,13 @@
    "posts": 1,
    "filed_by_words": [
     "politics"
+   ]
+  },
+  {
+   "handle": "@kalshi",
+   "posts": 1,
+   "filed_by_words": [
+    "tech"
    ]
   },
   {
