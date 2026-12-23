@@ -1,4 +1,17 @@
 {
+ "56usjq": {
+  "tries": 1,
+  "done": true,
+  "title": "New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
+  "image": "",
+  "sum": "With the Fed poised to raise interest rates again in early 2027, economists only expect a recovery in 2028.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "U.S. single-family new home sales fell in November to an annual rate of 562,000, the Census Bureau said Dec. 23, far short of the 650,000 forecast in a Reuters poll. Economists expect no housing recovery until 2028.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "y6kiy0"
+ },
  "9l61yo": {
   "tries": 1,
   "done": true,
@@ -29,7 +42,7 @@
   "done": true,
   "title": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
   "image": "",
-  "aitries": 2,
+  "aitries": 3,
   "sum": "The Federal Reserve’s favorite measure of inflation showed that price pressures remained uncomfortably high last month.",
   "pub": "AP News",
   "about": 1,
@@ -1120,14 +1133,5 @@
   "media": "",
   "desk": "politics",
   "img": "zn5jbs"
- },
- "cadtvt": {
-  "tries": 1,
-  "done": true,
-  "title": "@9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "rb77be"
  }
 }

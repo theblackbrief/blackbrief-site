@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 23 Dec 2026 19:46:47 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 19:47:08 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump</title>
+   <link>https://theblackbrief.com/p/56usjq/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/56usjq/</guid>
+   <pubDate>Wed, 23 Dec 2026 19:47:08 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://nypost.com/2026/12/23/business/new-home-sales-plunge-11-to-4-year-low-as-high-mortgage-rates-keep-market-in-slump/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/56usjq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Declassified 1947 military weather tests in Project Cirrus accidentally caused a seeded hurricane to slam into Georgia</title>
    <link>https://theblackbrief.com/p/9l61yo/</link>
@@ -825,15 +833,6 @@
    <category>politics</category>
    <category>lol</category>
    <description>&lt;p&gt;@NewsWire_US: TRUMP ADMIN TO ALLOW UP TO 64,716 MORE H-2B VISAS FOR FY 2027&lt;/p&gt;&lt;p&gt;/politics // #lol // &lt;a href=&quot;https://x.com/newswire_us/status/2131201802519617749?a=QROraL660tAyzbxdh9I&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/deeq4r/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy</title>
-   <link>https://theblackbrief.com/p/cadtvt/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/cadtvt/</guid>
-   <pubDate>Thu, 10 Dec 2026 15:16:04 GMT</pubDate>
-   <category>tech</category>
-   <category>urgent</category>
-   <description>&lt;p&gt;@9to5mac: Issues with Facebook, Microsoft 365, Yahoo and more by @benlovejoy&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://x.com/9to5mac/status/2131030704641249650?a=dhlrcf4hFWchLGUTW8c&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cadtvt/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

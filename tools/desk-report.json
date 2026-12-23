@@ -4,8 +4,8 @@
   "unfiled": 8,
   "politics": 15,
   "world": 21,
-  "money": 19,
-  "tech": 22,
+  "money": 20,
+  "tech": 21,
   "anomaly": 15
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
   "/anomaly (words)  Declassified 1947 military weather tests in Project Cirrus accidentally caused a seeded hurricane to slam int…",
   "/politics (words)  FBI found in violation of surveillance rules, court ruling finds",
   "/money (words)  Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
@@ -38,8 +39,7 @@
   "/world (words)  Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
   "/money (words)  Trump extended a diesel tax break. Did it actually lower prices?",
   "/money (words)  Social Security may become insolvent sooner, researchers warn",
-  "/tech (words)  Kansas declares disaster in response to AI-powered cyberattack",
-  "/world (words)  China warns US it will take \"all necessary measures\" to protect Cuba"
+  "/tech (words)  Kansas declares disaster in response to AI-powered cyberattack"
  ],
  "accounts_without_a_desk": [
   {
@@ -73,13 +73,6 @@
    "filed_by_words": [
     "money",
     "anomaly"
-   ]
-  },
-  {
-   "handle": "@9to5mac",
-   "posts": 1,
-   "filed_by_words": [
-    "tech"
    ]
   },
   {
