@@ -5,16 +5,17 @@
   "politics": 14,
   "world": 22,
   "money": 16,
-  "tech": 23,
+  "tech": 24,
   "anomaly": 14
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 88,
+  "words": 89,
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack",
   "/money (words)  @TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in…",
   "/politics (words)  FBI Staff Redact Russia- and 2016-Era Records Ahead of Democratic Takeover of Congress",
   "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
@@ -38,8 +39,7 @@
   "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro",
   "/anomaly (words)  @TheInsiderPaper: JUST IN - WHO is investigating the source of three infections in China with a deadly corona…",
   "unfiled (-)  ‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity",
-  "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…",
-  "/tech (words)  Google engineer second in days to resign with dire warning about the dangers of AI"
+  "/politics (words)  @LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Ame…"
  ],
  "accounts_without_a_desk": [
   {

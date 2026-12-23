@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 22 Dec 2026 19:44:39 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 04:23:40 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Warning to all iPhone users about 'extremely sophisticated' attack</title>
+   <link>https://theblackbrief.com/p/1jk4qff/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1jk4qff/</guid>
+   <pubDate>Wed, 23 Dec 2026 04:23:40 GMT</pubDate>
+   <category>tech</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;Warning to all iPhone users about 'extremely sophisticated' attack&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.dailymail.com/sciencetech/article-16388367/iphone-security-flaw-hackers-warning.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1jk4qff/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in federal taxes under new IRS rule</title>
    <link>https://theblackbrief.com/p/14piqe2/</link>
