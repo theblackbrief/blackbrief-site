@@ -3,8 +3,8 @@
  "desks": {
   "unfiled": 8,
   "politics": 15,
-  "world": 22,
-  "money": 17,
+  "world": 21,
+  "money": 18,
   "tech": 24,
   "anomaly": 14
  },
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
   "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
   "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure",
   "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack",
@@ -38,8 +39,7 @@
   "/anomaly (words)  @remarks: JUST IN: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some…",
   "/world (words)  Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
   "/world (words)  25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI",
-  "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro",
-  "/anomaly (words)  @TheInsiderPaper: JUST IN - WHO is investigating the source of three infections in China with a deadly corona…"
+  "/world (words)  Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro"
  ],
  "accounts_without_a_desk": [
   {
@@ -95,6 +95,13 @@
    "posts": 1,
    "filed_by_words": [
     "world"
+   ]
+  },
+  {
+   "handle": "@bitcoinnewscom",
+   "posts": 1,
+   "filed_by_words": [
+    "money"
    ]
   },
   {

@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 23 Dec 2026 04:24:55 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 04:26:16 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CYBERATTACK</title>
+   <link>https://theblackbrief.com/p/19f9nlp/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/19f9nlp/</guid>
+   <pubDate>Wed, 23 Dec 2026 04:26:16 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;@BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CYBERATTACK&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/BitcoinNewsCom/status/2135567740047867987?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/19f9nlp/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>NYC prices have risen 21% faster than US average since Mamdani took over, data shows</title>
    <link>https://theblackbrief.com/p/1x4efud/</link>
@@ -825,14 +833,6 @@
    <category>politics</category>
    <category>urgent</category>
    <description>&lt;p&gt;@Kalshi: BREAKING: Iran orders nationwide shutdown&lt;/p&gt;&lt;p&gt;/politics // #urgent // &lt;a href=&quot;https://x.com/kalshi/status/2130728181896216729?a=9VtFQMkXcnPzzl3KXM8&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1r1wjod/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War</title>
-   <link>https://theblackbrief.com/p/t17lwc/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/t17lwc/</guid>
-   <pubDate>Wed, 09 Dec 2026 14:24:09 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.zerohedge.com/geopolitical/whack-mole-has-no-end-centcom-ordered-draft-victory-plans-10-months-iran-war&quot;&gt;read on zerohedge.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/t17lwc/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

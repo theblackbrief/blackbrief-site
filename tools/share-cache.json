@@ -1,4 +1,13 @@
 {
+ "19f9nlp": {
+  "tries": 1,
+  "done": true,
+  "title": "@BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CYBERATTACK",
+  "image": "",
+  "media": "media",
+  "desk": "money",
+  "img": "13hazv7"
+ },
  "1x4efud": {
   "tries": 1,
   "done": true,
@@ -20,7 +29,7 @@
   "sum": "A classified U.S. intelligence assessment affirmed the security of the midterm elections, according to two incoming Democratic committee chairmen, contradicting suggestions by President Donald Trump that the report uncovered fraud.Virginia Sen.",
   "pub": "News From The States",
   "about": 1,
-  "aitries": 2,
+  "aitries": 3,
   "desk": "politics",
   "img": "1ql4asw"
  },
@@ -1118,18 +1127,5 @@
   "media": "",
   "desk": "politics",
   "img": "1pw5dh7"
- },
- "t17lwc": {
-  "tries": 1,
-  "done": true,
-  "title": "‘Whack-A-Mole With No End’: CENTCOM Ordered To Draft ‘Victory’ Plans 10 Months Into Iran War",
-  "image": "",
-  "desk": "world",
-  "img": "19d1zbj",
-  "sum": "Report highlights deep confusion & frustration within the US military command...",
-  "pub": "ZeroHedge",
-  "about": 1,
-  "ai": "CNN reports that Adm. Brad Cooper, head of U.S. Central Command, has asked staff to propose what the White House might count as victory. One U.S. official told CNN this shows there is no strategic plan. The U.S. blockade of Iranian ports remains in effect.",
-  "aiv": 1
  }
 }
