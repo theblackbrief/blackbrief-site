@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-var aLimit=24; // posts shown before "archives" (rows are short, so phones show 24 too)
+var aLimit=24; // posts shown at first, and how many more each "show more" adds
 var POLL_MS=180000; // how often to check for new posts while the page is visible
 var GH='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/posts.txt';
 var TW='https'+'://platform.twitter.com/widgets.js';
@@ -16,7 +16,6 @@ var hs=document.getElementById('bb-headline-slot');
 var aw=document.getElementById('bb-archive-wrap');
 var af=document.getElementById('bb-archive-feed');
 var btn=document.getElementById('bb-archive-btn');
-var sec=document.getElementById('bb-archive-section');
 var pill=document.getElementById('bb-new-pill');
 var shell=document.getElementById('bb-sticky-shell');
 var fb=document.getElementById('bb-filter-bar');
@@ -25,7 +24,8 @@ var activeFilter=null; // set by tapping a ticker item: 'today','urgent','sus' o
 // ── STATE ──
 var allLines=[];        // every post line, newest first
 var pendingLines=null;  // newer copy of the feed waiting behind the pill
-var archCount=0;
+var archCount=0;  // older posts beyond the first aLimit
+var shownOlder=0; // how many of them "show more" has revealed
 var totalCount=0;
 var bbSyncTime=0;
 var postParam=new URLSearchParams(window.location.search).get('post');
@@ -44,17 +44,31 @@ var lastSig='';
 
 function clearEl(el){while(el.firstChild)el.removeChild(el.firstChild);}
 
-function syncArchiveBtn(){
-var o=sec.classList.contains('open');
-btn.setAttribute('aria-expanded',String(o));
-btn.textContent=o?'close archives':'archives // show '+archCount+' transmissions';
-btn.style.animation=o?'none':'';
+// SHOW MORE: the older posts are all built (so a shared link or the ticker
+// can reach any of them) but only the first shownOlder are on show.
+function showOlder(){
+var cs=af.children,n=0,i,next=false;
+for(i=0;i<cs.length;i++)if(cs[i].__bbKey)cs[i].hidden=n++>=shownOlder;
+// a day line hides with the post below it
+for(i=cs.length-1;i>=0;i--){if(cs[i].__bbKey)next=cs[i].hidden;else cs[i].hidden=next;}
+var left=archCount-shownOlder;
+btn.hidden=left<=0;
+btn.textContent='show more // '+left+' older transmission'+(left===1?'':'s');
+}
+// reveal enough older posts to include el (no-op for posts already on show)
+function revealOlder(el){
+var c=el.closest('#bb-archive-feed>*');
+if(!c||!c.hidden)return;
+var cs=af.children,n=0;
+for(var i=0;i<cs.length&&cs[i]!==c;i++)if(cs[i].__bbKey)n++;
+shownOlder=Math.ceil((n+1)/aLimit)*aLimit;
+showOlder();
 }
 
 btn.addEventListener('click',function(){
-sec.classList.toggle('open');
-if(sec.classList.contains('open'))bbCount('archives');
-syncArchiveBtn();
+if(!shownOlder)bbCount('archives'); // same name as before, so the counts stay comparable
+shownOlder+=aLimit;
+showOlder();
 });
 
 // TAGS: a label starts at a # with a space before it and runs to the end of
@@ -732,6 +746,7 @@ for(i=0;i<cs.length;i++){
 var k=dayKey(days[i]);
 if(k!==prev){cs[i].parentNode.insertBefore(dayMarker(days[i]),cs[i]);prev=k;}
 }
+showOlder();
 placeTapHint();
 }
 // ONE-TIME HINT: a reader who has never opened a card sees
@@ -1189,12 +1204,7 @@ var live=lines.slice(0,cut),arch=lines.slice(cut);
 syncCards(feed,live,55);
 syncCards(af,arch,40);
 archCount=arch.length;
-if(arch.length>0){
-aw.style.display='block';
-syncArchiveBtn();
-}else{
-aw.style.display='none';
-}
+aw.style.display=arch.length>0?'block':'none';
 totalCount=lines.length;
 dressFeed();
 markNew(ids);
@@ -1274,10 +1284,7 @@ plTarget.appendChild(note);
 if(permalinkDone)return; // re-render: keep the green card, skip the scroll
 permalinkDone=true;
 cleanAddress();
-if(plTarget.closest('#bb-archive-section')){
-sec.classList.add('open');
-syncArchiveBtn();
-}
+revealOlder(plTarget);
 // the post is shown, not opened: the reader taps the card to open it
 if(plTarget.closest('#bb-shared-slot'))return; // already at the top
 setTimeout(function(){
@@ -1796,7 +1803,7 @@ drawer.classList.remove('open');
 drawer.style.transform='';
 document.body.style.overflow='';
 stopVideo(); // the sound stops the moment the drawer closes
-if(back&&document.body.contains(back)&&!(back.closest('#bb-archive-section')&&!sec.classList.contains('open')))back.scrollIntoView({block:'center'});
+if(back&&document.body.contains(back)&&!back.closest('[hidden]'))back.scrollIntoView({block:'center'});
 setTimeout(function(){
 if(drawer.classList.contains('open'))return;
 clearEl(drawerTweet);
@@ -2128,7 +2135,7 @@ if(!latestId)return window.scrollTo({top:0,behavior:'smooth'});
 var cs=document.querySelectorAll('.post-container[data-post-id]'),el=null;
 for(var i=0;i<cs.length;i++)if(cs[i].getAttribute('data-post-id')===latestId){el=cs[i];break;}
 if(!el)return window.scrollTo({top:0,behavior:'smooth'});
-if(el.closest('#bb-archive-section')&&!sec.classList.contains('open')){sec.classList.add('open');syncArchiveBtn();}
+revealOlder(el);
 setTimeout(function(){if(document.body.contains(el))el.scrollIntoView({behavior:'smooth',block:'center'});},60);
 }
 
