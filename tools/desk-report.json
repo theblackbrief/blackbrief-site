@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 15,
+  "politics": 16,
   "world": 21,
-  "money": 20,
-  "tech": 21,
-  "anomaly": 15
+  "money": 21,
+  "tech": 20,
+  "anomaly": 14
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,9 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
+  "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant",
+  "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
   "/politics (words)  @LeadingReport: U.S. court finds FBI violated surveillance laws in searches involving Americans, per Reuters.",
   "/money (words)  New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
   "/anomaly (words)  Declassified 1947 military weather tests in Project Cirrus accidentally caused a seeded hurricane to slam int…",
@@ -36,10 +39,7 @@
   "/anomaly (words)  It's looking like a COVID Christmas as the mutated Perijove variant spreads across the US",
   "/tech (words)  US Banks Suspect China Is Behind A Wave Of AI-Powered Cyberattacks. They Fear The Motive Goes Beyond Stealing…",
   "/politics (words)  @disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 20…",
-  "/politics (words)  @Polymarket: JUST IN: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9…",
-  "/world (words)  Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-  "/money (words)  Trump extended a diesel tax break. Did it actually lower prices?",
-  "/money (words)  Social Security may become insolvent sooner, researchers warn"
+  "/politics (words)  @Polymarket: JUST IN: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9…"
  ],
  "accounts_without_a_desk": [
   {

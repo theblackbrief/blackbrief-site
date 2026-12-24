@@ -1,4 +1,42 @@
 {
+ "18his62": {
+  "tries": 1,
+  "done": true,
+  "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+  "image": "",
+  "sum": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+  "pub": "CNBC",
+  "about": 1,
+  "ai": "November PCE inflation, the Fed's preferred gauge, hit 3.8% annually, above the 3.7% forecast, data showed Dec. 23. Core inflation reached 3.4%. CME FedWatch showed markets pricing an 85% chance of a quarter-point rate hike at the Fed's Jan. 26-27 meeting.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "3sp8wi"
+ },
+ "68nbd3": {
+  "tries": 1,
+  "done": true,
+  "title": "The U.S. Government Sent a Psychic After the Ark of the Covenant",
+  "image": "",
+  "sum": "A declassified 1988 U.S. government file shows a psychic was tasked with finding the Ark of the Covenant, but confirmed nothing about its location.",
+  "pub": "Yahoo News",
+  "about": 1,
+  "ai": "A declassified Project Sun Streak file shows that on Dec. 5, 1988, a remote viewer described a container within a container, wood, gold and silver, and a dark, wet underground site. The record doesn't show what the viewer knew beforehand or confirm the claims.",
+  "aiv": 1,
+  "desk": "politics",
+  "img": "vgfc2h"
+ },
+ "ijfwm": {
+  "tries": 1,
+  "done": true,
+  "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+  "image": "",
+  "sum": "Cloudflare said its security team saw a 3,000% increase in response calls this month, as AI drivers a surge in cyberattacks.",
+  "pub": "Business Insider",
+  "about": 1,
+  "aiv": 1,
+  "desk": "tech",
+  "img": "1dla0ll"
+ },
  "k7dsou": {
   "tries": 1,
   "done": true,
@@ -1094,44 +1132,5 @@
   "media": "",
   "desk": "anomaly",
   "img": "dw5d3o"
- },
- "l1dm88": {
-  "tries": 1,
-  "done": true,
-  "title": "Malware Used by Iran to Hack U.S. Water Utilities Was Likely Written by AI",
-  "image": "",
-  "desk": "tech",
-  "img": "115q7wg",
-  "sum": "Iran's Turntag malware hit 300+ U.S. water utility PLCs using basic Python tools, exploiting direct internet exposure rather than advanced intrusion techniques.",
-  "pub": "Yahoo News",
-  "about": 1,
-  "ai": "The Turntag malware targeted over 300 Rockwell Automation controllers in at least nine states, including at more than 100 water and wastewater utilities. A Georgia water system's pressure loss prompted a boil-water advisory. Dragos says humans ran the campaign.",
-  "aiv": 1
- },
- "2zu02m": {
-  "tries": 1,
-  "done": true,
-  "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-  "image": "",
-  "desk": "tech",
-  "img": "ffjzax",
-  "sum": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.",
-  "pub": "BleepingComputer",
-  "about": 1,
-  "ai": "Sources cited by NBC News say attackers accessed two internal Cyber Command networks. The Defense Department is probing possible unauthorized activity in an unclassified development environment and says it has found no impact on classified networks.",
-  "aiv": 1
- },
- "c984w8": {
-  "tries": 1,
-  "done": true,
-  "title": "Ebola outbreak in Congo tops 13,000 confirmed cases, health authorities say",
-  "image": "",
-  "desk": "anomaly",
-  "img": "9v9jsr",
-  "sum": "KINSHASA, Congo (AP) — The fast-moving Ebola outbreak in eastern Congo has topped 13,000 confirmed cases, government data showed Friday, as violence continues to obstruct efforts to contain the diseas...",
-  "pub": "Yahoo News",
-  "about": 1,
-  "ai": "Congo's Health Ministry data showed 13,037 cases on Dec. 11, and nearly half of those infected have died. The WHO chief has urged the U.N. to demand a truce in eastern Congo, calling violence the biggest obstacle to controlling the epidemic.",
-  "aiv": 1
  }
 }
