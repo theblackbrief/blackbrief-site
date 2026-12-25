@@ -1,4 +1,28 @@
 {
+ "1euy5ut": {
+  "tries": 1,
+  "done": true,
+  "title": "Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
+  "image": "",
+  "sum": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the ne…",
+  "pub": "The Hill",
+  "about": 1,
+  "aitries": 1,
+  "desk": "world",
+  "img": "1ms7qq9"
+ },
+ "g6rt24": {
+  "tries": 1,
+  "done": true,
+  "title": "Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
+  "image": "",
+  "sum": "A Sacramento bankruptcy clinic is booked until March as households grapple with medical debt, rising living costs and lost income.",
+  "pub": "Yahoo! Finance",
+  "about": 1,
+  "aitries": 1,
+  "desk": "money",
+  "img": "d7ea1r"
+ },
  "q9ci37": {
   "tries": 1,
   "done": true,
@@ -1116,25 +1140,5 @@
   "img": "1pkoop2",
   "atries": 3,
   "aitries": 3
- },
- "1g43lti": {
-  "tries": 1,
-  "done": true,
-  "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
-  "image": "",
-  "desk": "tech",
-  "img": "2me06q",
-  "sum": "Chinese-speaking hackers used an AI tool to compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.",
-  "about": 1,
-  "aiv": 1
- },
- "1ok4vt7": {
-  "tries": 1,
-  "done": true,
-  "title": "@AP: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community Friday, police said.",
-  "image": "",
-  "media": "video",
-  "desk": "world",
-  "img": "qqhgyb"
  }
 }

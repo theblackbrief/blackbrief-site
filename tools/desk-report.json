@@ -4,8 +4,8 @@
   "unfiled": 8,
   "politics": 16,
   "world": 21,
-  "money": 22,
-  "tech": 20,
+  "money": 23,
+  "tech": 19,
   "anomaly": 13
  },
  "filed_by": {
@@ -15,6 +15,8 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
+  "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
   "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
   "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
   "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant",
@@ -37,9 +39,7 @@
   "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
   "/tech (words)  Astronauts need armed guards because space isn't safe, Nasa claims",
   "/tech (words)  Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
-  "/anomaly (words)  It's looking like a COVID Christmas as the mutated Perijove variant spreads across the US",
-  "/tech (words)  US Banks Suspect China Is Behind A Wave Of AI-Powered Cyberattacks. They Fear The Motive Goes Beyond Stealing…",
-  "/politics (words)  @disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 20…"
+  "/anomaly (words)  It's looking like a COVID Christmas as the mutated Perijove variant spreads across the US"
  ],
  "accounts_without_a_desk": [
   {
@@ -73,13 +73,6 @@
    "filed_by_words": [
     "money",
     "anomaly"
-   ]
-  },
-  {
-   "handle": "@ap",
-   "posts": 1,
-   "filed_by_words": [
-    "world"
    ]
   },
   {
