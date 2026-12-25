@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 16,
+  "politics": 17,
   "world": 21,
   "money": 23,
   "tech": 19,
-  "anomaly": 13
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
   "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
   "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
   "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
@@ -38,8 +39,7 @@
   "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…",
   "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
   "/tech (words)  Astronauts need armed guards because space isn't safe, Nasa claims",
-  "/tech (words)  Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
-  "/anomaly (words)  It's looking like a COVID Christmas as the mutated Perijove variant spreads across the US"
+  "/tech (words)  Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing."
  ],
  "accounts_without_a_desk": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "handle": "@leadingreport",
-   "posts": 4,
+   "posts": 5,
    "filed_by_words": [
     "politics"
    ]
