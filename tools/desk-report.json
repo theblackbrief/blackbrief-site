@@ -4,9 +4,9 @@
   "unfiled": 8,
   "politics": 16,
   "world": 21,
-  "money": 21,
+  "money": 22,
   "tech": 20,
-  "anomaly": 14
+  "anomaly": 13
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
   "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
   "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant",
   "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
@@ -38,8 +39,7 @@
   "/tech (words)  Cyberattacks Keep Raising Alarm. CEOs Are Now Reportedly Printing Key Documents to Have Paper Backing.",
   "/anomaly (words)  It's looking like a COVID Christmas as the mutated Perijove variant spreads across the US",
   "/tech (words)  US Banks Suspect China Is Behind A Wave Of AI-Powered Cyberattacks. They Fear The Motive Goes Beyond Stealing…",
-  "/politics (words)  @disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 20…",
-  "/politics (words)  @Polymarket: JUST IN: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9…"
+  "/politics (words)  @disclosetv: NEW - Trump's self-deportation program recorded fewer than 200,000 self-deportations from May 20…"
  ],
  "accounts_without_a_desk": [
   {
@@ -94,13 +94,6 @@
    "posts": 1,
    "filed_by_words": [
     "money"
-   ]
-  },
-  {
-   "handle": "@dougamacgregor",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
    ]
   },
   {

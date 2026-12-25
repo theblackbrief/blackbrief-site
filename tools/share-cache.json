@@ -1,4 +1,17 @@
 {
+ "q9ci37": {
+  "tries": 1,
+  "done": true,
+  "title": "Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
+  "image": "",
+  "sum": "The company faces NYSE delisting after its market value plunged, raising bankruptcy concerns amid debt and streaming competition.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "Phoenix-based Cable One's average market value fell below the NYSE's $15 million minimum. The Sparklight owner, which has about $3.55 billion in debt, may seek a review of the decision. Shares closed Dec. 23 at $2.51, down about 98% in 2026.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "1seps3a"
+ },
  "18his62": {
   "tries": 1,
   "done": true,
@@ -1123,14 +1136,5 @@
   "media": "video",
   "desk": "world",
   "img": "qqhgyb"
- },
- "1fpkx82": {
-  "tries": 1,
-  "done": true,
-  "title": "@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.",
-  "image": "",
-  "media": "",
-  "desk": "anomaly",
-  "img": "dw5d3o"
  }
 }

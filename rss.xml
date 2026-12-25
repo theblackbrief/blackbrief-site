@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 24 Dec 2026 05:18:43 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:20:15 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms</title>
+   <link>https://theblackbrief.com/p/q9ci37/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/q9ci37/</guid>
+   <pubDate>Fri, 25 Dec 2026 02:20:15 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://nypost.com/2026/12/24/business/cable-giant-serving-nearly-1m-customers-in-24-states-delisted-by-nyse-as-bankruptcy-looms/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/q9ci37/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>10-year Treasury yield rises to 5.02% as inflation remains elevated</title>
    <link>https://theblackbrief.com/p/18his62/</link>
@@ -822,15 +830,6 @@
    <pubDate>Sat, 12 Dec 2026 00:21:30 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;@AP: A 19-year-old armed with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and injured a second outside of a Milwaukee mosque in a “targeted attack” on the Muslim community Friday, police said.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/ap/status/2131527660450783434?a=vqaKa_PBSaZIJEAld4w&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ok4vt7/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.</title>
-   <link>https://theblackbrief.com/p/1fpkx82/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1fpkx82/</guid>
-   <pubDate>Fri, 11 Dec 2026 22:22:02 GMT</pubDate>
-   <category>anomaly</category>
-   <category>ai</category>
-   <description>&lt;p&gt;@DougAMacgregor: BREAKING: State of Emergency declared in Maryland.&lt;/p&gt;&lt;p&gt;/anomaly // #ai // &lt;a href=&quot;https://x.com/dougamacgregor/status/2131501278211797180?a=cJ_S7cwzEqU_O_MapjI&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1fpkx82/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
