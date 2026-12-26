@@ -1,20 +1,21 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 7,
+  "unfiled": 8,
   "politics": 16,
-  "world": 23,
+  "world": 22,
   "money": 22,
   "tech": 20,
   "anomaly": 12
  },
  "filed_by": {
   "you": 0,
-  "account": 1,
+  "account": 0,
   "words": 92,
   "words_over_account": 0
  },
  "newest": [
+  "unfiled (-)  Iraq puts nationwide security forces on highest alert after militia threat",
   "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
   "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
   "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
@@ -38,8 +39,7 @@
   "/world (words)  Trump admin clamps down on info to amp up the anxiety on next military target: insider",
   "/money (words)  Stocks were supposed to have a great year in 2026. What happened?",
   "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
-  "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
-  "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure"
+  "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows"
  ],
  "accounts_without_a_desk": [
   {

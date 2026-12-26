@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 15:34:30 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 17:43:34 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Iraq puts nationwide security forces on highest alert after militia threat</title>
+   <link>https://theblackbrief.com/p/1rcn1rc/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1rcn1rc/</guid>
+   <pubDate>Sat, 26 Dec 2026 17:43:34 GMT</pubDate>
+   <description>&lt;p&gt;Iraq puts nationwide security forces on highest alert after militia threat&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004&quot;&gt;read on cbc.ca »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1rcn1rc/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences</title>
    <link>https://theblackbrief.com/p/64w8f0/</link>
@@ -821,14 +828,6 @@
    <pubDate>Sun, 13 Dec 2026 15:42:15 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow&quot;&gt;read on foxweather.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/4rad16/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@HormuzLetter: BREAKING: Ben Gvir declares he will &quot;paralyze&quot; all of Israel. Meanwhile, Netanyahu now says &quot;We've only just begun,&quot; after telling Eisenkot to h…</title>
-   <link>https://theblackbrief.com/p/d6qyba/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/d6qyba/</guid>
-   <pubDate>Sun, 13 Dec 2026 05:09:00 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;@HormuzLetter: BREAKING: Ben Gvir declares he will &amp;quot;paralyze&amp;quot; all of Israel. Meanwhile, Netanyahu now says &amp;quot;We've only just begun,&amp;quot; after telling Eisenkot to his face that he will set the streets on fire.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/hormuzletter/status/2131935771107995878?a=2xEyKTS8P6GnTVgkAmw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/d6qyba/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
