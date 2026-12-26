@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 25 Dec 2026 15:00:21 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:31:59 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>uawire.org</title>
+   <link>https://theblackbrief.com/p/10exs8p/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/10exs8p/</guid>
+   <pubDate>Sat, 26 Dec 2026 00:31:59 GMT</pubDate>
+   <description>&lt;p&gt;uawire.org&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://uawire.org/putin-sets-russia-s-2027-conscription-target-at-286-000-up-from-261-000-in-2026&quot;&gt;read on uawire.org »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/10exs8p/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per federal law.</title>
    <link>https://theblackbrief.com/p/15hjq3s/</link>
@@ -821,14 +828,6 @@
    <pubDate>Sat, 12 Dec 2026 15:12:45 GMT</pubDate>
    <category>urgent</category>
    <description>&lt;p&gt;Andy Burnham refuses to rule out conscription as Brits urged 'get ready for WW3'&lt;/p&gt;&lt;p&gt;#urgent // &lt;a href=&quot;https://www.aol.co.uk/articles/andy-burnham-refuses-rule-conscription-114100000.html&quot;&gt;read on aol.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1cuk3em/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Trump signs national security memo requiring upgrades to federal cyber networks</title>
-   <link>https://theblackbrief.com/p/1ba8ugi/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1ba8ugi/</guid>
-   <pubDate>Sat, 12 Dec 2026 15:12:18 GMT</pubDate>
-   <category>politics</category>
-   <description>&lt;p&gt;Trump signs national security memo requiring upgrades to federal cyber networks&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://www.politico.com/news/2026/12/11/trump-cyber-national-security-memorandum-01208080&quot;&gt;read on politico.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ba8ugi/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
