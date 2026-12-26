@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 7,
   "politics": 16,
-  "world": 22,
+  "world": 23,
   "money": 22,
   "tech": 20,
-  "anomaly": 13
+  "anomaly": 12
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
   "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
   "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
   "/anomaly (words)  Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
@@ -38,18 +39,16 @@
   "/money (words)  Stocks were supposed to have a great year in 2026. What happened?",
   "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
   "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
-  "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure",
-  "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack"
+  "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 7,
+   "posts": 6,
    "filed_by_words": [
     "money",
     "politics",
-    "tech",
-    "anomaly"
+    "tech"
    ]
   },
   {
@@ -114,6 +113,13 @@
    "posts": 1,
    "filed_by_words": [
     "tech"
+   ]
+  },
+  {
+   "handle": "@newswire_us",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   },
   {

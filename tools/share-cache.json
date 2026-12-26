@@ -1,4 +1,13 @@
 {
+ "64w8f0": {
+  "tries": 1,
+  "done": true,
+  "title": "@NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "1kwn945"
+ },
  "2p0xs5": {
   "tries": 1,
   "done": true,
@@ -16,7 +25,7 @@
   "sum": "“The first step is to determine whether you’re dealing with a debt problem or an income shortfall.”",
   "pub": "Yahoo! Finance",
   "about": 1,
-  "aitries": 2,
+  "aitries": 3,
   "img": "omp23p"
  },
  "aj9jyi": {
@@ -1137,14 +1146,5 @@
   "media": "video",
   "desk": "world",
   "img": "uzlh7x"
- },
- "1w36zw6": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.",
-  "image": "",
-  "media": "",
-  "desk": "anomaly",
-  "img": "gay6ol"
  }
 }

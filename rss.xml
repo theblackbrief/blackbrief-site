@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 14:20:45 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 15:34:30 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences</title>
+   <link>https://theblackbrief.com/p/64w8f0/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/64w8f0/</guid>
+   <pubDate>Sat, 26 Dec 2026 15:34:30 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/NewsWire_US/status/2136840171782128023?M5=8FNJWocy8UIZycmRFyQ&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/64w8f0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S. Navy warships spotted just 12 kilometers off the…</title>
    <link>https://theblackbrief.com/p/2p0xs5/</link>
@@ -821,14 +829,6 @@
    <pubDate>Sun, 13 Dec 2026 05:09:00 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;@HormuzLetter: BREAKING: Ben Gvir declares he will &amp;quot;paralyze&amp;quot; all of Israel. Meanwhile, Netanyahu now says &amp;quot;We've only just begun,&amp;quot; after telling Eisenkot to his face that he will set the streets on fire.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/hormuzletter/status/2131935771107995878?a=2xEyKTS8P6GnTVgkAmw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/d6qyba/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.</title>
-   <link>https://theblackbrief.com/p/1w36zw6/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1w36zw6/</guid>
-   <pubDate>Sun, 13 Dec 2026 04:10:06 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/polymarket/status/2131940610000970042?a=8FujUoL8GiPFuF4_fgw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1w36zw6/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
