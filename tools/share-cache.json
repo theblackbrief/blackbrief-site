@@ -1,4 +1,17 @@
 {
+ "n1ddbx": {
+  "tries": 1,
+  "done": true,
+  "title": "Iran threatens to destroy US artificial intelligence centers",
+  "image": "",
+  "sum": "The President said that the country will 'not be around for too long' if they don't when speaking to reporters at Mar-a-Lago on Christmas Eve.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "In a Dec. 25 message, Revolutionary Guard General Hossein Mohebbi warned that US-linked AI centers in the region would be destroyed if hostilities continue. His threat followed President Trump's Dec. 24 warning that Iran \"better behave\" or not be around long.",
+  "aiv": 1,
+  "desk": "tech",
+  "img": "rpggvz"
+ },
  "aogjs9": {
   "tries": 1,
   "done": true,
@@ -1132,15 +1145,5 @@
   "img": "uyvenf",
   "atries": 3,
   "aitries": 3
- },
- "i1pqaj": {
-  "tries": 1,
-  "done": true,
-  "title": "Trump, Rubio could approve US military operation to overthrow Cuban government this month",
-  "image": "",
-  "desk": "world",
-  "img": "m81sg8",
-  "atries": 3,
-  "aiv": 1
  }
 }

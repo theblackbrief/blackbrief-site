@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 7,
   "politics": 16,
-  "world": 22,
+  "world": 21,
   "money": 23,
-  "tech": 20,
+  "tech": 21,
   "anomaly": 12
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Iran threatens to destroy US artificial intelligence centers",
   "/tech (words)  @Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers",
   "/world (words)  Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
   "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
@@ -38,8 +39,7 @@
   "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack",
   "/money (words)  @TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in…",
   "/politics (words)  FBI Staff Redact Russia- and 2016-Era Records Ahead of Democratic Takeover of Congress",
-  "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
-  "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…"
+  "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%"
  ],
  "accounts_without_a_desk": [
   {

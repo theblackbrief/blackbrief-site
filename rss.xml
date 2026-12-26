@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 00:36:09 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 13:56:32 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Iran threatens to destroy US artificial intelligence centers</title>
+   <link>https://theblackbrief.com/p/n1ddbx/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/n1ddbx/</guid>
+   <pubDate>Sat, 26 Dec 2026 13:56:32 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;Iran threatens to destroy US artificial intelligence centers&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.dailymail.com/news/us-politics/article-16394527/Iran-threatens-destroy-US-artificial-intelligence-centers.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/n1ddbx/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers</title>
    <link>https://theblackbrief.com/p/aogjs9/</link>
@@ -821,14 +829,6 @@
    <pubDate>Sun, 13 Dec 2026 00:57:47 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/&quot;&gt;read on thehill.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1sefj1j/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Trump, Rubio could approve US military operation to overthrow Cuban government this month</title>
-   <link>https://theblackbrief.com/p/i1pqaj/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/i1pqaj/</guid>
-   <pubDate>Sat, 12 Dec 2026 16:04:35 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;Trump, Rubio could approve US military operation to overthrow Cuban government this month&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.msn.com/en-ca/news/other/trump-rubio-could-approve-us-military-operation-to-overthrow-cuban-government-this-month/ar-AA2joLAm&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/i1pqaj/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
