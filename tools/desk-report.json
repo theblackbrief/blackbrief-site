@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 7,
   "politics": 16,
-  "world": 23,
+  "world": 22,
   "money": 23,
-  "tech": 19,
+  "tech": 20,
   "anomaly": 12
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  @Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers",
   "/world (words)  Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
   "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
   "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
@@ -38,19 +39,17 @@
   "/money (words)  @TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in…",
   "/politics (words)  FBI Staff Redact Russia- and 2016-Era Records Ahead of Democratic Takeover of Congress",
   "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
-  "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…",
-  "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin"
+  "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@polymarket",
-   "posts": 8,
+   "posts": 7,
    "filed_by_words": [
     "money",
     "politics",
     "tech",
-    "anomaly",
-    "world"
+    "anomaly"
    ]
   },
   {
@@ -98,6 +97,13 @@
   },
   {
    "handle": "@kalshi",
+   "posts": 1,
+   "filed_by_words": [
+    "tech"
+   ]
+  },
+  {
+   "handle": "@kalshi_finance",
    "posts": 1,
    "filed_by_words": [
     "tech"

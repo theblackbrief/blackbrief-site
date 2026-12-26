@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 00:32:11 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 00:36:09 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers</title>
+   <link>https://theblackbrief.com/p/aogjs9/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/aogjs9/</guid>
+   <pubDate>Sat, 26 Dec 2026 00:36:09 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;@Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://x.com/Kalshi_Finance/status/2136540520658706673?I9=8y3QQ0kYZsKNZWkdZQo&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/aogjs9/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report</title>
    <link>https://theblackbrief.com/p/1lr2zf5/</link>
@@ -821,14 +829,6 @@
    <pubDate>Sat, 12 Dec 2026 16:04:35 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;Trump, Rubio could approve US military operation to overthrow Cuban government this month&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.msn.com/en-ca/news/other/trump-rubio-could-approve-us-military-operation-to-overthrow-cuban-government-this-month/ar-AA2joLAm&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/i1pqaj/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@Polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.</title>
-   <link>https://theblackbrief.com/p/co8run/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/co8run/</guid>
-   <pubDate>Sat, 12 Dec 2026 15:55:45 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;@Polymarket: BREAKING: Britain’s leading nuclear research agency suffers major cyberattack.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/polymarket/status/2131769055920976102?a=C4J17XA2xkNswWaX9Oo&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/co8run/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
