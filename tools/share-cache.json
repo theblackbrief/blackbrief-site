@@ -1,4 +1,15 @@
 {
+ "tgllva": {
+  "tries": 1,
+  "done": true,
+  "title": "Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
+  "image": "",
+  "sum": "“The first step is to determine whether you’re dealing with a debt problem or an income shortfall.”",
+  "pub": "Yahoo! Finance",
+  "about": 1,
+  "aitries": 1,
+  "img": "omp23p"
+ },
  "aj9jyi": {
   "tries": 1,
   "done": true,
@@ -7,7 +18,7 @@
   "sum": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people. Congo’s Health Ministry reports 7,021 deaths out of 13,946 confirmed cases in the fastest-growing Ebola outbreak on record.",
   "pub": "AP News",
   "about": 1,
-  "aitries": 1,
+  "aitries": 2,
   "desk": "anomaly",
   "img": "wkwim9"
  },
@@ -1137,15 +1148,6 @@
   "sum": "CNBC’s All-America Economic Survey found voter approval of Trump’s handling of inflation and the cost of living fell to a record low.",
   "pub": "CNBC",
   "about": 1,
-  "aiv": 1
- },
- "ld9lty": {
-  "tries": 1,
-  "done": true,
-  "title": "Thought airfare was awful this year? Get ready for the 'Big Squeeze.'",
-  "image": "",
-  "img": "18266o5",
-  "atries": 3,
   "aiv": 1
  }
 }
