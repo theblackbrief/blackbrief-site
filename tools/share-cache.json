@@ -1,4 +1,16 @@
 {
+ "aj9jyi": {
+  "tries": 1,
+  "done": true,
+  "title": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
+  "image": "",
+  "sum": "The death toll in Congo’s Ebola outbreak has surpassed 7,000 people. Congo’s Health Ministry reports 7,021 deaths out of 13,946 confirmed cases in the fastest-growing Ebola outbreak on record.",
+  "pub": "AP News",
+  "about": 1,
+  "aitries": 1,
+  "desk": "anomaly",
+  "img": "wkwim9"
+ },
  "n1ddbx": {
   "tries": 1,
   "done": true,
@@ -1135,15 +1147,5 @@
   "img": "18266o5",
   "atries": 3,
   "aiv": 1
- },
- "1sefj1j": {
-  "tries": 1,
-  "done": true,
-  "title": "Multiple states take health insurance marketplaces offline over ‘unusual’ cyber activity",
-  "image": "",
-  "desk": "tech",
-  "img": "uyvenf",
-  "atries": 3,
-  "aitries": 3
  }
 }
