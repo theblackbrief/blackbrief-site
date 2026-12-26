@@ -3,8 +3,8 @@
  "desks": {
   "unfiled": 7,
   "politics": 16,
-  "world": 21,
-  "money": 23,
+  "world": 22,
+  "money": 22,
   "tech": 20,
   "anomaly": 13
  },
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
   "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
   "/anomaly (words)  Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
   "/tech (words)  Iran threatens to destroy US artificial intelligence centers",
@@ -38,8 +39,7 @@
   "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
   "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows",
   "/politics (words)  Contradicting Trump, 2 top Dems on intel panels say midterm elections were secure",
-  "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack",
-  "/money (words)  @TheInsiderPaper: BREAKING: Americans who break even gambling in 2026 could still owe thousands of dollars in…"
+  "/tech (words)  Warning to all iPhone users about 'extremely sophisticated' attack"
  ],
  "accounts_without_a_desk": [
   {
@@ -86,6 +86,13 @@
    "posts": 1,
    "filed_by_words": [
     "money"
+   ]
+  },
+  {
+   "handle": "@hormuzreport",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
    ]
   },
   {

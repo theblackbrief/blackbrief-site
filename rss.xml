@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 26 Dec 2026 13:57:36 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:20:45 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S. Navy warships spotted just 12 kilometers off the…</title>
+   <link>https://theblackbrief.com/p/2p0xs5/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/2p0xs5/</guid>
+   <pubDate>Sat, 26 Dec 2026 14:20:45 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S. Navy warships spotted just 12 kilometers off the island’s coast, according to footage verified by Reuters. This comes after Flightradar24 tracked up to 20 U.S. Air Force refueling…&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/HormuzReport/status/2136824337642754409?9W=Kfn-gLtxcpnkC3FiHsA&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/2p0xs5/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022</title>
    <link>https://theblackbrief.com/p/tgllva/</link>
@@ -821,14 +829,6 @@
    <pubDate>Sun, 13 Dec 2026 04:10:06 GMT</pubDate>
    <category>anomaly</category>
    <description>&lt;p&gt;@Polymarket: BREAKING: New COVID-19 variant causing “razor-blade” sore throats is rapidly spreading across the U.S.&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/polymarket/status/2131940610000970042?a=8FujUoL8GiPFuF4_fgw&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1w36zw6/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows</title>
-   <link>https://theblackbrief.com/p/aeo33t/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/aeo33t/</guid>
-   <pubDate>Sun, 13 Dec 2026 00:58:30 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.msn.com/en-us/news/other/trump-s-approval-rating-on-inflation-just-hit-a-new-all-time-low-cnbc-survey-shows/ar-AA2joQH4&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/aeo33t/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
