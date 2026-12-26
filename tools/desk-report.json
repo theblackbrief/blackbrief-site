@@ -1,9 +1,9 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 9,
+  "unfiled": 7,
   "politics": 16,
-  "world": 21,
+  "world": 23,
   "money": 23,
   "tech": 19,
   "anomaly": 12
@@ -11,11 +11,12 @@
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 90,
+  "words": 92,
   "words_over_account": 0
  },
  "newest": [
-  "unfiled (-)  https://uawire.org/putin-sets-russia-s-2027-conscription-target-at-286-000-up-from-261-000-in-2026",
+  "/world (words)  Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
+  "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
   "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
   "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
   "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
@@ -38,8 +39,7 @@
   "/politics (words)  FBI Staff Redact Russia- and 2016-Era Records Ahead of Democratic Takeover of Congress",
   "/tech (words)  @Kalshi: BREAKING: Google searches for \"Can't afford food\" surge over 5,000%",
   "/money (words)  @Polymarket: JUST IN: For the first time since the Great Depression, U.S. workers’ combined compensation acco…",
-  "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin",
-  "/tech (words)  Astronauts need armed guards because space isn't safe, Nasa claims"
+  "/world (words)  Kushner: US won’t protect Ukraine unless Europe makes deal with Putin"
  ],
  "accounts_without_a_desk": [
   {
