@@ -1,4 +1,13 @@
 {
+ "mhurs7": {
+  "tries": 1,
+  "done": true,
+  "title": "@LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institute for Family Studies researchers Brad Wilcox and Grant Bailey.",
+  "image": "",
+  "media": "",
+  "desk": "tech",
+  "img": "48ip5p"
+ },
  "gozy82": {
   "tries": 1,
   "done": true,
@@ -1138,19 +1147,6 @@
   "img": "27p1h9",
   "sum": "Microsoft and Meta suffered widespread outages in the past 24 hours that disrupted services for users of Instagram, WhatsApp and Microsoft’s Azure platform.",
   "about": 1,
-  "aiv": 1
- },
- "1o276ix": {
-  "tries": 1,
-  "done": true,
-  "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-  "image": "",
-  "desk": "politics",
-  "img": "dpu9zp",
-  "sum": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-  "pub": "CNBC",
-  "about": 1,
-  "ai": "Trump signaled on Dec. 13 in Florida that he would veto a defense bill curbing military operations against Iran, but announced no decision to resume strikes. On Dec. 10, the House voted 213–208 to withdraw forces from the conflict unless Congress approves.",
   "aiv": 1
  }
 }
