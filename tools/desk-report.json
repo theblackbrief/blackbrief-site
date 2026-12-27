@@ -5,8 +5,8 @@
   "politics": 16,
   "world": 22,
   "money": 22,
-  "tech": 20,
-  "anomaly": 12
+  "tech": 21,
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/tech (words)  Ransomware threat knocks 121 state government websites offline",
   "unfiled (-)  Iraq puts nationwide security forces on highest alert after militia threat",
   "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
   "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
@@ -38,8 +39,7 @@
   "/money (words)  Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
   "/world (words)  Trump admin clamps down on info to amp up the anxiety on next military target: insider",
   "/money (words)  Stocks were supposed to have a great year in 2026. What happened?",
-  "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…",
-  "/money (words)  NYC prices have risen 21% faster than US average since Mamdani took over, data shows"
+  "/money (words)  @BitcoinNewsCom: 🇨🇦 CANADIAN BANKS RUN OUT OF CASH AFTER GOV TELLS CITIZENS TO GET SMALL BILLS INCASE OF CY…"
  ],
  "accounts_without_a_desk": [
   {

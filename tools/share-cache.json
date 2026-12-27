@@ -1,4 +1,16 @@
 {
+ "1kkb42b": {
+  "tries": 1,
+  "done": true,
+  "title": "Ransomware threat knocks 121 state government websites offline",
+  "image": "",
+  "sum": "A cyberattack left 121 Rajasthan government websites inaccessible for a second day, disrupting services and property registrations. Officials said no data was stolen, while investigators examined the motive and cybersecurity teams began restoring portals.",
+  "pub": "ETCFO",
+  "about": 1,
+  "aiv": 1,
+  "desk": "tech",
+  "img": "jacx2y"
+ },
  "1rcn1rc": {
   "tries": 1,
   "done": true,
@@ -1136,18 +1148,5 @@
   "pub": "AP News",
   "about": 1,
   "aitries": 3
- },
- "4rad16": {
-  "tries": 1,
-  "done": true,
-  "title": "Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow",
-  "image": "",
-  "desk": "anomaly",
-  "img": "19ai266",
-  "sum": "A sprawling El Niño-driven system continues to threaten Florida with severe thunderstorms and flash flooding before bringing wind-driven rain to the East Coast and the chance for accumulating snow in the Midwest and Great Lakes.",
-  "pub": "FOX Weather",
-  "about": 1,
-  "ai": "Florida faces severe storms, possible isolated tornadoes and flash flooding, while the East Coast could see heavy rain and gusts up to 50 mph. The FOX Forecast Center expects snow from Arkansas to Michigan, with 3 to 5 inches possible in spots.",
-  "aiv": 1
  }
 }
