@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 04:16:19 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 15:35:50 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Americans Spent 5% More This Christmas... Until You Take Out Inflation</title>
+   <link>https://theblackbrief.com/p/1bdjhwq/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1bdjhwq/</guid>
+   <pubDate>Sun, 27 Dec 2026 15:35:50 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;Americans Spent 5% More This Christmas... Until You Take Out Inflation&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.zerohedge.com/personal-finance/americans-spent-5-more-christmas-until-you-take-out-inflation&quot;&gt;read on zerohedge.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1bdjhwq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institute for Family Studies researchers Brad Wilcox and G…</title>
    <link>https://theblackbrief.com/p/mhurs7/</link>
@@ -822,14 +830,6 @@
    <pubDate>Mon, 14 Dec 2026 21:58:30 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1bffywy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Microsoft and Meta products, including Instagram and WhatsApp, suffer outages</title>
-   <link>https://theblackbrief.com/p/p1fnb0/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/p1fnb0/</guid>
-   <pubDate>Mon, 14 Dec 2026 14:03:45 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;Microsoft and Meta products, including Instagram and WhatsApp, suffer outages&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk&quot;&gt;read on cnn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/p1fnb0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

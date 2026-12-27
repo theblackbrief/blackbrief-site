@@ -1,4 +1,16 @@
 {
+ "1bdjhwq": {
+  "tries": 1,
+  "done": true,
+  "title": "Americans Spent 5% More This Christmas... Until You Take Out Inflation",
+  "image": "",
+  "pub": "ZeroHedge",
+  "about": 1,
+  "ai": "Visa reported Dec. 22 that U.S. holiday spending grew 5% in the seven weeks from Nov. 1, but its economist Michael Brown put inflation-adjusted growth at 1.7%. Online sales rose 9.8%, while physical stores gained 3.2%.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "1wjgv98"
+ },
  "mhurs7": {
   "tries": 1,
   "done": true,
@@ -1136,17 +1148,6 @@
   "pub": "Daily Mail",
   "about": 1,
   "ai": "An X account called Skynet, known for memes and crypto posts, set the shutdown for 9:25 a.m. ET on Dec. 15. No credible information supports it. Meta and Microsoft outages, which the companies blamed on internal faults, fueled concern.",
-  "aiv": 1
- },
- "p1fnb0": {
-  "tries": 1,
-  "done": true,
-  "title": "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
-  "image": "",
-  "desk": "tech",
-  "img": "27p1h9",
-  "sum": "Microsoft and Meta suffered widespread outages in the past 24 hours that disrupted services for users of Instagram, WhatsApp and Microsoft’s Azure platform.",
-  "about": 1,
   "aiv": 1
  }
 }
