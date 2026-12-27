@@ -6,13 +6,30 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 03:16:25 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 03:17:23 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Popular flu drug linked to worse outcomes for certain severely ill patients, study finds</title>
+   <link>https://theblackbrief.com/p/gozy82/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/gozy82/</guid>
+   <pubDate>Sun, 27 Dec 2026 03:17:23 GMT</pubDate>
+   <category>tech</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;Popular flu drug linked to worse outcomes for certain severely ill patients, study finds&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.foxnews.com/health/popular-flu-drug-linked-worse-outcomes-certain-severely-ill-patients-study-finds&quot;&gt;read on foxnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/gozy82/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
+  <item>
+   <title>Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge</title>
+   <link>https://theblackbrief.com/p/1fxd3sr/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1fxd3sr/</guid>
+   <pubDate>Sun, 27 Dec 2026 03:16:40 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://nypost.com/2026/12/26/us-news/santa-barbara-flu-cases-surge-as-deaths-across-california-hit-nearly-500/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1fxd3sr/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Ransomware threat knocks 121 state government websites offline</title>
    <link>https://theblackbrief.com/p/1kkb42b/</link>
@@ -813,22 +830,6 @@
    <pubDate>Mon, 14 Dec 2026 14:03:13 GMT</pubDate>
    <category>politics</category>
    <description>&lt;p&gt;'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html&quot;&gt;read on cnbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1o276ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Bond market closest in two years to triggering recession indicator</title>
-   <link>https://theblackbrief.com/p/17g7jy5/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/17g7jy5/</guid>
-   <pubDate>Mon, 14 Dec 2026 14:02:58 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;Bond market closest in two years to triggering recession indicator&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-last-week-oracle-results-on-tap/card/bond-market-closest-in-two-years-to-triggering-recession-indicator-bCfjvdfBwPe3e8UhZxM8&quot;&gt;read on marketwatch.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/17g7jy5/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Social Security Administration cuts off some computer connections from states amid cyberattacks</title>
-   <link>https://theblackbrief.com/p/rd5v63/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/rd5v63/</guid>
-   <pubDate>Sun, 13 Dec 2026 15:43:03 GMT</pubDate>
-   <category>politics</category>
-   <description>&lt;p&gt;Social Security Administration cuts off some computer connections from states amid cyberattacks&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930&quot;&gt;read on apnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/rd5v63/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

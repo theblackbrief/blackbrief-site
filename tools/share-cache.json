@@ -1,4 +1,30 @@
 {
+ "gozy82": {
+  "tries": 1,
+  "done": true,
+  "title": "Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
+  "image": "",
+  "sum": "A REMAP-CAP trial published in The Lancet found Tamiflu, or oseltamivir, showed no survival benefit and a possible signal of harm in critically ill flu patients.",
+  "pub": "Fox News",
+  "about": 1,
+  "ai": "A trial of 442 critically ill flu patients in 18 countries found Tamiflu did not help. By day 90, about 19%-20% of those given it had died vs. 14% without antivirals. Researchers urge a guidance review; Roche says the drug isn't approved for such patients.",
+  "aiv": 1,
+  "desk": "tech",
+  "img": "1s80fls"
+ },
+ "1fxd3sr": {
+  "tries": 1,
+  "done": true,
+  "title": "Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge",
+  "image": "",
+  "sum": "An unusually early and aggressive flu wave has killed 485 Californians and put more than 17,936 in the hospital this season.",
+  "pub": "California Post",
+  "about": 1,
+  "ai": "Cottage Health in Santa Barbara County says it treated more than 1,000 flu patients over 30 days, with one in four tested inpatients carrying the virus. California reported 485 flu deaths through Dec. 12. The provider urges residents to get vaccinated.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "xcvsg1"
+ },
  "1kkb42b": {
   "tries": 1,
   "done": true,
@@ -1126,27 +1152,5 @@
   "about": 1,
   "ai": "Trump signaled on Dec. 13 in Florida that he would veto a defense bill curbing military operations against Iran, but announced no decision to resume strikes. On Dec. 10, the House voted 213–208 to withdraw forces from the conflict unless Congress approves.",
   "aiv": 1
- },
- "17g7jy5": {
-  "tries": 1,
-  "done": true,
-  "title": "Bond market closest in two years to triggering recession indicator",
-  "image": "",
-  "desk": "money",
-  "img": "dnfa99",
-  "atries": 3,
-  "aitries": 3
- },
- "rd5v63": {
-  "tries": 1,
-  "done": true,
-  "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-  "image": "",
-  "desk": "politics",
-  "img": "1b0qxg0",
-  "sum": "The Social Security Administration has cut off computer connections from state unemployment insurance programs to protect its data from cyberattacks affecting state systems earlier this month.",
-  "pub": "AP News",
-  "about": 1,
-  "aitries": 3
  }
 }
