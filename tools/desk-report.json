@@ -2,9 +2,9 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 15,
+  "politics": 14,
   "world": 26,
-  "money": 20,
+  "money": 21,
   "tech": 21,
   "anomaly": 10
  },
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  Companies prep price hikes for everything from cars to food in 2027",
   "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
   "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
@@ -38,8 +39,7 @@
   "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
   "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
   "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
-  "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
-  "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated"
+  "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms"
  ],
  "accounts_without_a_desk": [
   {

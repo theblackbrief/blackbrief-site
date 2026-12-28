@@ -1,4 +1,17 @@
 {
+ "y51a0r": {
+  "tries": 1,
+  "done": true,
+  "title": "Companies prep price hikes for everything from cars to food in 2027",
+  "image": "",
+  "sum": "There are growing questions about whether businesses are simply passing their costs along because they believe customers have little choice but to pay.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "Finance chiefs expect a median 4% price rise in 2027, a survey of 488 executives by Duke and two Federal Reserve banks found. A manufacturers' group says 81% of members plan increases within a year. Firms cite higher freight, fuel and material costs.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "iyo50y"
+ },
  "1wzs88i": {
   "tries": 1,
   "done": true,
@@ -1115,19 +1128,6 @@
   "pub": "Manchester Evening News",
   "about": 1,
   "ai": "Air Chief Marshal Sir Richard Knighton used a Dec. 14 speech in London to urge a \"whole of society\" approach to resilience against Russia. He called the threat the most dangerous of his career and cited £50 million-backed colleges to build defence skills.",
-  "aiv": 1
- },
- "19u07n2": {
-  "tries": 1,
-  "done": true,
-  "title": "Aide Claims White House Offered ‘Absolutely Whatever They Want’ to Halt Epstein Bill Ahead of Trump Deadline",
-  "image": "",
-  "desk": "politics",
-  "img": "ki77ei",
-  "sum": "A congressional aide alleges the White House offered concessions to Republican senators to block legislation allowing legal challenges over withheld or redacted Epstein-related records.",
-  "pub": "International Business Times UK",
-  "about": 1,
-  "ai": "Raphaël Schreiber, an aide to GOP Rep. Thomas Massie, alleges the offer preceded the Senate's Dec. 2 passage; it is unverified. Trump has until Dec. 16 to sign or veto the bill, which would allow lawsuits over withheld records.",
   "aiv": 1
  }
 }
