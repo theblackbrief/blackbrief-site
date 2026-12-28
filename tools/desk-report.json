@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 8,
   "politics": 14,
-  "world": 25,
-  "money": 22,
+  "world": 26,
+  "money": 21,
   "tech": 21,
   "anomaly": 10
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 91,
-  "words_over_account": 0
+  "words": 90,
+  "words_over_account": 1
  },
  "newest": [
+  "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
   "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
   "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM",
   "/world (account)  @ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA",
@@ -38,8 +39,7 @@
   "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
   "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
   "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
-  "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant",
-  "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge"
+  "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant"
  ],
  "accounts_without_a_desk": [
   {

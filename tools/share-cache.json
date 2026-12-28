@@ -1,4 +1,13 @@
 {
+ "141ohkv": {
+  "tries": 1,
+  "done": true,
+  "title": "@unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to office in January 2025, more than any modern US president. Iraq, Iran, Nigeria, Somalia, Syria, Venezuela, Yemen and Ecuador have all been hit.",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "14pt34z"
+ },
  "1bp9b70": {
   "tries": 1,
   "done": true,
@@ -1120,19 +1129,5 @@
   "media": "",
   "desk": "money",
   "img": "qenx60"
- },
- "7el74y": {
-  "tries": 3,
-  "done": true,
-  "title": "A housing recession is taking hold, hurting both buyers and sellers",
-  "guess": true,
-  "desk": "money",
-  "img": "1idpi4g",
-  "sum": "Pressures are piling up across the country, from Atlanta to Seattle, exposing a housing market increasingly divided by geography and wealth.",
-  "pub": "The Seattle Times",
-  "about": 1,
-  "ai": "U.S. existing-home sales sank in November to their lowest since the aftermath of the 2008 crisis, with 30-year mortgage rates above 7%. Redfin estimates sellers outnumbered buyers by 73%, and Zillow expects sales to fall 5.4% in 2027.",
-  "aiv": 1,
-  "tidy": true
  }
 }
