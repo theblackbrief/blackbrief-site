@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 8,
   "politics": 14,
-  "world": 23,
+  "world": 24,
   "money": 22,
-  "tech": 22,
+  "tech": 21,
   "anomaly": 11
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS.",
   "/money (words)  Americans Spent 5% More This Christmas... Until You Take Out Inflation",
   "/tech (words)  @LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institut…",
   "/tech (words)  Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
@@ -38,14 +39,14 @@
   "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
   "/politics (words)  @LeadingReport: U.S. court finds FBI violated surveillance laws in searches involving Americans, per Reuters.",
   "/money (words)  New home sales plunge 11% to 4-year low as high mortgage rates keep market in slump",
-  "/anomaly (words)  Declassified 1947 military weather tests in Project Cirrus accidentally caused a seeded hurricane to slam int…",
-  "/politics (words)  FBI found in violation of surveillance rules, court ruling finds"
+  "/anomaly (words)  Declassified 1947 military weather tests in Project Cirrus accidentally caused a seeded hurricane to slam int…"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@leadingreport",
-   "posts": 6,
+   "posts": 7,
    "filed_by_words": [
+    "world",
     "tech",
     "politics"
    ]

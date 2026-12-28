@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 15:35:50 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 13:51:20 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS.</title>
+   <link>https://theblackbrief.com/p/14xdv5f/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/14xdv5f/</guid>
+   <pubDate>Mon, 28 Dec 2026 13:51:20 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS.&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/LeadingReport/status/2137482483159757130?9W=Gbvlnu0Wnh75odZd9yY&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/14xdv5f/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Americans Spent 5% More This Christmas... Until You Take Out Inflation</title>
    <link>https://theblackbrief.com/p/1bdjhwq/</link>
@@ -822,14 +830,6 @@
    <category>world</category>
    <category>urgent</category>
    <description>&lt;p&gt;Nato orders forces to prepare for Russian attack – as UK’s decimated defences hit ‘lowest point’ in decades&lt;/p&gt;&lt;p&gt;/world // #urgent // &lt;a href=&quot;https://www.thesun.co.uk/news/41389673/nato-russian-uk-china/&quot;&gt;read on thesun.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1x5x0lp/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster</title>
-   <link>https://theblackbrief.com/p/1bffywy/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1bffywy/</guid>
-   <pubDate>Mon, 14 Dec 2026 21:58:30 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1bffywy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
