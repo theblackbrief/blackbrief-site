@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 28 Dec 2026 13:52:04 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 14:38:20 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM</title>
+   <link>https://theblackbrief.com/p/1fzs3x8/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1fzs3x8/</guid>
+   <pubDate>Mon, 28 Dec 2026 14:38:20 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/disclosetv/status/2137550063798767687?2N=MYSvAKsGxuQMxicLhTg&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1fzs3x8/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA</title>
    <link>https://theblackbrief.com/p/1ghol8v/</link>
@@ -821,14 +829,6 @@
    <pubDate>Tue, 15 Dec 2026 00:29:24 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;Putin says “Satan II” nuclear missile now on duty ahead of G20&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.yahoo.com/news/politics/articles/putin-says-satan-ii-nuclear-144651514.html&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1t9u3ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Ecuador declares 90-day national emergency over El Niño-related storm damage</title>
-   <link>https://theblackbrief.com/p/grtp43/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/grtp43/</guid>
-   <pubDate>Mon, 14 Dec 2026 22:00:42 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;Ecuador declares 90-day national emergency over El Niño-related storm damage&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage&quot;&gt;read on euronews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/grtp43/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
