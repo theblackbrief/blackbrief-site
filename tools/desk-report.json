@@ -2,9 +2,9 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 8,
-  "politics": 14,
+  "politics": 15,
   "world": 26,
-  "money": 21,
+  "money": 20,
   "tech": 21,
   "anomaly": 10
  },
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
   "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
   "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM",
@@ -38,8 +39,7 @@
   "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
   "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
   "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
-  "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
-  "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant"
+  "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated"
  ],
  "accounts_without_a_desk": [
   {
@@ -53,7 +53,7 @@
   },
   {
    "handle": "@polymarket",
-   "posts": 6,
+   "posts": 5,
    "filed_by_words": [
     "money",
     "politics",
@@ -88,6 +88,13 @@
    "posts": 1,
    "filed_by_words": [
     "money"
+   ]
+  },
+  {
+   "handle": "@dmichaeltripi",
+   "posts": 1,
+   "filed_by_words": [
+    "politics"
    ]
   },
   {
