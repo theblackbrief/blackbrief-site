@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 28 Dec 2026 14:38:20 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 14:54:52 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@disclosetv: NOW - Trump calls the strikes against Cuba &quot;a flawless performance.&quot;</title>
+   <link>https://theblackbrief.com/p/1bp9b70/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1bp9b70/</guid>
+   <pubDate>Mon, 28 Dec 2026 14:54:52 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@disclosetv: NOW - Trump calls the strikes against Cuba &amp;quot;a flawless performance.&amp;quot;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/disclosetv/status/2137562243210334626?WB=P57QOTaA3GmseiLHNFY&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1bp9b70/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM</title>
    <link>https://theblackbrief.com/p/1fzs3x8/</link>
@@ -821,14 +829,6 @@
    <pubDate>Tue, 15 Dec 2026 00:29:50 GMT</pubDate>
    <category>money</category>
    <description>&lt;p&gt;A housing recession is taking hold, hurting both buyers and sellers&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.seattletimes.com/business/a-housing-recession-is-taking-hold-hurting-both-buyers-and-sellers/&quot;&gt;read on seattletimes.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/7el74y/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Putin says “Satan II” nuclear missile now on duty ahead of G20</title>
-   <link>https://theblackbrief.com/p/1t9u3ix/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1t9u3ix/</guid>
-   <pubDate>Tue, 15 Dec 2026 00:29:24 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;Putin says “Satan II” nuclear missile now on duty ahead of G20&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.yahoo.com/news/politics/articles/putin-says-satan-ii-nuclear-144651514.html&quot;&gt;read on yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1t9u3ix/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

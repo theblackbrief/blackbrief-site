@@ -15,6 +15,7 @@
   "words_over_account": 0
  },
  "newest": [
+  "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
   "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM",
   "/world (account)  @ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA",
   "/world (words)  @LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS.",
@@ -38,8 +39,7 @@
   "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms",
   "/money (words)  10-year Treasury yield rises to 5.02% as inflation remains elevated",
   "/politics (words)  The U.S. Government Sent a Psychic After the Ark of the Covenant",
-  "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
-  "/politics (words)  @LeadingReport: U.S. court finds FBI violated surveillance laws in searches involving Americans, per Reuters."
+  "/tech (words)  Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge"
  ],
  "accounts_without_a_desk": [
   {
@@ -62,7 +62,7 @@
   },
   {
    "handle": "@disclosetv",
-   "posts": 3,
+   "posts": 4,
    "filed_by_words": [
     "world",
     "politics"

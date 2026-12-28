@@ -1,4 +1,13 @@
 {
+ "1bp9b70": {
+  "tries": 1,
+  "done": true,
+  "title": "@disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
+  "image": "",
+  "media": "media",
+  "desk": "world",
+  "img": "1d0eabk"
+ },
  "1fzs3x8": {
   "tries": 1,
   "done": true,
@@ -1125,18 +1134,5 @@
   "ai": "U.S. existing-home sales sank in November to their lowest since the aftermath of the 2008 crisis, with 30-year mortgage rates above 7%. Redfin estimates sellers outnumbered buyers by 73%, and Zillow expects sales to fall 5.4% in 2027.",
   "aiv": 1,
   "tidy": true
- },
- "1t9u3ix": {
-  "tries": 1,
-  "done": true,
-  "title": "Putin says “Satan II” nuclear missile now on duty ahead of G20",
-  "image": "",
-  "desk": "world",
-  "img": "1lqih1z",
-  "sum": "The Sarmat will replace Cold War-era Soviet weapons that have been in service for decades.",
-  "pub": "Yahoo News",
-  "about": 1,
-  "ai": "In comments aired Dec. 13, Putin said Russia put the Sarmat intercontinental missile on combat duty months ago. The weapon has faced years of delays and failed tests. He is expected to address the G20 in Miami by video.",
-  "aiv": 1
  }
 }
