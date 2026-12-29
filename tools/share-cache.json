@@ -1,4 +1,17 @@
 {
+ "a5sjqn": {
+  "tries": 1,
+  "done": true,
+  "title": "The 2026 U.S. economy is a tale of haves and have-nots",
+  "image": "",
+  "sum": "Dissonant signals may be the bellwether of the past year’s economy as the rich got richer even as economic challenges rose for many households.",
+  "pub": "Deseret News",
+  "about": 1,
+  "ai": "A record 42% of American Family Survey respondents reported a hardship, such as going hungry or missing bills, even as GDP grew 4.3% in the third quarter. Inflation hit 3.7% in November, and Federal Reserve officials signaled more rate hikes in 2027.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "gb2gzx"
+ },
  "1etdgk5": {
   "tries": 1,
   "done": true,
@@ -1120,19 +1133,6 @@
   "pub": "Daily Mail",
   "about": 1,
   "ai": "Company president Brad Smith predicted a major AI-driven cyberattack on U.S. power, water or food systems, possibly within 60 days. He wants the government able to delay unsafe AI models, and cloud firms required to know who is using powerful ones.",
-  "aiv": 1
- },
- "122vifm": {
-  "tries": 1,
-  "done": true,
-  "title": "$4.5 trillion wiped in brutal Nvidia bloodbath",
-  "image": "",
-  "desk": "money",
-  "img": "10ydyh6",
-  "sum": "Nvidia CEO Jensen Huang reportedly admitted at a closed-door congressional hearing last week to having sex with more foreign women than just alleged Chinese spy Alice Huang.",
-  "pub": "news.com.au",
-  "about": 1,
-  "ai": "Nvidia shares fell below US$120 on Dec. 15, half their peak, amid scrutiny of CEO Jensen Huang over AI chips reaching China. The New York Times reported that he told a closed-door congressional hearing about further affairs with foreign nationals.",
   "aiv": 1
  }
 }
