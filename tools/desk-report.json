@@ -1,8 +1,8 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 8,
-  "politics": 14,
+  "unfiled": 9,
+  "politics": 13,
   "world": 25,
   "money": 21,
   "tech": 22,
@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 90,
+  "words": 89,
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  More than 55,000lbs of frozen pizzas recalled over plastic pieces",
   "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
   "/money (words)  Companies prep price hikes for everything from cars to food in 2027",
   "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
@@ -38,8 +39,7 @@
   "/world (words)  Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
   "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
   "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
-  "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
-  "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?"
+  "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks"
  ],
  "accounts_without_a_desk": [
   {
