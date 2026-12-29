@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 29 Dec 2026 14:42:04 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:42:22 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report</title>
+   <link>https://theblackbrief.com/p/1ugtdmq/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1ugtdmq/</guid>
+   <pubDate>Tue, 29 Dec 2026 14:42:22 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://nypost.com/2026/12/29/us-news/raul-castro-95-orders-family-to-kill-him-if-us-tries-to-capture-him-in-maduro-style-operation-report/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ugtdmq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>The 2026 U.S. economy is a tale of haves and have-nots</title>
    <link>https://theblackbrief.com/p/a5sjqn/</link>
@@ -820,14 +828,6 @@
    <category>tech</category>
    <category>uh oh</category>
    <description>&lt;p&gt;Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security&lt;/p&gt;&lt;p&gt;/tech // #uh oh // &lt;a href=&quot;https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009#Know-services&quot;&gt;read on cyber.gc.ca »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/12j7ffy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'</title>
-   <link>https://theblackbrief.com/p/gi5mpb/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/gi5mpb/</guid>
-   <pubDate>Wed, 16 Dec 2026 01:56:17 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.dailymail.com/sciencetech/article-16368325/microsoft-brad-smith-ai-cyberattack-warning.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/gi5mpb/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

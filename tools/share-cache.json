@@ -1,4 +1,17 @@
 {
+ "1ugtdmq": {
+  "tries": 1,
+  "done": true,
+  "title": "Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
+  "image": "",
+  "sum": "Cuba’s foreign minister says Castro, 95, is prepared to die on Cuban territory if necessary.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "A source close to Cuba's foreign ministry told the Telegraph that the former president fears abduction. He was indicted in May over the 1996 downing of two exile group planes, which killed four. U.S. strikes hit military targets at Havana's port on Dec. 28.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "3ewxz"
+ },
  "a5sjqn": {
   "tries": 1,
   "done": true,
@@ -1120,19 +1133,6 @@
   "pub": "Canadian Centre for Cyber Security",
   "about": 1,
   "ai": "The Canadian Centre for Cyber Security warns that outages affecting banking, phones, health care and power will probably grow more frequent, with AI adding to the threat. It urges households to plan backups, keep records offline and verify information.",
-  "aiv": 1
- },
- "gi5mpb": {
-  "tries": 1,
-  "done": true,
-  "title": "Microsoft issues chilling 60-day warning to Americans: 'We're living on borrowed time'",
-  "image": "",
-  "desk": "tech",
-  "img": "bej02s",
-  "sum": "The chief of Microsoft has issued a dire warning that Americans need to prepare for a major attack by early 2027, saying that humans were dealing with technology they cannot control.",
-  "pub": "Daily Mail",
-  "about": 1,
-  "ai": "Company president Brad Smith predicted a major AI-driven cyberattack on U.S. power, water or food systems, possibly within 60 days. He wants the government able to delay unsafe AI models, and cloud firms required to know who is using powerful ones.",
   "aiv": 1
  }
 }

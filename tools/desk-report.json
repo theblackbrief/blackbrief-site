@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 10,
   "politics": 14,
-  "world": 26,
+  "world": 27,
   "money": 20,
-  "tech": 21,
+  "tech": 20,
   "anomaly": 9
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
   "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots",
   "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
   "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
@@ -38,8 +39,7 @@
   "/tech (words)  Ransomware threat knocks 121 state government websites offline",
   "unfiled (-)  Iraq puts nationwide security forces on highest alert after militia threat",
   "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
-  "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
-  "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022"
+  "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…"
  ],
  "accounts_without_a_desk": [
   {
