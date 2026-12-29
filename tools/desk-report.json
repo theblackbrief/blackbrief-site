@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 10,
   "politics": 13,
-  "world": 26,
+  "world": 27,
   "money": 20,
   "tech": 21,
-  "anomaly": 10
+  "anomaly": 9
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
   "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…",
   "/tech (words)  National Guard put on alert amid wave of cyberattacks in US",
   "/world (words)  Cuba’s drones may not have posed immediate threat to US., experts say",
@@ -38,8 +39,7 @@
   "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
   "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
   "/anomaly (words)  Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-  "/tech (words)  Iran threatens to destroy US artificial intelligence centers",
-  "/tech (words)  @Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers"
+  "/tech (words)  Iran threatens to destroy US artificial intelligence centers"
  ],
  "accounts_without_a_desk": [
   {

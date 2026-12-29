@@ -1,4 +1,17 @@
 {
+ "1najkml": {
+  "tries": 1,
+  "done": true,
+  "title": "New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
+  "image": "",
+  "sum": "We're not in Kansas anymore, and things are about to get ugly...",
+  "pub": "ZeroHedge",
+  "about": 1,
+  "ai": "New Zealand's emergency agency advises keeping some cash and at least three days of food in case a cyberattack cuts access to banks or shops. UK Prime Minister Andy Burnham has urged stronger cybersecurity, citing risks to people's access to funds.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "sfjkd6"
+ },
  "hhq04o": {
   "tries": 1,
   "done": true,
@@ -1119,19 +1132,6 @@
   "sum": "No military operation on the island nation has been ordered. The troops plan to conduct military exercises at the U.S. base located in Cuba, the officials said.",
   "pub": "NBC News",
   "about": 1,
-  "aiv": 1
- },
- "b9j0y9": {
-  "tries": 1,
-  "done": true,
-  "title": "Missouri governor declares state of emergency after cyberattacks",
-  "image": "",
-  "desk": "anomaly",
-  "img": "6hk9rf",
-  "sum": "KANSAS CITY, Mo. — Missouri is now the second state in the past week to declare a state of emergency in response to growing cybersecurity threats. This comes one week after artificial intelligence (AI...",
-  "pub": "Yahoo News",
-  "about": 1,
-  "ai": "Gov. Mike Kehoe said Dec. 15 he ordered Missouri's cybersecurity office to assess what is needed to defend critical systems. The emergency runs through March 31, 2027, and follows AI-driven attacks that hit targets including 17 states' unemployment systems.",
   "aiv": 1
  }
 }
