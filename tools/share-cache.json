@@ -1,4 +1,16 @@
 {
+ "1qfq361": {
+  "tries": 1,
+  "done": true,
+  "title": "“Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
+  "image": "",
+  "pub": "ZeroHedge",
+  "about": 1,
+  "ai": "Developers found a hidden module in Claude Desktop that could inventory users' computers. An Anthropic employee called it an anti-abuse test on some accounts that did not read chats. New app versions remove it; one security researcher called it spyware.",
+  "aiv": 1,
+  "desk": "tech",
+  "img": "189x1z1"
+ },
  "y51a0r": {
   "tries": 1,
   "done": true,
@@ -1115,19 +1127,6 @@
   "pub": "New York Post",
   "about": 1,
   "ai": "ICE promoted the offer on X on Dec. 14, pairing it with free flights booked through the CBP Home app. DHS says more than 2 million people in the U.S. illegally have self-deported since President Trump took office.",
-  "aiv": 1
- },
- "1ejgngq": {
-  "tries": 1,
-  "done": true,
-  "title": "‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says",
-  "image": "",
-  "desk": "world",
-  "img": "uh352x",
-  "sum": "\"The situation is more dangerous than I have known during my career\"",
-  "pub": "Manchester Evening News",
-  "about": 1,
-  "ai": "Air Chief Marshal Sir Richard Knighton used a Dec. 14 speech in London to urge a \"whole of society\" approach to resilience against Russia. He called the threat the most dangerous of his career and cited £50 million-backed colleges to build defence skills.",
   "aiv": 1
  }
 }

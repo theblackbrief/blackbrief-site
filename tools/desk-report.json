@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 8,
   "politics": 14,
-  "world": 26,
+  "world": 25,
   "money": 21,
-  "tech": 21,
+  "tech": 22,
   "anomaly": 10
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
   "/money (words)  Companies prep price hikes for everything from cars to food in 2027",
   "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
@@ -38,8 +39,7 @@
   "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
   "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…",
   "/world (words)  Donald Trump says US will ‘figure out’ potential military action in Cuba in next few weeks",
-  "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?",
-  "/money (words)  Cable giant serving nearly 1M customers across 24 states delisted from NYSE as possible bankruptcy looms"
+  "/money (words)  Sacramento-area bankruptcy filings have more than doubled. What’s driving the surge?"
  ],
  "accounts_without_a_desk": [
   {

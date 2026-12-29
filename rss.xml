@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 28 Dec 2026 19:37:02 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 02:05:04 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>“Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude</title>
+   <link>https://theblackbrief.com/p/1qfq361/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1qfq361/</guid>
+   <pubDate>Tue, 29 Dec 2026 02:05:04 GMT</pubDate>
+   <category>tech</category>
+   <description>&lt;p&gt;“Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.zerohedge.com/ai/anthropic-quietly-rips-secret-scanner-out-claude-after-getting-caught&quot;&gt;read on zerohedge.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1qfq361/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Companies prep price hikes for everything from cars to food in 2027</title>
    <link>https://theblackbrief.com/p/y51a0r/</link>
@@ -822,15 +830,6 @@
    <category>politics</category>
    <category>lol</category>
    <description>&lt;p&gt;ICE offering $3K ‘Christmas bonus’ to illegal migrants who self-deport&lt;/p&gt;&lt;p&gt;/politics // #lol // &lt;a href=&quot;https://nypost.com/2026/12/14/us-news/ice-offering-christmas-bonus-to-illegal-migrants-who-self-deport&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/ale3pi/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says</title>
-   <link>https://theblackbrief.com/p/1ejgngq/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1ejgngq/</guid>
-   <pubDate>Tue, 15 Dec 2026 14:23:46 GMT</pubDate>
-   <category>world</category>
-   <category>urgent</category>
-   <description>&lt;p&gt;‘All UK’ has to prepare for war as Russia wants to ‘destroy’, defence chief says&lt;/p&gt;&lt;p&gt;/world // #urgent // &lt;a href=&quot;https://www.manchestereveningnews.co.uk/news/uk-news/whole-uk-prepare-war-russia-35056470&quot;&gt;read on manchestereveningnews.co.uk »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ejgngq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
