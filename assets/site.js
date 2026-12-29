@@ -41,6 +41,7 @@ return (h>>>0).toString(36);
 }
 var permalinkDone=false;
 var lastSig='';
+var inPlace=null; // the card whose video is playing in the page
 
 function clearEl(el){while(el.firstChild)el.removeChild(el.firstChild);}
 
@@ -387,9 +388,10 @@ return ec;
 
 // ── SCREENING CARDS ──
 // A video link (YouTube, Vimeo, Rumble) is drawn as a row like any other:
-// channel and age on top, the title, then the watch line. No video player
-// loads until the row is tapped; the video then plays in the drawer, where
-// its still frame shows if it can't play here.
+// channel and age on top, the title, then "watch video", which plays it in
+// the row (see PLAY IN PLACE). No player loads until then. As the top post
+// it shows the player itself, ready to play. Tapping the title opens the
+// panel, where its still frame shows if it can't play here.
 // Title, channel, length and still frame come from tools/share-cache.json
 // (tools/build-share.js looks them up). Until then the card shows what the
 // link itself says.
@@ -401,18 +403,35 @@ if(e.image)return String(e.image);
 if(v&&v.site==='youtube')return'https'+'://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';
 return'';
 }
-// THE WATCH LINE: a video shows no picture in the feed, just one line
-// under its headline, the same for every site: "▶ watch video · 4 min"
-// (and "· from 1:23" when the link starts part-way in).
+// WATCH VIDEO: a video shows no picture in the feed, just one button under
+// its headline, the same for every site: "▶ watch video · 4 min" (and
+// "· from 1:23" when the link starts part-way in). While the video plays
+// it reads "✕ close video".
+function watchBtn(){
+var b=mkEl('button','bb-watch');
+b.type='button';
+b.appendChild(mkEl('span','bb-watch-icon'));
+b.appendChild(mkEl('span'));
+labelWatch(b,'');
+return b;
+}
 function watchText(dur,start){
 var lt=vidLength(dur);
-return'\u25B6\uFE0E watch video'+(lt?' \u00b7 '+lt:'')+(start?' \u00b7 from '+vidClock(start):'');
+return'watch video'+(lt?' \u00b7 '+lt:'')+(start?' \u00b7 from '+vidClock(start):'');
 }
-function buildScreenCard(url,tag,ts){
+function labelWatch(b,text){
+if(text)b.__label=text;
+var open=!!inPlace&&inPlace.contains(b);
+b.setAttribute('aria-expanded',String(open));
+b.firstChild.textContent=open?'\u2715':'\u25B6\uFE0E';
+b.lastChild.textContent=open?'close video':b.__label||'watch video';
+}
+function buildScreenCard(url,tag,ts,top){
 var v=videoOf(url);
 var borderTag=borderTagOf(tag);
 var sc=mkEl('div','video-card screen-card'+(borderTag!=='none'?' tag-'+borderTag:''));
 sc.setAttribute('data-video',url);
+sc.__top=!!top;
 var sh=mkEl('div','video-card-header');
 sh.appendChild(mkEl('span','wire-who'));
 var age=mkEl('span','wire-age');
@@ -424,9 +443,7 @@ db.hidden=true;
 sh.appendChild(db);
 sc.appendChild(sh);
 sc.appendChild(wireBody());
-var sf=mkEl('div','video-card-footer');
-sf.appendChild(mkEl('span','screen-cue'));
-sc.appendChild(sf);
+sc.appendChild(watchBtn());
 setScreen(sc);
 return sc;
 }
@@ -435,11 +452,12 @@ function setScreen(sc){
 var url=sc.getAttribute('data-video'),v=videoOf(url),e=vidInfo(url);
 var site=vidSite(v)||domain(url);
 var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
-var sig=[t,e.author,e.dur].join('|');
+var sig=[t,e.author,e.dur,e.embed,e.noembed].join('|');
 if(sc.__screen===sig)return;
 sc.__screen=sig;
 sc.querySelector('.wire-who').textContent=e.author?String(e.author):site;
-sc.querySelector('.screen-cue').textContent=watchText(e.dur,v&&v.start);
+labelWatch(sc.querySelector('.bb-watch'),watchText(e.dur,v&&v.start));
+if(sc.__top)topPlayer(sc,e.noembed?'':playerUrl(v,e),t);
 var body=sc.querySelector('.wire-text');
 body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):'wire-none');
 body.querySelector('span').textContent=t||'video // '+site;
@@ -577,16 +595,12 @@ sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
 var vid=!!t&&m==='video';
 var cue=tc.querySelector('.wire-cue');
 cue.classList.toggle('has-media',!!m);
-if(tc.classList.contains('headline-card')){ // the top post: "view post »", or the watch line
-cue.textContent=vid?watchText():'view '+(m||'post')+' »';
-return;
-}
-cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video gets the watch line
-// a video's watch line, under the headline
+// a video's "watch video", under the headline
 var wl=tc.querySelector('.bb-watch');
-if(vid&&!wl){wl=mkEl('div','bb-watch');tc.appendChild(wl);}
-if(!vid&&wl)tc.removeChild(wl);
-if(vid)wl.textContent=watchText();
+if(vid&&!wl)body.parentNode.appendChild(watchBtn());
+if(!vid&&wl){stopInPlace(tc);wl.parentNode.removeChild(wl);}
+if(tc.classList.contains('headline-card')){cue.textContent=vid?'':'view '+(m||'post')+' »';return;}
+cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video has its button
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
 var db=tc.querySelector('.bb-desk-btn');
 if(db){
@@ -1068,7 +1082,7 @@ sig.textContent='top post';
 hc.appendChild(sig);
 var hi=mkEl('div','headline-inner');
 if(videoOf(url)){
-hi.appendChild(buildScreenCard(url,null,NaN));
+hi.appendChild(buildScreenCard(url,null,NaN,true));
 }else if(isTw(url)){
 // WIRE CARDS: the top post is one of our cards as well
 hc.className+=' wire-card';
@@ -1632,14 +1646,41 @@ setTimeout(go,100);
 
 function stopVideo(){clearEl(dvPlayer);}
 // the player's address: no cookies from YouTube until the visitor plays
-function playerUrl(v,e){
+function playerUrl(v,e,auto){
+if(!v)return'';
 var t=v.start||0;
-if(v.site==='youtube')return'https'+'://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&playsinline=1&rel=0'+(t?'&start='+t:'');
-if(v.site==='vimeo')return'https'+'://player.vimeo.com/video/'+v.id+'?autoplay=1&dnt=1'+(v.hash?'&h='+encodeURIComponent(v.hash):'')+(t?'#t='+t+'s':'');
+if(v.site==='youtube')return'https'+'://www.youtube-nocookie.com/embed/'+v.id+'?playsinline=1&rel=0'+(auto?'&autoplay=1':'')+(t?'&start='+t:'');
+if(v.site==='vimeo')return'https'+'://player.vimeo.com/video/'+v.id+'?dnt=1'+(auto?'&autoplay=1':'')+(v.hash?'&h='+encodeURIComponent(v.hash):'')+(t?'#t='+t+'s':'');
 var em=v.embed||e.embed;
-if(v.site==='rumble'&&em&&/^v[a-z0-9]+$/i.test(em))return'https'+'://rumble.com/embed/'+em+'/?autoplay=2'+(t?'&start='+t:'');
+if(v.site==='rumble'&&em&&/^v[a-z0-9]+$/i.test(em))return'https'+'://rumble.com/embed/'+em+'/?'+(auto?'autoplay=2&':'')+(t?'start='+t:'');
 return'';
 }
+function playerFrame(src,title){
+var fr=mkEl('iframe');
+fr.src=src;
+fr.title=title||'video';
+fr.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');
+fr.setAttribute('allowfullscreen','');
+fr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+return fr;
+}
+// THE TOP POST'S PLAYER: there from the start, waiting for a tap. When the
+// site won't let a video play here (no src), its button stays instead.
+function topPlayer(sc,src,title){
+var b=sc.querySelector('.bb-watch'),fr=sc.querySelector('.bb-top-player');
+b.hidden=!!src;
+if(fr&&fr.getAttribute('src')===src)return;
+if(fr)sc.removeChild(fr);
+if(!src)return;
+fr=playerFrame(src,title);
+fr.classList.add('bb-top-player');
+sc.appendChild(fr);
+}
+// a tap inside a player is only visible here as the page losing focus to it
+window.addEventListener('blur',function(){
+var a=document.activeElement;
+if(a&&a.classList.contains('bb-top-player'))a.__used=true;
+});
 function showVideo(card){
 wireCur=card;
 setMore(card.getAttribute('data-video'));
@@ -1662,7 +1703,7 @@ var t=e.title&&!isJunkTitle(e.title)?String(e.title):'';
 dvTitle.textContent=t;
 dvTitle.style.display=t?'':'none';
 stopVideo();
-var src=v&&!e.noembed?playerUrl(v,e):'';
+var src=v&&!e.noembed?playerUrl(v,e,true):'';
 clearEl(dvHint);
 var a=mkEl('a');
 a.href=url;
@@ -1670,13 +1711,7 @@ a.target='_blank';
 a.rel='noopener noreferrer';
 a.textContent='open on '+site+' »';
 if(src){
-var fr=mkEl('iframe');
-fr.src=src;
-fr.title=t||'video';
-fr.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');
-fr.setAttribute('allowfullscreen','');
-fr.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
-dvPlayer.appendChild(fr);
+dvPlayer.appendChild(playerFrame(src,t));
 dvHint.appendChild(document.createTextNode('won\u2019t play? '));
 dvHint.appendChild(a);
 }else{
@@ -1691,7 +1726,73 @@ off.appendChild(b);
 dvPlayer.appendChild(off);
 }
 }
+// PLAY IN PLACE: "watch video" unfolds the player right under the button;
+// "close video" folds it away (and stops the sound). One video plays at a
+// time. X's player is X's whole post (X has no video-only player); a video
+// that can't play here opens in the panel instead.
+function stopInPlace(card){
+if(inPlace!==card)return;
+inPlace=null;
+var pl=card.querySelector('.bb-inplace');
+pl.parentNode.removeChild(pl);
+labelWatch(card.querySelector('.bb-watch'));
+}
+// everything playing on the page itself (the panel's own is stopVideo)
+function stopPagePlayers(){
+if(inPlace)stopInPlace(inPlace);
+var fr=hs.querySelector('.bb-top-player');
+if(fr&&fr.__used){fr.__used=false;fr.src=fr.src;} // back to its still
+}
+function playInPlace(card){
+if(inPlace===card)return stopInPlace(card);
+var url=card.getAttribute('data-video'),e=url?vidInfo(url):{};
+var src=url&&!e.noembed?playerUrl(videoOf(url),e,true):'';
+if(url&&!src)return openTweet(card);
+stopPagePlayers();
+inPlace=card;
+tapDone();
+bbCount('watch-in-feed');
+var b=card.querySelector('.bb-watch'),pl=mkEl('div','bb-inplace');
+labelWatch(b);
+b.parentNode.insertBefore(pl,b.nextSibling);
+if(src){pl.appendChild(playerFrame(src,card.querySelector('.wire-text>span').textContent));return;}
+// X: its own player, in the page's look
+var id=(card.getAttribute('data-tweet').match(/status\/(\d+)/)||[])[1];
+var st=mkEl('div','wire-status');
+st.textContent='loading video...';
+var box=mkEl('div');
+pl.appendChild(st);
+pl.appendChild(box);
+function fail(){
+if(!pl.parentNode)return;
+clearEl(st);
+st.appendChild(document.createTextNode('X isn\u2019t loading this video right now. '));
+var a=mkEl('a');
+a.href=card.getAttribute('data-wire-id');
+a.target='_blank';
+a.rel='noopener noreferrer';
+a.textContent='open on x \u00bb';
+st.appendChild(a);
+}
+if(!id)return fail();
+var tries=0;
+(function go(){
+if(!pl.parentNode)return; // closed meanwhile
+if(window.twttr&&window.twttr.widgets&&window.twttr.widgets.createTweet){
+window.twttr.widgets.createTweet(id,box,{theme:xTheme(),dnt:true,align:'center',conversation:'none'}).then(function(el){
+if(!pl.parentNode)return;
+if(el)st.style.display='none';else fail();
+},fail);
+return;
+}
+if(tries===0)loadTw();
+if(++tries>80)return fail(); // X's script did not arrive in 8 seconds
+setTimeout(go,100);
+})();
+}
+
 function openTweet(card){
+stopPagePlayers(); // one sound at a time
 tapDone();
 wireFirst=card;
 drawerBrief.style.display='none';
@@ -1764,6 +1865,7 @@ return t?t.textContent.trim():'';
 }
 
 function openDrawer(url,dom,title){
+stopPagePlayers(); // one sound at a time
 tapDone();
 // back to article mode
 wireSeq++;
@@ -1840,6 +1942,9 @@ var dsk=dkb.getAttribute('data-desk');
 if(dsk)setFilter('desk:'+dsk);
 return;
 }
+if(e.target.closest('.bb-inplace'))return; // around the player: not a tap on the card
+var wb=e.target.closest('.bb-watch');
+if(wb){e.preventDefault();playInPlace(wb.closest('.wire-card,.screen-card'));return;}
 var wc=e.target.closest('.wire-card[data-tweet],.screen-card[data-video]');
 if(wc){e.preventDefault();openTweet(wc);return;}
 var rp=e.target.closest('.rich-preview[data-url],.headline-card[data-url]');
