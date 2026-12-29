@@ -1,20 +1,21 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 10,
+  "unfiled": 9,
   "politics": 15,
   "world": 27,
   "money": 20,
   "tech": 19,
-  "anomaly": 9
+  "anomaly": 10
  },
  "filed_by": {
   "you": 0,
   "account": 1,
-  "words": 88,
+  "words": 89,
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
   "/politics (words)  @remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President…",
   "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
@@ -38,13 +39,12 @@
   "/tech (words)  @LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institut…",
   "/tech (words)  Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
   "/world (words)  Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge",
-  "/tech (words)  Ransomware threat knocks 121 state government websites offline",
-  "unfiled (-)  Iraq puts nationwide security forces on highest alert after militia threat"
+  "/tech (words)  Ransomware threat knocks 121 state government websites offline"
  ],
  "accounts_without_a_desk": [
   {
    "handle": "@leadingreport",
-   "posts": 7,
+   "posts": 6,
    "filed_by_words": [
     "world",
     "tech",

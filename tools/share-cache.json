@@ -1,4 +1,16 @@
 {
+ "1lx14rq": {
+  "tries": 1,
+  "done": true,
+  "title": "‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
+  "image": "",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "Cybersecurity expert Pedro Umbelino warns that older 32-bit timekeeping runs out on Jan. 19, 2038, which could hit TVs, medical equipment and industrial systems. He says no single fix exists and urges a global effort to find and repair vulnerable devices.",
+  "aiv": 1,
+  "desk": "anomaly",
+  "img": "13p9oug"
+ },
  "1h61pxt": {
   "tries": 1,
   "done": true,
@@ -1122,13 +1134,5 @@
   "media": "video",
   "desk": "politics",
   "img": "1x2qgs1"
- },
- "1olvir2": {
-  "tries": 1,
-  "done": true,
-  "title": "@LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2 million, per Realtor.",
-  "image": "",
-  "media": "",
-  "img": "1ccmmg6"
  }
 }

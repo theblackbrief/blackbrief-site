@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 29 Dec 2026 20:30:16 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 20:30:44 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>‘Catastrophic potential’: Millions of TVs &amp; other devices feared to shut down under global ‘blackout’</title>
+   <link>https://theblackbrief.com/p/1lx14rq/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1lx14rq/</guid>
+   <pubDate>Tue, 29 Dec 2026 20:30:44 GMT</pubDate>
+   <category>anomaly</category>
+   <category>whoa</category>
+   <description>&lt;p&gt;Cybersecurity expert Pedro Umbelino warns that older 32-bit timekeeping runs out on Jan. 19, 2038, which could hit TVs, medical equipment and industrial systems. He says no single fix exists and urges a global effort to find and repair vulnerable devices.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of New York Post’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/anomaly // #whoa // &lt;a href=&quot;https://nypost.com/2026/12/29/tech/millions-of-devices-could-be-disrupted-in-next-decade-due-to-y2k-style-bug/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1lx14rq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’</title>
    <link>https://theblackbrief.com/p/1h61pxt/</link>
@@ -821,13 +830,6 @@
    <pubDate>Wed, 16 Dec 2026 16:25:30 GMT</pubDate>
    <category>politics</category>
    <description>&lt;p&gt;@juliandorey: &amp;quot;You have to either believe that Trump scammed us the entire time... or you have to believe that Trump is getting senile.&amp;quot; Former NCTC Director @joekent16jan19 thinks there's a third option, and it's much darker&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/juliandorey/status/2131494241742311675?a=nn9sSrP0yAt5qugBjwc&amp;amp;s=12&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1sm0gow/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2 million, per Realtor.</title>
-   <link>https://theblackbrief.com/p/1olvir2/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1olvir2/</guid>
-   <pubDate>Wed, 16 Dec 2026 15:54:18 GMT</pubDate>
-   <description>&lt;p&gt;@LeadingReport: 1 in 3 Americans aged 18 to 34 live with their parents, with the total reaching a record 25.2 million, per Realtor.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/LeadingReport/status/2133227581776269611?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1olvir2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
