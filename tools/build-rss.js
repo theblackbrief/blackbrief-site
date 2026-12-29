@@ -7,6 +7,7 @@
 // Each post becomes one item. The item's link is the post's short share link
 // (theblackbrief.com/p/<code>/), so readers land on the site, with the post
 // highlighted, not on X. The original source is linked inside the item.
+// An article carries the same short summary and credit as its card on the site.
 // Nothing here changes index.html, posts.txt or share-cache.json.
 'use strict';
 const fs = require('fs');
@@ -31,6 +32,15 @@ function x(s) {
   return String(s)
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F￾￿]/g, '')
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// an article's summary and its credit, worded as on the site's card
+// (openDrawer in assets/site.js): ours, written by AI, or the publisher's own
+function summary(f, d) {
+  const by = f.pub || d;
+  if (f.ai) return { text: f.ai, by: 'AI summary of ' + by + '’s article' };
+  if (f.sum) return { text: f.sum, by: 'summary by ' + by };
+  return null;
 }
 
 // what each item says
@@ -61,7 +71,9 @@ function describe(post, c) {
   }
   const d = domain(post.url);
   const t = post.label || f.title || d;
-  return { title: clip(t, 160), body: t, source: post.url, sourceName: 'read on ' + d };
+  const title = clip(t, 160), sum = summary(f, d);
+  // with a summary, the headline is only repeated when the title had to cut it
+  return { title, body: sum && title === t ? '' : t, sum, source: post.url, sourceName: 'read on ' + d };
 }
 
 function itemXml(p) {
@@ -71,9 +83,10 @@ function itemXml(p) {
   const desk = cache && cache.desk ? String(cache.desk).replace(/^\//, '') : '';
   const tag = post.tag && post.tag !== 'headline' && post.tag !== desk ? post.tag : ''; // a desk tag (#world) is already the desk
 
-  // the item's text (shown by feed readers): wording, then the links
+  // the item's text (shown by feed readers): wording, summary, then the links
   let html = '';
   if (d.body) html += '<p>' + x(d.body) + '</p>';
+  if (d.sum) html += '<p>' + x(d.sum.text) + '</p><p><small>' + x(d.sum.by) + '</small></p>';
   if (post.kind === 'video' && cache && cache.image) html += '<p><img src="' + x(cache.image) + '" alt=""/></p>';
   const bits = [];
   if (desk) bits.push('/' + x(desk));
@@ -135,5 +148,5 @@ function itemXml(p) {
   if (old === xml) { console.log('rss.xml unchanged (' + items.length + ' items)'); return; }
   fs.writeFileSync(OUT_FILE, xml);
   const worded = items.filter(i => i.post.kind !== 'tweet' || (i.cache && i.cache.title)).length;
-  console.log('rss.xml written: ' + items.length + ' items, ' + worded + ' with full wording');
+  console.log('rss.xml written: ' + items.length + ' items, ' + worded + ' with full wording, ' + items.filter(i => i.cache && i.cache.ai).length + ' with an AI summary');
 })();
