@@ -61,7 +61,8 @@ shares, archives, filters, returning visitors, how far people scroll.
    A headline that could only be read from the link gets its capitals and
    punctuation back the same way.
 3. `tools/share-image.js` draws the share pictures, using the typefaces in `tools/fonts/`.
-4. `tools/build-rss.js` writes `rss.xml`.
+4. `tools/build-rss.js` writes `rss.xml`. Articles carry the same summary and
+   credit as their card on the site.
 
 `tools/posts.js` holds the rules for reading a line of `posts.txt`, and
 `tools/video.js` the rules for YouTube, Vimeo and Rumble links. Every tool uses both.
