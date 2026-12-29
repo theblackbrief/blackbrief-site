@@ -1,4 +1,17 @@
 {
+ "1h61pxt": {
+  "tries": 1,
+  "done": true,
+  "title": "4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
+  "image": "",
+  "sum": "Wyoming, Maryland, Missouri and Kansas all declared a state of emergency following cybersecurity attacks in December",
+  "pub": "Yahoo News",
+  "about": 1,
+  "ai": "Wyoming, Maryland, Missouri and Kansas declared emergencies in December. Wyoming's governor said Dec. 28 that personal data was taken and called a Christmas Day attack AI-assisted. Kansas says its public unemployment system isn't yet securely restored.",
+  "aiv": 1,
+  "desk": "tech",
+  "img": "n7nt4k"
+ },
  "15if5yi": {
   "tries": 1,
   "done": true,
@@ -1117,18 +1130,5 @@
   "image": "",
   "media": "",
   "img": "1ccmmg6"
- },
- "1p03utk": {
-  "tries": 1,
-  "done": true,
-  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-  "image": "",
-  "desk": "tech",
-  "img": "ikfhli",
-  "sum": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-  "pub": "TechCrunch",
-  "about": 1,
-  "ai": "In a Dec. 15 SEC filing, Allstate said suspicious activity starting Nov. 18 led it to take applications offline. It is still investigating but expects no material financial impact. Sources say agencies were offered $500 to $15,000 per agent in aid.",
-  "aiv": 1
  }
 }
