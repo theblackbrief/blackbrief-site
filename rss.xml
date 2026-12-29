@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 29 Dec 2026 14:42:22 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 14:59:13 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's immigration policy.</title>
+   <link>https://theblackbrief.com/p/15if5yi/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/15if5yi/</guid>
+   <pubDate>Tue, 29 Dec 2026 14:59:13 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;@remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's immigration policy.&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/remarks/status/2137909536946295153?WB=5m0M8ViNE7rsU8JFvvc&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/15if5yi/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report</title>
    <link>https://theblackbrief.com/p/1ugtdmq/</link>
@@ -819,15 +827,6 @@
    <pubDate>Wed, 16 Dec 2026 14:22:57 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;Allstate finally admits massive tech outage was caused by AI-driven cyberattacks&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/&quot;&gt;read on techcrunch.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1p03utk/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security</title>
-   <link>https://theblackbrief.com/p/12j7ffy/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/12j7ffy/</guid>
-   <pubDate>Wed, 16 Dec 2026 03:43:48 GMT</pubDate>
-   <category>tech</category>
-   <category>uh oh</category>
-   <description>&lt;p&gt;Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security&lt;/p&gt;&lt;p&gt;/tech // #uh oh // &lt;a href=&quot;https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009#Know-services&quot;&gt;read on cyber.gc.ca »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/12j7ffy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

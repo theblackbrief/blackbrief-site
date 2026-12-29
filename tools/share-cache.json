@@ -1,4 +1,13 @@
 {
+ "15if5yi": {
+  "tries": 1,
+  "done": true,
+  "title": "@remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's immigration policy.",
+  "image": "",
+  "media": "",
+  "desk": "politics",
+  "img": "nzy7bt"
+ },
  "1ugtdmq": {
   "tries": 1,
   "done": true,
@@ -1120,19 +1129,6 @@
   "pub": "TechCrunch",
   "about": 1,
   "ai": "In a Dec. 15 SEC filing, Allstate said suspicious activity starting Nov. 18 led it to take applications offline. It is still investigating but expects no material financial impact. Sources say agencies were offered $500 to $15,000 per agent in aid.",
-  "aiv": 1
- },
- "12j7ffy": {
-  "tries": 1,
-  "done": true,
-  "title": "Preparing for a digital disruption (ITSAP.10.009) - Canadian Centre for Cyber Security",
-  "image": "",
-  "desk": "tech",
-  "img": "2y7ug6",
-  "sum": "Canadians should be prepared for times when essential services are disrupted and reliable information is difficult to access.",
-  "pub": "Canadian Centre for Cyber Security",
-  "about": 1,
-  "ai": "The Canadian Centre for Cyber Security warns that outages affecting banking, phones, health care and power will probably grow more frequent, with AI adding to the threat. It urges households to plan backups, keep records offline and verify information.",
   "aiv": 1
  }
 }

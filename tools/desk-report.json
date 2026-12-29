@@ -2,10 +2,10 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 10,
-  "politics": 14,
+  "politics": 15,
   "world": 27,
   "money": 20,
-  "tech": 20,
+  "tech": 19,
   "anomaly": 9
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President…",
   "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
   "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots",
   "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
@@ -38,8 +39,7 @@
   "/world (words)  Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge",
   "/tech (words)  Ransomware threat knocks 121 state government websites offline",
   "unfiled (-)  Iraq puts nationwide security forces on highest alert after militia threat",
-  "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
-  "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…"
+  "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences"
  ],
  "accounts_without_a_desk": [
   {
@@ -65,6 +65,14 @@
    "filed_by_words": [
     "money",
     "politics"
+   ]
+  },
+  {
+   "handle": "@remarks",
+   "posts": 2,
+   "filed_by_words": [
+    "politics",
+    "anomaly"
    ]
   },
   {
@@ -138,13 +146,6 @@
   },
   {
    "handle": "@rawsalerts",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
-   ]
-  },
-  {
-   "handle": "@remarks",
    "posts": 1,
    "filed_by_words": [
     "anomaly"
