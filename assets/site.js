@@ -406,7 +406,8 @@ return'';
 // WATCH VIDEO: a video shows no picture in the feed, just one button under
 // its headline, the same for every site: "▶ watch video · 4 min" (and
 // "· from 1:23" when the link starts part-way in). While the video plays
-// it reads "✕ close video".
+// it reads "✕ close video". X often says a post has "media" but not which
+// kind; that button says "+ view media", since it may be a picture.
 function watchBtn(){
 var b=mkEl('button','bb-watch');
 b.type='button';
@@ -422,9 +423,10 @@ return'watch video'+(lt?' \u00b7 '+lt:'')+(start?' \u00b7 from '+vidClock(start)
 function labelWatch(b,text){
 if(text)b.__label=text;
 var open=!!inPlace&&inPlace.contains(b);
+var l=b.__label||'watch video';
 b.setAttribute('aria-expanded',String(open));
-b.firstChild.textContent=open?'\u2715':'\u25B6\uFE0E';
-b.lastChild.textContent=open?'close video':b.__label||'watch video';
+b.firstChild.textContent=open?'\u2715':l==='view media'?'+':'\u25B6\uFE0E';
+b.lastChild.textContent=open?'close '+l.split(' ')[1]:l;
 }
 function buildScreenCard(url,tag,ts,top){
 var v=videoOf(url);
@@ -592,15 +594,18 @@ var sp=body.querySelector('span');
 clearEl(sp);
 if(pending)sp.appendChild(mkEl('i','bb-tick-dot'));
 sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
-var vid=!!t&&m==='video';
 var cue=tc.querySelector('.wire-cue');
 cue.classList.toggle('has-media',!!m);
-// a video's "watch video", under the headline
+// "watch video" or "view media", under the headline
+var play=!t?'':m==='video'?'watch video':m==='media'?'view media':'';
 var wl=tc.querySelector('.bb-watch');
-if(vid&&!wl)body.parentNode.appendChild(watchBtn());
-if(!vid&&wl){stopInPlace(tc);wl.parentNode.removeChild(wl);}
-if(tc.classList.contains('headline-card')){cue.textContent=vid?'':'view '+(m||'post')+' »';return;}
-cue.textContent=m==='video'?'':m; // a row's top line says "image"; a video has its button
+if(!play&&wl){stopInPlace(tc);wl.parentNode.removeChild(wl);}
+if(play){
+if(!wl){wl=watchBtn();body.parentNode.appendChild(wl);}
+labelWatch(wl,play);
+}
+if(tc.classList.contains('headline-card')){cue.textContent=play?'':'view '+(m||'post')+' »';return;}
+cue.textContent=play?'':m; // a row's top line says "image"; the others have their button
 // DESKS ON CARDS: "/money" on the top line (tap to see the whole desk).
 var db=tc.querySelector('.bb-desk-btn');
 if(db){
@@ -1759,14 +1764,14 @@ if(src){pl.appendChild(playerFrame(src,card.querySelector('.wire-text>span').tex
 // X: its own player, in the page's look
 var id=(card.getAttribute('data-tweet').match(/status\/(\d+)/)||[])[1];
 var st=mkEl('div','wire-status');
-st.textContent='loading video...';
+st.textContent='loading...';
 var box=mkEl('div');
 pl.appendChild(st);
 pl.appendChild(box);
 function fail(){
 if(!pl.parentNode)return;
 clearEl(st);
-st.appendChild(document.createTextNode('X isn\u2019t loading this video right now. '));
+st.appendChild(document.createTextNode('X isn\u2019t loading this post right now. '));
 var a=mkEl('a');
 a.href=card.getAttribute('data-wire-id');
 a.target='_blank';

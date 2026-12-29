@@ -99,7 +99,7 @@
 
 /* ── THE PAGE ── */
 *{box-sizing:border-box;margin:0;padding:0}
-html{font-size:18pt}
+html{font-size:18pt;-webkit-text-size-adjust:100%;text-size-adjust:100%} /* iPhones otherwise enlarge some lines and not others */
 html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--font-head)}
 #black-brief-wrapper{display:flex;flex-direction:column;align-items:center;padding:16px 18px 48px}
 :where(.bb-light) #black-brief-wrapper{color:var(--head)}
@@ -222,7 +222,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* X's own post, when a post's wording is missing */
 .bb-row .tweet-wrap{order:11;flex:1 1 100%;min-height:200px;display:flex;flex-direction:column;overflow:hidden}
 .tweet-wrap>.twitter-tweet{margin-left:auto!important;margin-right:auto!important} /* X lines its post up on the left */
-/* a video: "▶ watch video · 4 min" under the headline. A tap unfolds the
+/* "▶ watch video · 4 min" or "+ view media" under the headline. A tap unfolds the
    player right below it; the top post shows its player from the start */
 .bb-watch{order:12;flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:44px;margin-top:4px;padding:0 14px;font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:var(--text);background:none;border:1px solid var(--line-strong);border-radius:6px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .bb-watch-icon{color:var(--accent-red)}
