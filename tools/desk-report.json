@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 10,
   "politics": 13,
-  "world": 25,
+  "world": 26,
   "money": 20,
-  "tech": 22,
+  "tech": 21,
   "anomaly": 10
  },
  "filed_by": {
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Cuba’s drones may not have posed immediate threat to US., experts say",
   "unfiled (-)  @FinalCutTile: This dude over on Instagram dropping absolute bangers, go give him a follow 🤙",
   "unfiled (-)  More than 55,000lbs of frozen pizzas recalled over plastic pieces",
   "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
@@ -38,8 +39,7 @@
   "/tech (words)  Iran threatens to destroy US artificial intelligence centers",
   "/tech (words)  @Kalshi_Finance: The US faces a shortage of over 300,000 electricians for data centers",
   "/world (words)  Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
-  "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026",
-  "/politics (words)  @LeadingReport: Men aged 18 to 25 will now be automatically registered in the U.S. miIitary draft pool, per f…"
+  "/world (words)  Putin sets Russia’s 2027 conscription target at 286,000, up from 261,000 in 2026"
  ],
  "accounts_without_a_desk": [
   {
@@ -52,20 +52,20 @@
    ]
   },
   {
-   "handle": "@polymarket",
-   "posts": 5,
-   "filed_by_words": [
-    "money",
-    "politics",
-    "tech"
-   ]
-  },
-  {
    "handle": "@disclosetv",
    "posts": 4,
    "filed_by_words": [
     "world",
     "politics"
+   ]
+  },
+  {
+   "handle": "@polymarket",
+   "posts": 4,
+   "filed_by_words": [
+    "money",
+    "politics",
+    "tech"
    ]
   },
   {

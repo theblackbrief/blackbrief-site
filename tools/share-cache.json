@@ -1,4 +1,16 @@
 {
+ "978j7t": {
+  "tries": 1,
+  "done": true,
+  "title": "Cuba’s drones may not have posed immediate threat to US., experts say",
+  "image": "",
+  "sum": "Images of Cuban drones produced by the Trump administration appear to be commercial systems or small-scale versions of weapons unlikely to threaten the U.S. mainland.",
+  "pub": "The Washington Post",
+  "about": 1,
+  "aiv": 1,
+  "desk": "world",
+  "img": "1r83i3c"
+ },
  "13byqya": {
   "tries": 1,
   "done": true,
@@ -1115,14 +1127,5 @@
   "vv": 2,
   "author": "Moon",
   "img": "1bzm7vs"
- },
- "1we65cf": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: JUST IN: Anthropic CEO Dario Amodei warns rogue AI could take over the entire internet as early as 2027.",
-  "image": "",
-  "media": "",
-  "desk": "tech",
-  "img": "881b3s"
  }
 }
