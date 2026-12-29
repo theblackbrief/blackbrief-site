@@ -1,4 +1,17 @@
 {
+ "hzsf5u": {
+  "tries": 1,
+  "done": true,
+  "title": "National Guard put on alert amid wave of cyberattacks in US",
+  "image": "",
+  "sum": "Another state of emergency has been declared amid a wave of cyberattacks sweeping across the US, forcing critical sites offline.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "Wyoming Gov. Mark Gordon declared a cyber emergency on Dec. 28, putting the state's Guard on alert and allowing call-ups if needed. Attacks hit state systems starting in early December, and several government websites were still offline.",
+  "aiv": 1,
+  "desk": "tech",
+  "img": "1njs1ja"
+ },
  "978j7t": {
   "tries": 1,
   "done": true,
@@ -1118,14 +1131,5 @@
   "media": "",
   "desk": "tech",
   "img": "xsw51b"
- },
- "nppjh8": {
-  "tries": 3,
-  "done": true,
-  "title": "There Is No Good Ending For A.I",
-  "image": "https://i.ytimg.com/vi/zl-gLnqRsrA/hqdefault.jpg",
-  "vv": 2,
-  "author": "Moon",
-  "img": "1bzm7vs"
  }
 }
