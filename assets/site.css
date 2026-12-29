@@ -222,8 +222,16 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* X's own post, when a post's wording is missing */
 .bb-row .tweet-wrap{order:11;flex:1 1 100%;min-height:200px;display:flex;flex-direction:column;overflow:hidden}
 .tweet-wrap>.twitter-tweet{margin-left:auto!important;margin-right:auto!important} /* X lines its post up on the left */
-/* a video: one line under the headline, "▶ watch video · 4 min" */
-.bb-row :is(.bb-watch,.screen-card>.video-card-footer){display:block;order:12;flex:1 1 100%;font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+/* a video: "▶ watch video · 4 min" under the headline. A tap unfolds the
+   player right below it; the top post shows its player from the start */
+.bb-watch{order:12;flex:1 1 100%;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:44px;margin-top:4px;padding:0 14px;font-family:var(--font-mono);font-size:12px;line-height:1;letter-spacing:.12em;text-transform:uppercase;color:var(--text);background:none;border:1px solid var(--line-strong);border-radius:6px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bb-watch-icon{color:var(--accent-red)}
+@media(hover:hover){.bb-watch:hover{border-color:var(--muted)}}
+.bb-inplace{order:13;flex:1 1 100%;margin-top:12px;cursor:auto}
+.bb-inplace>iframe,.bb-top-player{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#000}
+.bb-inplace a{color:var(--text)}
+.bb-inplace .twitter-tweet{margin:0 auto!important}
+.headline-card :is(.bb-watch,.bb-top-player){margin-top:14px}
 
 /* hover and press: the headline dims a touch */
 @media(hover:hover){.bb-row>.rich-preview:hover .rich-preview-title,.bb-row>.video-card:hover .wire-text{opacity:.78}}
@@ -256,16 +264,15 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .headline-card .wire-text span{display:block;overflow:hidden;overflow-wrap:anywhere}
 .headline-card .wire-kicker{margin:0 8px 0 0;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;vertical-align:2px;color:var(--accent-red)}
 .headline-cue{margin-top:14px;color:var(--accent-red)}
-.headline-cue.has-media{font-weight:700} /* "view video »" */
+.headline-cue.has-media{font-weight:700} /* "view image »" */
+.headline-cue:empty{display:none}
 .headline-footer{padding:8px 0 0;color:var(--muted)}
 .headline-card .wire-kicker{display:inline}
-/* a video as the top post: its source, the title, the watch line */
+/* a video as the top post: its source, the title, the player */
 .headline-card .screen-card{display:flex;flex-direction:column;overflow:hidden}
 .headline-card .screen-card>.video-card-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .headline-card .wire-who{flex:1 1 0;min-width:3.5em;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .headline-card .wire-age{display:none}
-.headline-card .screen-card>.video-card-footer{margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-red)}
-.headline-card .screen-cue{font-weight:700}
 
 
 /* ── DAY LINES, THE FIRST-VISIT HINT, "NEW SINCE YOUR LAST VISIT" ── */
