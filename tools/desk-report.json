@@ -2,8 +2,8 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 10,
-  "politics": 13,
-  "world": 27,
+  "politics": 14,
+  "world": 26,
   "money": 20,
   "tech": 21,
   "anomaly": 9
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
   "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
   "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…",
   "/tech (words)  National Guard put on alert amid wave of cyberattacks in US",
@@ -38,8 +39,7 @@
   "/world (words)  @NewsWire_US: China Warns U.S.: Stop Threatening Cuba or Face Unpredictable Consequences",
   "/world (words)  @HormuzReport: BREAKING: The U.S. is now posturing for a potential military operation against Cuba, with U.S.…",
   "unfiled (-)  Only 52% of US retirees say they saved enough for 3 months of expenses, down from 69% in 2022",
-  "/anomaly (words)  Death toll in Congo’s Ebola outbreak surpasses 7,000 people",
-  "/tech (words)  Iran threatens to destroy US artificial intelligence centers"
+  "/anomaly (words)  Death toll in Congo’s Ebola outbreak surpasses 7,000 people"
  ],
  "accounts_without_a_desk": [
   {

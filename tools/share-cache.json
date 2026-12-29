@@ -1,4 +1,17 @@
 {
+ "1etdgk5": {
+  "tries": 1,
+  "done": true,
+  "title": "Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon. Company Agrees to Stronger Safeguards Without a Lawsuit",
+  "image": "",
+  "sum": "Amazon agreed to enforce stricter safety standards without a lawsuit after Washington found illegal lead and cadmium in kids' products.",
+  "pub": "Yahoo News",
+  "about": 1,
+  "ai": "A Washington state probe found some kids' jewelry and school supplies had toxic metals at up to 50 times legal limits. Under a deal announced Dec. 23, Amazon will pay $3.25 million, audit its safeguards and start a test verification program in 2027.",
+  "aiv": 1,
+  "desk": "politics",
+  "img": "1n6nnzw"
+ },
  "1najkml": {
   "tries": 1,
   "done": true,
@@ -1120,18 +1133,6 @@
   "pub": "news.com.au",
   "about": 1,
   "ai": "Nvidia shares fell below US$120 on Dec. 15, half their peak, amid scrutiny of CEO Jensen Huang over AI chips reaching China. The New York Times reported that he told a closed-door congressional hearing about further affairs with foreign nationals.",
-  "aiv": 1
- },
- "1lkjk40": {
-  "tries": 1,
-  "done": true,
-  "title": "U.S. military plans to send troops to Guantanamo Bay as pressure increases on Cuba",
-  "image": "",
-  "desk": "world",
-  "img": "ktagh4",
-  "sum": "No military operation on the island nation has been ordered. The troops plan to conduct military exercises at the U.S. base located in Cuba, the officials said.",
-  "pub": "NBC News",
-  "about": 1,
   "aiv": 1
  }
 }
