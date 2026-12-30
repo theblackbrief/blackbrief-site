@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 21:58:13 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 21:59:07 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout</title>
+   <link>https://theblackbrief.com/p/bj2nr2/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/bj2nr2/</guid>
+   <pubDate>Wed, 30 Dec 2026 21:59:07 GMT</pubDate>
+   <category>anomaly</category>
+   <category>wtf</category>
+   <description>&lt;p&gt;Bitsight researcher Pedro Umbelino warns that older 32-bit systems, including medical devices and payment terminals, could fail after Jan. 19, 2038, when their clocks run out of room. Another expert says some software could hit problems as soon as January 2028.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of New York Post’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/anomaly // #wtf // &lt;a href=&quot;https://nypost.com/2026/12/30/tech/over-300-billion-devices-at-risk-from-y2k38-bug/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/bj2nr2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Urgent safety order for Boeing planes over cracks in wings</title>
    <link>https://theblackbrief.com/p/dp36o1/</link>
@@ -820,14 +829,6 @@
    <guid isPermaLink="true">https://theblackbrief.com/p/dnt59o/</guid>
    <pubDate>Fri, 18 Dec 2026 14:30:57 GMT</pubDate>
    <description>&lt;p&gt;A number of major countries across the world have issued stockpiling advice as concerns escalate.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Newsweek&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.newsweek.com/map-shows-countries-with-stockpiling-advice-as-more-nations-issue-warnings-12836089&quot;&gt;read on newsweek.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/dnt59o/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Struggling Americans are turning to ‘buy now, pay later’ loans for groceries</title>
-   <link>https://theblackbrief.com/p/guws2n/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/guws2n/</guid>
-   <pubDate>Fri, 18 Dec 2026 14:30:25 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;Nearly one-third of buy now, pay later users surveyed by LendingTree earlier in 2026 used the loans for food, more than double the share two years before. Finance experts warn this can signal financial strain, and late payments can bring fees and added debt.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of NPR’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.npr.org/2026/12/18/nx-s1-6071666/struggling-americans-are-turning-to-buy-now-pay-later-loans-for-groceries&quot;&gt;read on npr.org »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/guws2n/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

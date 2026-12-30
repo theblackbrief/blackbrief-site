@@ -4,9 +4,9 @@
   "unfiled": 11,
   "politics": 16,
   "world": 27,
-  "money": 20,
+  "money": 19,
   "tech": 17,
-  "anomaly": 9
+  "anomaly": 10
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout",
   "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings",
   "/politics (words)  Judge says paid early access to Trump’s official posts likely unconstitutional",
   "/world (words)  Thousands of Americans remain stranded in Cuba after U S strike on Havana, reports",
@@ -38,8 +39,7 @@
   "/world (words)  Cuba’s drones may not have posed immediate threat to US., experts say",
   "unfiled (-)  @FinalCutTile: This dude over on Instagram dropping absolute bangers, go give him a follow 🤙",
   "unfiled (-)  More than 55,000lbs of frozen pizzas recalled over plastic pieces",
-  "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
-  "/money (words)  Companies prep price hikes for everything from cars to food in 2027"
+  "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude"
  ],
  "accounts_without_a_desk": [
   {
