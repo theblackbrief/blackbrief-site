@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 06:10:13 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 06:10:50 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Power grid emergency declared in five US states to prevent blackouts</title>
+   <link>https://theblackbrief.com/p/xycq8c/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/xycq8c/</guid>
+   <pubDate>Wed, 30 Dec 2026 06:10:50 GMT</pubDate>
+   <category>anomaly</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;The Energy Department ordered coal plants in Colorado, Indiana, Minnesota, Tennessee and Washington to keep running, even past normal pollution limits. The six orders, issued Dec. 11-18, are expected to last through late March 2027.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of Daily Mail’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/anomaly // #urgent // &lt;a href=&quot;https://www.dailymail.com/sciencetech/article-16399681/power-grid-emergency-colorado-indiana-minnesota-tennessee-washington.html&quot;&gt;read on dailymail.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/xycq8c/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghislaine Maxwell Reportedly Found on Steve Bannon’s…</title>
    <link>https://theblackbrief.com/p/6gnshn/</link>
@@ -822,14 +831,6 @@
    <pubDate>Thu, 17 Dec 2026 02:01:18 GMT</pubDate>
    <category>tech</category>
    <description>&lt;p&gt;Hackers breached a Justice Department emergency alert system, which the department says was being retired and is now offline. Security firm Gambit says phone numbers and texts were stolen. The wave exploiting a Microsoft flaw hit around 80 government agencies.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of US News &amp;amp; World Report’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://www.usnews.com/news/top-news/articles/2026-12-16/us-justice-department-targeted-in-ai-powered-cyberattacks-forbes-reports&quot;&gt;read on usnews.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1ktbvhq/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Outrage after Israeli strike on UN facility in Syria kills four</title>
-   <link>https://theblackbrief.com/p/8723om/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/8723om/</guid>
-   <pubDate>Thu, 17 Dec 2026 02:01:11 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Al Jazeera&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss&quot;&gt;read on aljazeera.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/8723om/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

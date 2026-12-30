@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 9,
   "politics": 15,
-  "world": 27,
+  "world": 26,
   "money": 20,
   "tech": 19,
-  "anomaly": 10
+  "anomaly": 11
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts",
   "/politics (words)  EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghi…",
   "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
@@ -38,8 +39,7 @@
   "/world (words)  @LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS.",
   "/money (words)  Americans Spent 5% More This Christmas... Until You Take Out Inflation",
   "/tech (words)  @LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institut…",
-  "/tech (words)  Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
-  "/world (words)  Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge"
+  "/tech (words)  Popular flu drug linked to worse outcomes for certain severely ill patients, study finds"
  ],
  "accounts_without_a_desk": [
   {

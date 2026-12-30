@@ -1,4 +1,17 @@
 {
+ "xycq8c": {
+  "tries": 1,
+  "done": true,
+  "title": "Power grid emergency declared in five US states to prevent blackouts",
+  "image": "",
+  "sum": "Several US states have been ordered to take emergency steps to secure the power grid for millions as fears of a crisis grow.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "The Energy Department ordered coal plants in Colorado, Indiana, Minnesota, Tennessee and Washington to keep running, even past normal pollution limits. The six orders, issued Dec. 11-18, are expected to last through late March 2027.",
+  "aiv": 1,
+  "desk": "anomaly",
+  "img": "1mu4wis"
+ },
  "6gnshn": {
   "tries": 1,
   "done": true,
@@ -1125,18 +1138,6 @@
   "pub": "US News & World Report",
   "about": 1,
   "ai": "Hackers breached a Justice Department emergency alert system, which the department says was being retired and is now offline. Security firm Gambit says phone numbers and texts were stolen. The wave exploiting a Microsoft flaw hit around 80 government agencies.",
-  "aiv": 1
- },
- "8723om": {
-  "tries": 1,
-  "done": true,
-  "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-  "image": "",
-  "desk": "world",
-  "img": "js4clf",
-  "sum": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-  "pub": "Al Jazeera",
-  "about": 1,
   "aiv": 1
  }
 }
