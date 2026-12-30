@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 11,
-  "politics": 14,
+  "politics": 15,
   "world": 27,
   "money": 19,
   "tech": 18,
-  "anomaly": 11
+  "anomaly": 10
  },
  "filed_by": {
   "you": 0,
@@ -15,8 +15,9 @@
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder",
   "/world (words)  Exclusive: Nuking Cuba",
-  "unfiled (-)  https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors",
+  "/politics (words)  Trump cuts to Medicare Advantage violate campaign promise to seniors",
   "unfiled (-)  @Polymarket: JUST IN: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings,…",
   "/world (words)  Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
   "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts",
@@ -38,8 +39,7 @@
   "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
   "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
-  "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM",
-  "/world (account)  @ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA"
+  "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM"
  ],
  "accounts_without_a_desk": [
   {
