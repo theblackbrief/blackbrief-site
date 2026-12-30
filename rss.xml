@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 15:32:18 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:44:36 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>nationalreview.com</title>
+   <link>https://theblackbrief.com/p/13nzt4j/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/13nzt4j/</guid>
+   <pubDate>Wed, 30 Dec 2026 15:44:36 GMT</pubDate>
+   <description>&lt;p&gt;nationalreview.com&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors&quot;&gt;read on nationalreview.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/13nzt4j/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@Polymarket: JUST IN: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings, up +20% from last year.</title>
    <link>https://theblackbrief.com/p/1qq6qq2/</link>
@@ -820,15 +827,6 @@
    <pubDate>Thu, 17 Dec 2026 14:37:50 GMT</pubDate>
    <category>money</category>
    <description>&lt;p&gt;For the first time since 1941, the S&amp;amp;P 500 is on pace to book losses in each of the final four months of a year&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://www.msn.com/en-us/money/top-stocks/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year/ar-AA2jIy5x&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/2pgbzy/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.</title>
-   <link>https://theblackbrief.com/p/1axrjap/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1axrjap/</guid>
-   <pubDate>Thu, 17 Dec 2026 04:51:24 GMT</pubDate>
-   <category>politics</category>
-   <category>wtf</category>
-   <description>&lt;p&gt;@disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.&lt;/p&gt;&lt;p&gt;/politics // #wtf // &lt;a href=&quot;https://x.com/disclosetv/status/2133423600635949523?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1axrjap/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
