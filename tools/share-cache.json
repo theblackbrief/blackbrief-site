@@ -1,4 +1,10 @@
 {
+ "6okvzh": {
+  "tries": 1,
+  "done": false,
+  "atries": 1,
+  "aitries": 1
+ },
  "7g5pl1": {
   "tries": 1,
   "done": true,
@@ -1125,17 +1131,5 @@
   "atries": 3,
   "aitries": 3,
   "tidy": true
- },
- "y27i7z": {
-  "tries": 1,
-  "done": true,
-  "title": "US population grows at lowest rate since records began, as more people leave than enter",
-  "image": "",
-  "img": "xd80hm",
-  "sum": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-  "pub": "BBC News",
-  "about": 1,
-  "ai": "The Census Bureau estimates the U.S. gained about 507,000 people from July 2025 to July 2026, with a net migration loss of 28,344. The White House hailed its immigration crackdown's effects, while many economists worry about fewer workers to support older people.",
-  "aiv": 1
  }
 }
