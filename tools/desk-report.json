@@ -4,9 +4,9 @@
   "unfiled": 11,
   "politics": 15,
   "world": 27,
-  "money": 19,
+  "money": 20,
   "tech": 18,
-  "anomaly": 10
+  "anomaly": 9
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/money (words)  @Polymarket: JUST IN: The Iran conflict has now cost Americans over $181,000,000,000.00 in higher gas & diese…",
   "unfiled (-)  Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder",
   "/world (words)  Exclusive: Nuking Cuba",
   "/politics (words)  Trump cuts to Medicare Advantage violate campaign promise to seniors",
@@ -38,8 +39,7 @@
   "/money (words)  Companies prep price hikes for everything from cars to food in 2027",
   "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…",
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
-  "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
-  "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM"
+  "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\""
  ],
  "accounts_without_a_desk": [
   {
@@ -53,7 +53,7 @@
   },
   {
    "handle": "@polymarket",
-   "posts": 4,
+   "posts": 5,
    "filed_by_words": [
     "money",
     "politics"
@@ -135,13 +135,6 @@
    "posts": 1,
    "filed_by_words": [
     "world"
-   ]
-  },
-  {
-   "handle": "@rawsalerts",
-   "posts": 1,
-   "filed_by_words": [
-    "anomaly"
    ]
   }
  ]

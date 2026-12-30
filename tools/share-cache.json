@@ -1,4 +1,13 @@
 {
+ "7g5pl1": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: JUST IN: The Iran conflict has now cost Americans over $181,000,000,000.00 in higher gas & diesel prices, or nearly $1,400 per household. — Brown University",
+  "image": "",
+  "media": "",
+  "desk": "money",
+  "img": "1bvlasm"
+ },
  "2b2qpm": {
   "tries": 1,
   "done": true,
@@ -1128,14 +1137,5 @@
   "about": 1,
   "ai": "The Census Bureau estimates the U.S. gained about 507,000 people from July 2025 to July 2026, with a net migration loss of 28,344. The White House hailed its immigration crackdown's effects, while many economists worry about fewer workers to support older people.",
   "aiv": 1
- },
- "7sjnsg": {
-  "tries": 1,
-  "done": true,
-  "title": "@rawsalerts: 🚨 #BREAKING: Zoomers are more depressed than ever, with 87% reporting mental health issues & more than twice as many young adults reporting depression vs a decade prior. ⅓ of those seeking treatment have used mental health apps, which are now seeing record sales.",
-  "image": "",
-  "media": "video",
-  "desk": "anomaly",
-  "img": "1ayonog"
  }
 }
