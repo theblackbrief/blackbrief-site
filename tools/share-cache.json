@@ -1,4 +1,17 @@
 {
+ "679w6g": {
+  "tries": 1,
+  "done": true,
+  "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+  "image": "",
+  "sum": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+  "pub": "Al Jazeera",
+  "about": 1,
+  "ai": "Citing intelligence, Ukraine's president said on Dec. 29 that Moscow had about 70 missiles ready to strike Ukrainian cities. A U.S.-brokered 48-hour truce is due to start Dec. 30, when a 700-for-700 prisoner swap confirmed by both sides is also set to begin.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "1ctppwa"
+ },
  "xycq8c": {
   "tries": 1,
   "done": true,
@@ -1126,18 +1139,6 @@
   "sum": "The new rule will register men automatically rather than require them to register themselves within 30 days of their 18th birthdays.",
   "pub": "Stars and Stripes",
   "about": 1,
-  "aiv": 1
- },
- "1ktbvhq": {
-  "tries": 1,
-  "done": true,
-  "title": "US Justice Department Breached as Part of AI-Powered Hacking Wave",
-  "image": "",
-  "desk": "tech",
-  "img": "1hp87jr",
-  "pub": "US News & World Report",
-  "about": 1,
-  "ai": "Hackers breached a Justice Department emergency alert system, which the department says was being retired and is now offline. Security firm Gambit says phone numbers and texts were stolen. The wave exploiting a Microsoft flaw hit around 80 government agencies.",
   "aiv": 1
  }
 }
