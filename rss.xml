@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 19:44:34 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 19:44:43 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Judge says paid early access to Trump’s official posts likely unconstitutional</title>
+   <link>https://theblackbrief.com/p/izf39t/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/izf39t/</guid>
+   <pubDate>Wed, 30 Dec 2026 19:44:43 GMT</pubDate>
+   <category>politics</category>
+   <description>&lt;p&gt;U.S. District Judge J. Paul Oetken in Manhattan found that a fee of up to $ 100,000 a month for early access to President Donald Trump’s potentially market-moving Truth Social posts likely violated the plaintiffs’ First and Fifth Amendment …&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Baltimore Sun&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://www.baltimoresun.com/2026/12/30/judge-says-paid-early-access-to-trumps-official-posts-likely-unconstitutional/&quot;&gt;read on baltimoresun.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/izf39t/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>people.com</title>
    <link>https://theblackbrief.com/p/6okvzh/</link>
@@ -820,14 +828,6 @@
    <category>tech</category>
    <category>urgent</category>
    <description>&lt;p&gt;Power grid operators across the U.S. are considering the possibility of cutting electricity to data centers during emergencies.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Newsweek&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.newsweek.com/power-grid-outage-blackout-data-centers-ai-pjm-12837681&quot;&gt;read on newsweek.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/ojx1eo/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Russia loads nuclear-capable intercontinental ballistic missle into silo as Kremlin warns Kaliningrad troops have been deployed</title>
-   <link>https://theblackbrief.com/p/owcwuk/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/owcwuk/</guid>
-   <pubDate>Fri, 18 Dec 2026 02:25:05 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;Russia loads nuclear-capable intercontinental ballistic missle into silo as Kremlin warns Kaliningrad troops have been deployed&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.news24.com.au/world/europe/russia-loads-nuclearcapable-intercontinental-ballistic-missle-into-silo-as-kremlin-warns-kaliningrad-troops-have-been-deployed/news-story/a9511928ac0317bb55d72eb9d704df81&quot;&gt;read on news24.com.au »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/owcwuk/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
