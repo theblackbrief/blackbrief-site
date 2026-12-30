@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 06:11:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:32:18 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: JUST IN: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings, up +20% from last year.</title>
+   <link>https://theblackbrief.com/p/1qq6qq2/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1qq6qq2/</guid>
+   <pubDate>Wed, 30 Dec 2026 15:32:18 GMT</pubDate>
+   <description>&lt;p&gt;@Polymarket: JUST IN: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings, up +20% from last year.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Polymarket/status/2138291764561940883?Ob=OmlLk3udGavY5WSXDxE&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1qq6qq2/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Zelenskyy warns Russia planning significant New Year’s Eve missile attack</title>
    <link>https://theblackbrief.com/p/679w6g/</link>
@@ -822,15 +829,6 @@
    <category>politics</category>
    <category>wtf</category>
    <description>&lt;p&gt;@disclosetv: JUST IN - Trump vetoes Epstein Files Transparency Act II.&lt;/p&gt;&lt;p&gt;/politics // #wtf // &lt;a href=&quot;https://x.com/disclosetv/status/2133423600635949523?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1axrjap/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Automatic registration for military draft takes effect this week</title>
-   <link>https://theblackbrief.com/p/14pcf5f/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/14pcf5f/</guid>
-   <pubDate>Thu, 17 Dec 2026 02:01:47 GMT</pubDate>
-   <category>world</category>
-   <category>urgent</category>
-   <description>&lt;p&gt;The new rule will register men automatically rather than require them to register themselves within 30 days of their 18th birthdays.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Stars and Stripes&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // #urgent // &lt;a href=&quot;https://www.stripes.com/theaters/us/2026-12-16/automatic-registration-military-draft-23778069.html&quot;&gt;read on stripes.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/14pcf5f/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>
