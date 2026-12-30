@@ -1,4 +1,17 @@
 {
+ "6gnshn": {
+  "tries": 1,
+  "done": true,
+  "title": "EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghislaine Maxwell Reportedly Found on Steve Bannon’s Phone",
+  "image": "",
+  "sum": "Donald Trump's Department of Justice is facing a December 30 deadline demanded by a Democratic congresswoman to provide access to unredacted Jeffrey Epstein records, including a photograph reportedly showing the president alongside convicted trafficker Ghislaine Maxwell that was allegedly…",
+  "pub": "AOL.com",
+  "about": 1,
+  "ai": "Rep. Madeleine Dean's Dec. 23 letter gave Attorney General Todd Blanche until Dec. 30 to open four records unredacted, including a memo on possible co-conspirators. She alleges repeated DOJ noncompliance. It is unclear whether the department has complied.",
+  "aiv": 1,
+  "desk": "politics",
+  "img": "10ksy9a"
+ },
  "1lx14rq": {
   "tries": 1,
   "done": true,
@@ -1125,14 +1138,5 @@
   "pub": "Al Jazeera",
   "about": 1,
   "aiv": 1
- },
- "1sm0gow": {
-  "tries": 1,
-  "done": true,
-  "title": "@juliandorey: \"You have to either believe that Trump scammed us the entire time... or you have to believe that Trump is getting senile.\" Former NCTC Director @joekent16jan19 thinks there's a third option, and it's much darker",
-  "image": "",
-  "media": "video",
-  "desk": "politics",
-  "img": "1x2qgs1"
  }
 }

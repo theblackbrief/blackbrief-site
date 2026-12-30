@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghi…",
   "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
   "/politics (words)  @remarks: JUST IN: 🇺🇸 US Justice Department orders social media companies to identify critics of President…",
@@ -38,8 +39,7 @@
   "/money (words)  Americans Spent 5% More This Christmas... Until You Take Out Inflation",
   "/tech (words)  @LeadingReport: In-person socializing among young U.S. adults fell nearly 50% from 2010 to 2019, per Institut…",
   "/tech (words)  Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
-  "/world (words)  Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge",
-  "/tech (words)  Ransomware threat knocks 121 state government websites offline"
+  "/world (words)  Deadly sickness strikes wealthy California enclave as 1,000 cases reported in massive surge"
  ],
  "accounts_without_a_desk": [
   {
@@ -114,13 +114,6 @@
    "posts": 1,
    "filed_by_words": [
     "world"
-   ]
-  },
-  {
-   "handle": "@juliandorey",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
    ]
   },
   {
