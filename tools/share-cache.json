@@ -1,4 +1,16 @@
 {
+ "dp36o1": {
+  "tries": 1,
+  "done": true,
+  "title": "Urgent safety order for Boeing planes over cracks in wings",
+  "image": "",
+  "sum": "An urgent order has been issued after a potentially devastating flaw was found in a common jet airliner which carried hundreds of people in the US.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "The FAA ordered checks on 40 US-operated Boeing 757-200s with scimitar winglets after 13 cracks were found. It warned the flaw could lead to partial wing loss and loss of control. Carriers have until Feb. 11, 2027, to inspect the jets.",
+  "aiv": 1,
+  "img": "1ola3b6"
+ },
  "izf39t": {
   "tries": 1,
   "done": true,
@@ -12,10 +24,15 @@
   "img": "nb4dij"
  },
  "6okvzh": {
-  "tries": 2,
-  "done": false,
-  "atries": 2,
-  "aitries": 2
+  "tries": 3,
+  "done": true,
+  "atries": 3,
+  "aitries": 3,
+  "title": "Thousands of Americans remain stranded in Cuba after U S strike on Havana, reports",
+  "guess": true,
+  "tidy": true,
+  "desk": "world",
+  "img": "18we4p9"
  },
  "7g5pl1": {
   "tries": 1,
@@ -1118,18 +1135,6 @@
   "pub": "NPR",
   "about": 1,
   "ai": "Nearly one-third of buy now, pay later users surveyed by LendingTree earlier in 2026 used the loans for food, more than double the share two years before. Finance experts warn this can signal financial strain, and late payments can bring fees and added debt.",
-  "aiv": 1
- },
- "ojx1eo": {
-  "tries": 1,
-  "done": true,
-  "title": "US grid operators eye cutting power to data centers amid blackout fears—map",
-  "image": "",
-  "desk": "tech",
-  "img": "hh0gqr",
-  "sum": "Power grid operators across the U.S. are considering the possibility of cutting electricity to data centers during emergencies.",
-  "pub": "Newsweek",
-  "about": 1,
   "aiv": 1
  }
 }

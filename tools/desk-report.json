@@ -3,9 +3,9 @@
  "desks": {
   "unfiled": 11,
   "politics": 16,
-  "world": 26,
+  "world": 27,
   "money": 20,
-  "tech": 18,
+  "tech": 17,
   "anomaly": 9
  },
  "filed_by": {
@@ -15,8 +15,9 @@
   "words_over_account": 1
  },
  "newest": [
+  "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings",
   "/politics (words)  Judge says paid early access to Trump’s official posts likely unconstitutional",
-  "unfiled (-)  https://people.com/thousands-of-americans-remain-stranded-in-cuba-after-u-s-strike-on-havana-reports-12430854",
+  "/world (words)  Thousands of Americans remain stranded in Cuba after U S strike on Havana, reports",
   "/money (words)  @Polymarket: JUST IN: The Iran conflict has now cost Americans over $181,000,000,000.00 in higher gas & diese…",
   "unfiled (-)  Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder",
   "/world (words)  Exclusive: Nuking Cuba",
@@ -38,8 +39,7 @@
   "unfiled (-)  @FinalCutTile: This dude over on Instagram dropping absolute bangers, go give him a follow 🤙",
   "unfiled (-)  More than 55,000lbs of frozen pizzas recalled over plastic pieces",
   "/tech (words)  “Actual Spyware”? Anthropic Busted Hiding Secret Scanner Inside Claude",
-  "/money (words)  Companies prep price hikes for everything from cars to food in 2027",
-  "/politics (words)  @DMichaelTripi: NEW: Trump to work with Democrats on amnesty, allowing undocumented immigrants the ability to…"
+  "/money (words)  Companies prep price hikes for everything from cars to food in 2027"
  ],
  "accounts_without_a_desk": [
   {
