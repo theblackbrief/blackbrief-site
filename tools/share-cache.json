@@ -1,9 +1,20 @@
 {
- "13nzt4j": {
+ "1o0f3n4": {
   "tries": 1,
+  "done": true,
+  "title": "Exclusive: Nuking Cuba",
+  "image": "",
+  "pub": "Ken Klippenstein",
+  "about": 1,
+  "aiv": 1,
+  "desk": "world",
+  "img": "12ro8f0"
+ },
+ "13nzt4j": {
+  "tries": 2,
   "done": false,
-  "atries": 1,
-  "aitries": 1
+  "atries": 2,
+  "aitries": 2
  },
  "1qq6qq2": {
   "tries": 1,
@@ -1121,17 +1132,6 @@
   "pub": "BBC News",
   "about": 1,
   "ai": "Nigeria's grid operator says nationwide blackouts struck on both Dec. 16 and Dec. 17. Power has since returned to parts of Abuja, Lagos and other cities. The operator is investigating the cause and says it cannot rule out sabotage or other external interference.",
-  "aiv": 1
- },
- "2pgbzy": {
-  "tries": 1,
-  "done": true,
-  "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-  "image": "",
-  "desk": "money",
-  "img": "14iy6lx",
-  "pub": "MarketWatch",
-  "about": 1,
   "aiv": 1
  }
 }

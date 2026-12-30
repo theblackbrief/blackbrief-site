@@ -3,8 +3,8 @@
  "desks": {
   "unfiled": 11,
   "politics": 14,
-  "world": 26,
-  "money": 20,
+  "world": 27,
+  "money": 19,
   "tech": 18,
   "anomaly": 11
  },
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  Exclusive: Nuking Cuba",
   "unfiled (-)  https://www.nationalreview.com/article/trump-cuts-to-medicare-advantage-violate-campaign-promise-to-seniors",
   "unfiled (-)  @Polymarket: JUST IN: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings,…",
   "/world (words)  Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
@@ -38,8 +39,7 @@
   "/world (over_account)  @unusual_whales: BREAKING: President Trump has ordered strikes on at least 8 countries since returning to off…",
   "/world (words)  @disclosetv: NOW - Trump calls the strikes against Cuba \"a flawless performance.\"",
   "/world (words)  @disclosetv: JUST IN - Cuba severs diplomatic ties with the United States: FM",
-  "/world (account)  @ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA",
-  "/world (words)  @LeadingReport: U.S. dropped 32 precision bоmbs on Havana, Cuba, per POTUS."
+  "/world (account)  @ShaykhSulaiman: FOOTAGE OF MOMENT OF STRIKE ON CUBA"
  ],
  "accounts_without_a_desk": [
   {
