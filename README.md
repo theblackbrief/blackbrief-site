@@ -34,7 +34,7 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | `old-posts.txt` | Posts housekeeping has taken out. Move a line back to restore it |
 | `p/` and `cards/` | A share page and share picture for each post. Built by GitHub, don't edit |
 | `rss.xml` | The RSS feed. Built by GitHub, don't edit |
-| `shortlist/` | The private story-suggestions page. Its data lives in the private `blackbrief-shortlist` repo |
+| `shortlist/` | Sends old bookmarks to shortlist.theblackbrief.com, the private story-suggestions page (its own repo, `shortlist-page`) |
 | `404.html` | Sends an unbuilt share link to the post on the main page |
 | `tools/` | The scripts GitHub runs, below |
 

@@ -4,157 +4,18 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="robots" content="noindex,nofollow"/>
-<meta name="theme-color" content="#000000"/>
+<meta name="referrer" content="no-referrer"/>
 <title>shortlist/blackbrief</title>
-<!-- its own icon: the site's mark on red, so its tab and bookmark stand apart from the live site -->
-<link rel="icon" type="image/png" href="/shortlist/icon.png"/>
-<link rel="apple-touch-icon" href="/shortlist/icon.png"/>
-<!-- SHORTLIST (Dec 2026): stories already posted are hidden (see POSTED STORIES below). Ryan's private list of story suggestions, written
-     every 3 hours into the private repo blackbrief-shortlist (see PRIVATE PICKS). Not linked
-     from the site and hidden from search engines. Nothing here posts by
-     itself: "post" hands the link to Ryan's own Shortcut (tbb/post). -->
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet"/>
-<style>
-/* the site's look (assets/site.css): black page, hairlines, mono labels, one accent */
-:root{--bg:#000;--line:#1f1f1f;--text:#f2f2f2;--sub:#b4b4b4;--muted:#8c8c8c;--red:#ff4040;--brand:#cc2222;--amber:#ffaa00;
---world:#d8f05a;--politics:#a58cff;--money:#79d4e6;--tech:#4fa8ff;--anomaly:#ff7ae0;
---serif:'Source Serif 4',Georgia,serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
-@media (prefers-color-scheme:light){:root{--bg:#f5f5f5;--line:#dedede;--text:#121212;--sub:#5c5c5c;--muted:#5c5c5c;--red:#cc1111;--amber:#c46a00;
---world:#6a7000;--politics:#5a2dff;--money:#00728f;--tech:#0058c8;--anomaly:#b8149a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);-webkit-text-size-adjust:100%}
-header,main{max-width:680px;margin:0 auto;padding:0 18px}
-header{padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-h1{margin:0;font:700 24px/1 'Zilla Slab',serif}
-h1 b{color:var(--brand);margin:0 .22em}
-/* every label: mono, capitals, a little spacing */
-.label,h2,.sub,.top,.btns a,.empty,.keymsg,.keyform button{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;line-height:1.4}
-h1 .label{margin-left:12px;color:var(--muted);vertical-align:middle}
-.sub{color:var(--muted);margin-top:10px}
-main{padding-bottom:48px}
-h2{margin:26px 0 0;padding-bottom:8px;border-bottom:1px solid var(--line);color:var(--muted)}
-.row{padding:16px 0;border-bottom:1px solid var(--line);transition:opacity .2s}
-.row.done{opacity:.38}
-.top{display:flex;align-items:center;gap:10px;color:var(--muted);white-space:nowrap}
-.top .who{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
-.top .tag{color:var(--amber)}
-.top .tag.red{color:var(--red)}
-.top .desk{color:var(--text)}
-.top .desk b{font-weight:400;color:var(--dk,var(--muted))}
-.title{margin:8px 0 0;font-size:18px;line-height:1.3;font-weight:600}
-.title a{color:inherit;text-decoration:none}
-.why{margin-top:6px;font-size:14px;line-height:1.4;font-style:italic;color:var(--sub)}
-.btns{display:flex;gap:22px;margin:4px 0 -10px}
-.btns a{padding:10px 0;color:var(--muted);text-decoration:none;-webkit-tap-highlight-color:transparent}
-.btns a.post{color:var(--red);font-weight:600}
-@media(hover:hover){.btns a:hover{color:var(--text)}.btns a.post:hover{color:var(--red);text-decoration:underline}}
-.empty{color:var(--muted);padding:40px 0;text-align:center}
-.keyform{padding:40px 0;text-align:center}
-.keymsg{color:var(--muted);margin-bottom:16px}
-.keyform input{width:100%;max-width:340px;font:16px var(--mono);padding:10px 12px;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--text)}
-.keyform input:focus{outline:none;border-color:var(--muted)}
-.keyform button{display:block;margin:14px auto 0;padding:10px 28px;border:1px solid var(--red);border-radius:0;background:none;color:var(--red);font-weight:600;cursor:pointer}
-</style>
-</head>
-<body>
-<header>
-<h1>the<b>/</b>black brief<span class="label">shortlist</span></h1>
-<div class="sub" id="sub">loading…</div>
-</header>
-<main id="list"></main>
+<!-- The shortlist moved to shortlist.theblackbrief.com. On the first visit from
+     each device this hands over the saved key and done marks, then removes them
+     from here, so the key no longer sits beside the live site. -->
 <script>
 (function(){
-var SHORTCUT='tbb/post';
-var DONE='bb-shortlist-done';
-var done={};try{done=JSON.parse(localStorage.getItem(DONE)||'{}');}catch(e){}
-function save(){try{localStorage.setItem(DONE,JSON.stringify(done));}catch(e){}}
-function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function ago(iso){if(!iso)return'';var m=Math.round((Date.now()-Date.parse(iso))/6e4);if(m<60)return m+'m ago';var h=Math.round(m/60);return h<48?h+'h ago':Math.round(h/24)+'d ago';}
-function when(iso){var d=new Date(iso),t=new Date();var day=d.toDateString()===t.toDateString()?'today':(new Date(t-864e5).toDateString()===d.toDateString()?'yesterday':d.toLocaleDateString(undefined,{weekday:'long'}));
-return day+', '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});}
-// a short X search for the same story: the longest words of the headline
-function xSearch(t){var w=String(t).replace(/^odds swing: /i,'').replace(/[^\w\s'-]/g,' ').split(/\s+/).filter(function(x){return x.length>3;});
-w.sort(function(a,b){return b.length-a.length;});return 'https://x.com/search?f=live&q='+encodeURIComponent(w.slice(0,4).join(' '));}
-function card(it){
-var key=it.link,cls='row'+(done[key]?' done':'');
-var tag=it.tag?'<span class="tag'+(it.tag==='urgent'||it.tag==='headline'?' red':'')+'">'+esc(it.tag)+'</span>':'';
-var post='shortcuts://run-shortcut?name='+encodeURIComponent(SHORTCUT)+'&input=text&text='+encodeURIComponent(it.link);
-return '<div class="'+cls+'" style="--dk:var(--'+esc(it.desk)+')" data-k="'+esc(key)+'">'+
-'<div class="top"><span class="who">'+esc(it.source)+(it.time?' · '+ago(it.time):'')+'</span>'+tag+'<span class="desk"><b>/</b>'+esc(it.desk)+'</span></div>'+
-'<div class="title"><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></div>'+
-'<div class="why">'+esc(it.why)+'</div>'+
-'<div class="btns"><a class="post" href="'+esc(post)+'">post »</a><a href="'+esc(it.link)+'" target="_blank" rel="noopener">read</a><a href="'+esc(xSearch(it.title))+'" target="_blank" rel="noopener">find on X</a></div></div>';}
-// POSTED STORIES (Dec 8, 2026): a story that is already in posts.txt or
-// old-posts.txt is hidden on every device. The list is checked again when the
-// page comes back into view (after the Shortcut) and every minute.
-var RAW='https'+'://raw.githubusercontent.com/theblackbrief/blackbrief-site/main/';
-var runs=[],posted={};
-function same(u){try{var x=new URL(u);return (x.hostname.replace(/^(www|m|mobile)\./,'')+x.pathname.replace(/\/$/,'')).toLowerCase();}catch(e){return String(u).toLowerCase();}}
-function grab(u){return fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.text():'';}).catch(function(){return '';});}
-function loadPosted(){
-return Promise.all([grab(RAW+'posts.txt'),grab('/posts.txt'),grab(RAW+'old-posts.txt')]).then(function(t){
-var next={},m,re=/https?:\/\/\S+/g,all=t.join('\n');
-while((m=re.exec(all)))next[same(m[0])]=1;
-if(all)posted=next;
-});
-}
-function draw(){
-var html='',shown=0,used=0;
-runs.forEach(function(r){
-var cards='';
-r.items.forEach(function(it){if(posted[same(it.link)]){used++;return;}shown++;cards+=card(it);});
-if(cards)html+='<h2>'+esc(when(r.at))+' · from '+r.looked_at+' stories</h2>'+cards;
-});
-if(!runs.length)html='<div class="empty">no picks yet. the first run fills this page.</div>';
-else if(!shown)html='<div class="empty">all caught up. new picks arrive every 3 hours, 6 am to 9 pm.</div>';
-document.getElementById('list').innerHTML=html;
-document.getElementById('sub').textContent=runs.length?'updated '+ago(runs[0].at)+' · '+shown+' waiting'+(used?' · '+used+' already posted':''):'';
-}
-// PRIVATE PICKS (Dec 13, 2026): the picks live in the private repo
-// theblackbrief/blackbrief-shortlist (data.json). This page reads them with a
-// viewer key: a fine-grained GitHub token with read-only Contents on that repo
-// only. It is asked for once and kept on this device (localStorage: bb-viewer-key).
-// Replacing the key on GitHub cuts off every device that used the old one.
-var KEY='bb-viewer-key';
-var API='https'+'://api.github.com/repos/theblackbrief/blackbrief-shortlist/contents/data.json';
-function viewerKey(){try{return localStorage.getItem(KEY)||'';}catch(e){return '';}}
-function askKey(msg){
-document.getElementById('sub').textContent='';
-document.getElementById('list').innerHTML='<form id="keyform" class="keyform"><div class="keymsg">'+esc(msg)+'</div>'+
-'<input id="keyin" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="viewer key"/>'+
-'<button type="submit">open</button></form>';
-document.getElementById('keyform').addEventListener('submit',function(e){e.preventDefault();
-var k=document.getElementById('keyin').value.trim();if(!k)return;
-try{localStorage.setItem(KEY,k);}catch(x){}start();});
-}
-function loadPicks(){
-var k=viewerKey();
-if(!k)return Promise.reject('nokey');
-return fetch(API+'?t='+Date.now(),{cache:'no-store',headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github.raw+json'}}).then(function(r){
-if(r.status===401||r.status===403||r.status===404)throw 'badkey';
-if(!r.ok)throw 'down';
-return r.json();
-});
-}
-function start(){
-document.getElementById('sub').textContent='loading…';
-Promise.all([loadPicks(),loadPosted()]).then(function(v){
-runs=v[0].runs||[];draw();
-}).catch(function(err){
-if(err==='nokey')askKey('this page is private. enter your viewer key.');
-else if(err==='badkey'){try{localStorage.removeItem(KEY);}catch(x){}askKey('that key did not work, or it has been replaced. enter the current viewer key.');}
-else document.getElementById('sub').textContent='could not load the shortlist.';
-});
-}
-start();
-function refresh(){if(document.hidden||!runs.length)return;loadPosted().then(draw);}
-document.addEventListener('visibilitychange',refresh);
-setInterval(refresh,60000);
-// tapping "post" dims that story right away; it disappears once it is in posts.txt
-document.addEventListener('click',function(e){var a=e.target.closest('.btns a.post');if(!a)return;var c=a.closest('.row');done[c.getAttribute('data-k')]=Date.now();
-var cut=Date.now()-14*864e5;for(var k in done)if(done[k]<cut)delete done[k];save();c.classList.add('done');});
+var NEW='https'+'://shortlist.theblackbrief.com/',K='bb-viewer-key',D='bb-shortlist-done',key,done;
+try{key=localStorage.getItem(K);done=localStorage.getItem(D);localStorage.removeItem(K);localStorage.removeItem(D);}catch(e){}
+location.replace(NEW+(key?'#move='+encodeURIComponent(JSON.stringify({key:key,done:done||'{}'})):''));
 })();
 </script>
-</body>
+</head>
+<body><p><a href="https://shortlist.theblackbrief.com/">The shortlist has moved here.</a></p></body>
 </html>
