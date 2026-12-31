@@ -3,10 +3,10 @@
  "desks": {
   "unfiled": 11,
   "politics": 17,
-  "world": 29,
+  "world": 30,
   "money": 17,
   "tech": 17,
-  "anomaly": 9
+  "anomaly": 8
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  @PolitlcsUK: 🚨 REMINDER: From tomorrow, to create a “smoke-free UK”, anyone born on or after 1 January 2009…",
   "/world (words)  @InsiderWN: #BREAKING: U.S. issues Security Alert for the entire Caribbean, warning the situation in Cuba is…",
   "/world (account)  @visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba",
   "unfiled (-)  100,000 batteries recalled over risks of choking and chemical burns",
@@ -38,8 +39,7 @@
   "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
   "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots",
   "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
-  "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
-  "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…"
+  "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down"
  ],
  "accounts_without_a_desk": [
   {
@@ -132,6 +132,13 @@
   },
   {
    "handle": "@newswire_us",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
+   ]
+  },
+  {
+   "handle": "@politlcsuk",
    "posts": 1,
    "filed_by_words": [
     "world"

@@ -1,4 +1,13 @@
 {
+ "15w5vwb": {
+  "tries": 1,
+  "done": true,
+  "title": "@PolitlcsUK: 🚨 REMINDER: From tomorrow, to create a “smoke-free UK”, anyone born on or after 1 January 2009 will never be able to buy cigarettes or tobacco Adults will face fines of up to £5,000 for buying or attempting to buy on their behalf",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "10utpgr"
+ },
  "sye1ko": {
   "tries": 1,
   "done": true,
@@ -1123,19 +1132,6 @@
   "pub": "Futurism",
   "about": 1,
   "ai": "BBC journalist Thomas Germain tested Amazon's $75 Bee Frontier wearable and reported that it logged his salary, medication doses and details of his sex life. Amazon told the BBC the device stores no audio and encrypts any saved transcripts.",
-  "aiv": 1
- },
- "3fhqj4": {
-  "tries": 1,
-  "done": true,
-  "title": "Americans urged to prepare emergency supplies now as powerful winter storms threaten six states",
-  "image": "",
-  "desk": "anomaly",
-  "img": "jcvpr8",
-  "sum": "Americans have been urged to prepare emergency supplies as powerful winter storms threaten to unleash heavy snow and potentially life-threatening conditions.",
-  "pub": "Daily Mail",
-  "about": 1,
-  "ai": "National Weather Service winter storm warnings cover parts of Washington, Oregon, California, Nevada, Idaho and Montana, with up to 3 feet of snow possible in places. Some last until Dec. 22, and drivers are urged to carry food, water and blankets.",
   "aiv": 1
  }
 }
