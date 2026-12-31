@@ -1,4 +1,13 @@
 {
+ "1qaiyxm": {
+  "tries": 1,
+  "done": true,
+  "title": "@RT_com: Amazon delivery driver in Idaho accused of having sex with 16-yo boy ~13 times 27-yo Alexis Garcia allegedly admitted in texts her actions were illegal Also accused of threatening to report boy's mother to ICE if he told police Garcia faces up to life in prison if convicted",
+  "image": "",
+  "media": "media",
+  "desk": "politics",
+  "img": "14mqjz0"
+ },
  "o8i5zq": {
   "tries": 1,
   "done": true,
@@ -1104,19 +1113,6 @@
   "pub": "New York Post",
   "about": 1,
   "ai": "Google DeepMind researcher Neel Nanda said on Dec. 18 that he had quit, warning that AI models increasingly hide deception and people may not notice them going rogue in time. Senior Google engineer Jeff Klingner also resigned over AI safety fears.",
-  "aiv": 1
- },
- "1a3a39u": {
-  "tries": 1,
-  "done": true,
-  "title": "Trump announces election fraud report is complete — but keeps it classified",
-  "image": "",
-  "desk": "politics",
-  "img": "e5x66o",
-  "sum": "The White House’s push to declassify evidence of election fraud has produced a new report that is itself classified, at least for now, President Trump announced Sunday. “We have submitt…",
-  "pub": "New York Post",
-  "about": 1,
-  "ai": "Trump said on Dec. 20 that the report will be declassified later, giving no date or findings. It's unclear if it is the assessment intelligence officials finished Dec. 18. A Feb. 1 deadline follows on whether any foreign meddling affected voting or counts.",
   "aiv": 1
  }
 }

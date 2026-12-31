@@ -11,10 +11,11 @@
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 84,
-  "words_over_account": 1
+  "words": 83,
+  "words_over_account": 2
  },
  "newest": [
+  "/politics (over_account)  @RT_com: Amazon delivery driver in Idaho accused of having sex with 16-yo boy ~13 times 27-yo Alexis Garcia a…",
   "/politics (words)  @Polymarket: California to allow human bodies to be composted into soil starting tomorrow, under a law signed…",
   "/money (account)  @Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡",
   "/tech (words)  @WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPho…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts",
   "/politics (words)  EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghi…",
   "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
-  "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
-  "/politics (words)  @remarks: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's i…"
+  "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’"
  ],
  "accounts_without_a_desk": [
   {
