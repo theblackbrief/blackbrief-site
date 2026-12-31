@@ -2,8 +2,8 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 12,
-  "politics": 17,
-  "world": 29,
+  "politics": 18,
+  "world": 28,
   "money": 17,
   "tech": 17,
   "anomaly": 8
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/politics (words)  @Polymarket: California to allow human bodies to be composted into soil starting tomorrow, under a law signed…",
   "/money (account)  @Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡",
   "/tech (words)  @WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPho…",
   "unfiled (-)  Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report",
@@ -38,8 +39,7 @@
   "/politics (words)  EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghi…",
   "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
-  "/politics (words)  @remarks: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's i…",
-  "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report"
+  "/politics (words)  @remarks: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's i…"
  ],
  "accounts_without_a_desk": [
   {
@@ -53,10 +53,10 @@
   },
   {
    "handle": "@polymarket",
-   "posts": 4,
+   "posts": 5,
    "filed_by_words": [
-    "money",
-    "politics"
+    "politics",
+    "money"
    ]
   },
   {
