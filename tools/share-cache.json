@@ -1,4 +1,16 @@
 {
+ "1zinjv": {
+  "tries": 1,
+  "done": true,
+  "title": "100,000 batteries recalled over risks of choking and chemical burns",
+  "image": "",
+  "sum": "More than 100,000 batteries sold on Amazon have been urgently recalled over packaging flaws that could allow young children to swallow them, potentially causing serious injuries",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "LiCB's Dec. 17 recall covers 107,701 button and coin batteries, including ones recalled in May. U.S. safety officials say they lack required child-resistant packaging and warnings. No injuries are reported; buyers should stop use and seek refunds.",
+  "aiv": 1,
+  "img": "mqtk8w"
+ },
  "1hsr5ae": {
   "tries": 1,
   "done": true,
@@ -1131,14 +1143,5 @@
   "pub": "Yahoo! Finance",
   "about": 1,
   "aitries": 3
- },
- "12n06cj": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: BREAKING: Quest Diagnostics reveals a cyberattack exposed the personal information of 2.45 million patients — potentially including Social Security numbers, diagnoses, & lab results.",
-  "image": "",
-  "media": "",
-  "desk": "money",
-  "img": "6zayn9"
  }
 }
