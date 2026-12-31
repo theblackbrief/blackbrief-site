@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 11,
   "politics": 17,
-  "world": 28,
+  "world": 29,
   "money": 17,
   "tech": 17,
-  "anomaly": 10
+  "anomaly": 9
  },
  "filed_by": {
   "you": 0,
-  "account": 1,
-  "words": 87,
+  "account": 2,
+  "words": 86,
   "words_over_account": 1
  },
  "newest": [
+  "/world (account)  @visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba",
   "unfiled (-)  100,000 batteries recalled over risks of choking and chemical burns",
   "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
   "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…",
@@ -38,8 +39,7 @@
   "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
   "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
   "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…",
-  "/tech (words)  National Guard put on alert amid wave of cyberattacks in US",
-  "/world (words)  Cuba’s drones may not have posed immediate threat to US., experts say"
+  "/tech (words)  National Guard put on alert amid wave of cyberattacks in US"
  ],
  "accounts_without_a_desk": [
   {

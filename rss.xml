@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 05:13:24 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 05:23:46 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba</title>
+   <link>https://theblackbrief.com/p/sqn0v0/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/sqn0v0/</guid>
+   <pubDate>Thu, 31 Dec 2026 05:23:46 GMT</pubDate>
+   <category>world</category>
+   <description>&lt;p&gt;@visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://x.com/visegrad24/status/2138493738129203631?SJ=nBVmzmlKMNZ_OnxFUyM&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/sqn0v0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>100,000 batteries recalled over risks of choking and chemical burns</title>
    <link>https://theblackbrief.com/p/1zinjv/</link>
@@ -822,14 +830,6 @@
    <pubDate>Sat, 19 Dec 2026 14:44:02 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;As Cuba raises combat readiness, one expert told Newsweek the country &amp;quot;could make things miserable for any occupation force.&amp;quot;&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Newsweek&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.newsweek.com/cuba-prepares-for-war-as-us-military-to-send-hundreds-of-troops-12840521&quot;&gt;read on newsweek.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/ihomy0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper products</title>
-   <link>https://theblackbrief.com/p/1nyfvys/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/1nyfvys/</guid>
-   <pubDate>Sat, 19 Dec 2026 00:00:33 GMT</pubDate>
-   <category>anomaly</category>
-   <description>&lt;p&gt;Misinformation related to routine testing of an emergency alert system, as well as a U.S. military preparedness operation, has stoked fears — and panic buying.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Yahoo! Finance&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://finance.yahoo.com/small-business/articles/costco-cfo-says-members-clearing-164049925.html&quot;&gt;read on finance.yahoo.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1nyfvys/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

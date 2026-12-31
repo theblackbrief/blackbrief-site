@@ -1,4 +1,13 @@
 {
+ "sqn0v0": {
+  "tries": 1,
+  "done": true,
+  "title": "@visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "pbgkk9"
+ },
  "1zinjv": {
   "tries": 1,
   "done": true,
@@ -1131,17 +1140,5 @@
   "pub": "Newsweek",
   "about": 1,
   "aiv": 1
- },
- "1nyfvys": {
-  "tries": 1,
-  "done": true,
-  "title": "Costco CFO says members are clearing its aisles of ‘emergency items’ like canned food, generators and paper products",
-  "image": "",
-  "desk": "anomaly",
-  "img": "1mxo38k",
-  "sum": "Misinformation related to routine testing of an emergency alert system, as well as a U.S. military preparedness operation, has stoked fears — and panic buying.",
-  "pub": "Yahoo! Finance",
-  "about": 1,
-  "aitries": 3
  }
 }
