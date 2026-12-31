@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 16:29:16 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 16:59:14 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡</title>
+   <link>https://theblackbrief.com/p/3ou15k/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/3ou15k/</guid>
+   <pubDate>Thu, 31 Dec 2026 16:59:14 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;@Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://x.com/Barchart/status/2138387733089566770?Dk=i4s5YGO47HQvv0L4LfA&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/3ou15k/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.</title>
    <link>https://theblackbrief.com/p/klgxyd/</link>
@@ -820,14 +828,6 @@
    <pubDate>Sun, 20 Dec 2026 13:28:27 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;“Prepare For War”: NATO Has Issued A Call To Large Companies&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://charter97.org/en/news/2026/12/20/709569/&quot;&gt;read on charter97.org »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1frqc7b/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Germany mandates reserve training for those up to 65</title>
-   <link>https://theblackbrief.com/p/30gqih/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/30gqih/</guid>
-   <pubDate>Sun, 20 Dec 2026 13:28:09 GMT</pubDate>
-   <category>world</category>
-   <description>&lt;p&gt;Germany, which is rearming itself in preparation for war with Russia, is striving to secure reserve forces, including by raising the maximum age for reserve training call-ups to 65.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by THE CHOSUNILBO&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.msn.com/en-xl/news/other/germany-mandates-reserve-training-for-ages-up-to-65/ar-AA2jWpPt&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/30gqih/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

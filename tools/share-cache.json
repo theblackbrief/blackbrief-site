@@ -1,4 +1,13 @@
 {
+ "3ou15k": {
+  "tries": 1,
+  "done": true,
+  "title": "@Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡",
+  "image": "",
+  "media": "media",
+  "desk": "money",
+  "img": "1jlr9qr"
+ },
  "klgxyd": {
   "tries": 1,
   "done": true,
@@ -1111,17 +1120,5 @@
   "pub": "Charter97.org",
   "about": 1,
   "aitries": 3
- },
- "30gqih": {
-  "tries": 1,
-  "done": true,
-  "title": "Germany mandates reserve training for those up to 65",
-  "image": "",
-  "desk": "world",
-  "img": "14a882",
-  "sum": "Germany, which is rearming itself in preparation for war with Russia, is striving to secure reserve forces, including by raising the maximum age for reserve training call-ups to 65.",
-  "pub": "THE CHOSUNILBO",
-  "about": 1,
-  "aiv": 1
  }
 }

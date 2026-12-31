@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 12,
   "politics": 17,
-  "world": 30,
-  "money": 16,
+  "world": 29,
+  "money": 17,
   "tech": 17,
   "anomaly": 8
  },
  "filed_by": {
   "you": 0,
-  "account": 2,
-  "words": 85,
+  "account": 3,
+  "words": 84,
   "words_over_account": 1
  },
  "newest": [
+  "/money (account)  @Barchart: BREAKING 🚨: Housing Market U.S. Homes are now the most unaffordable in history 📉🏡",
   "/tech (words)  @WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPho…",
   "unfiled (-)  Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report",
   "/world (words)  @PolitlcsUK: From tomorrow, to create a “smoke-free UK”, anyone born on or after 1 January 2009 will never be…",
@@ -38,8 +39,7 @@
   "/anomaly (words)  ‘Catastrophic potential’: Millions of TVs & other devices feared to shut down under global ‘blackout’",
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
   "/politics (words)  @remarks: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's i…",
-  "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
-  "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots"
+  "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report"
  ],
  "accounts_without_a_desk": [
   {
