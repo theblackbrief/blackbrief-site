@@ -35,16 +35,6 @@ const DESK_COLOUR = { world: '#d8f05a', politics: '#a58cff', money: '#79d4e6', t
 const INK = '#f2f2f2', SUB = '#b4b4b4', MUTED = '#8c8c8c', LINE = '#262626';
 const BRAND_RED = '#cc2222', RED = '#ff4040', AMBER = '#ffaa00';
 
-// KICKER: same rule as wireSplit() in index.html
-const KICK_RE = /^[^A-Za-z0-9"'“‘@#$(\[]{0,8}(BREAKING NEWS|BREAKING|JUST IN|NEW|UPDATE|DEVELOPING|ALERT|LATEST|EXCLUSIVE|URGENT|HAPPENING NOW|WATCH)(?:\s*:\s*|\s+[-–—|]\s+)/i;
-function kickSplit(t) {
-  const m = t.match(KICK_RE);
-  if (!m) return { k: '', t };
-  const rest = t.slice(m[0].length).trim();
-  if (rest.length < 12) return { k: '', t };
-  return { k: m[1].toLowerCase(), t: rest };
-}
-
 function noEmoji(s) {
   return String(s)
     .replace(/[\u{1F1E6}-\u{1F1FF}]/gu, '')          // flags
@@ -73,14 +63,13 @@ function content(post, entry, handle, domain) {
     const pre = /^@[A-Za-z0-9_]+:\s*/;
     if (!pre.test(t)) return null; // no wording from X (lookup failed or deleted)
     t = noEmoji(t.replace(pre, ''));
-    const w = kickSplit(t);
-    if (!w.t) return null;
+    if (!t) return null;
     if (entry.media === 'video') {
       // an X post with a video is drawn like a video: the play button on a
       // dark frame (X gives no still frame we can rely on)
-      return { top: handle, desk, stamp, text: w.t, kicker: w.k || 'video', video: true, clock: '', still: '', still2: '' };
+      return { top: handle, desk, stamp, text: t, kicker: 'video', video: true, clock: '', still: '', still2: '' };
     }
-    return { top: handle, desk, stamp, kicker: w.k, text: w.t };
+    return { top: handle, desk, stamp, kicker: '', text: t };
   }
   if (post.kind === 'article') {
     const t = noEmoji(post.label || entry.title || '');

@@ -47,6 +47,24 @@ function handleOf(url) {
   try { const seg = new URL(url).pathname.split('/')[1]; return seg && seg !== 'i' ? '@' + seg : ''; } catch (e) { return ''; }
 }
 
+// LEAD-INS: X accounts open posts with "BREAKING:", "#BREAKING:", "JUST IN -"
+// and the like. That word is theirs, not the site's, so it is taken off the
+// headline everywhere (page, share pages, pictures, RSS). The X post itself
+// still shows it. title is "@Handle: the post's wording", as build-share.js saves it.
+const LEAD = 'BREAKING NEWS|BREAKING|JUST IN|NEW|NOW|UPDATE|DEVELOPING|ALERT|LATEST|EXCLUSIVE|URGENT|HAPPENING NOW|WATCH|REMINDER';
+const MARKS = '[^A-Za-z0-9"\'“‘@#$(\\[]{0,8}'; // a siren, a flag, spaces
+const LEAD_RE = new RegExp('^' + MARKS + '(?:#(?:' + LEAD.replace(/ /g, '') + ')(?![A-Za-z0-9])[\\s:|–—-]*|(?:' + LEAD + ')(?:\\s*:\\s*|\\s+[-–—|]\\s+))', 'i');
+function dropLeadIn(title) {
+  const who = (String(title).match(/^@[A-Za-z0-9_]+:\s*/) || [''])[0];
+  let t = String(title).slice(who.length);
+  for (let m; (m = t.match(LEAD_RE));) {
+    const rest = t.slice(m[0].length).trim();
+    if (rest.length < 12) break; // nearly nothing left: leave the post as written
+    t = rest;
+  }
+  return who + t;
+}
+
 // A post's short code, as in theblackbrief.com/p/<code>/ and /cards/<code>.png.
 // Same as bbCode() in index.html: change one and every share link breaks.
 function bbCode(id) {
@@ -93,4 +111,4 @@ function read(raw, now) {
   });
 }
 
-module.exports = { TS_RE, lines, parse, read, bbCode, stripTags, tagOf, safeUrl, splitLabel, isTw, domain, handleOf };
+module.exports = { TS_RE, lines, parse, read, bbCode, stripTags, tagOf, safeUrl, splitLabel, isTw, domain, handleOf, dropLeadIn };
