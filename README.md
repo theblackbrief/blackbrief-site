@@ -51,7 +51,8 @@ shares, archives, filters, returning visitors, how far people scroll.
 6 hours. It saves everything in one commit called "site update".
 
 1. `tools/housekeep.js` keeps 50 to 100 posts, removes posts older than 14 days and tweets X has deleted.
-2. `tools/build-share.js` looks up headlines, X wording and video details. It
+2. `tools/build-share.js` looks up headlines, X wording and video details. An X
+   post's own "BREAKING:", "JUST IN:" and the like is left off (`dropLeadIn` in `tools/posts.js`). It
    files each post under a desk and writes the share pages. Its results are kept
    in `tools/share-cache.json`, which the page reads too. `tools/desk-report.json` shows how posts were filed.
    For an article it also saves a short summary, which a tap shows on a card with

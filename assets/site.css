@@ -215,8 +215,6 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .bb-row .rich-preview-title{transition:opacity .4s ease}
 .bb-row .wire-text span{display:inline;overflow-wrap:anywhere}
 .wire-kicker{line-height:1;text-transform:uppercase}
-.wire-kicker:empty{display:none!important} /* no kicker, no gap */
-.bb-row .wire-kicker{display:inline;margin:0 8px 0 0;font-family:var(--font-mono);font-size:12px;font-weight:600;letter-spacing:.06em;vertical-align:1px;color:var(--accent-red)}
 .bb-row .wire-none{font-family:var(--font-mono);font-size:12px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .bb-row .editorial-text{font-style:italic;font-weight:400;font-size:23px;line-height:1.3}
 /* X's own post, when a post's wording is missing */
@@ -262,12 +260,10 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .headline-title{opacity:0;transition:opacity .4s ease}
 .headline-title.loaded{opacity:1}
 .headline-card .wire-text span{display:block;overflow:hidden;overflow-wrap:anywhere}
-.headline-card .wire-kicker{margin:0 8px 0 0;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;vertical-align:2px;color:var(--accent-red)}
 .headline-cue{margin-top:14px;color:var(--accent-red)}
 .headline-cue.has-media{font-weight:700} /* "view image »" */
 .headline-cue:empty{display:none}
 .headline-footer{padding:8px 0 0;color:var(--muted)}
-.headline-card .wire-kicker{display:inline}
 /* a video as the top post: its source, the title, the player */
 .headline-card .screen-card{display:flex;flex-direction:column;overflow:hidden}
 .headline-card .screen-card>.video-card-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}

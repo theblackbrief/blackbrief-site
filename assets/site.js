@@ -516,8 +516,8 @@ return (h%12||12)+':'+(m<10?'0':'')+m+(h<12?' am':' pm');
 setInterval(refreshAges,60000);
 
 // ── WIRE CARDS ──
-// Every X post is drawn as our own card: handle and age, an optional kicker,
-// the post's wording, and a bottom line saying what a tap shows. Tapping opens
+// Every X post is drawn as our own card: handle and age, the post's wording
+// (tools/posts.js takes a "BREAKING:" and the like off the front), and a bottom line saying what a tap shows. Tapping opens
 // the real X post in the drawer.
 // The wording and the media mark come from tools/share-cache.json, which
 // tools/build-share.js keeps up to date each time posts.txt changes.
@@ -557,25 +557,13 @@ var e=wire[bbCode(id)];
 var m=e&&e.media;
 return m==='video'||m==='image'||m==='media'?m:'';
 }
-// KICKER: a post that opens with "BREAKING:", "JUST IN:", "NEW:" and the like
-// has that word lifted off and shown as a small red label above the wording.
-// A leading siren or flag emoji in front of the word is allowed for.
-var KICK_RE=/^[^A-Za-z0-9"'“‘@#$(\[]{0,8}(BREAKING NEWS|BREAKING|JUST IN|NEW|UPDATE|DEVELOPING|ALERT|LATEST|EXCLUSIVE|URGENT|HAPPENING NOW|WATCH)(?:\s*:\s*|\s+[-–—|]\s+)/i;
-function wireSplit(t){
-var m=t.match(KICK_RE);
-if(!m)return{k:'',t:t};
-var rest=t.slice(m[0].length).trim();
-if(rest.length<12)return{k:'',t:t}; // nearly nothing left: leave the post as written
-return{k:m[1].toLowerCase(),t:rest};
-}
-// the middle of a card: kicker (empty unless there is one) + wording
+// the middle of a card: the wording
 function wireBody(){
 var body=mkEl('div','wire-text');
-body.appendChild(mkEl('div','wire-kicker'));
 body.appendChild(mkEl('span'));
 return body;
 }
-// fill in (or refresh) a card's kicker, wording and its "view ..." line
+// fill in (or refresh) a card's wording and its "view ..." line
 function setWire(tc){
 var id=tc.getAttribute('data-wire-id');
 var t=wireText(id),m=wireMedia(id);
@@ -585,15 +573,13 @@ var dk=wireDesk(id);
 var sig=t+'|'+m+'|'+(pending?1:0)+'|'+dk;
 if(tc.__wire===sig)return;
 tc.__wire=sig;
-var w=t?wireSplit(t):{k:'',t:''};
 var body=tc.querySelector('.wire-text');
 wireEmbed(tc,body,!t&&!pending);
-body.className='wire-text '+(t?(w.t.length<=110?'wire-s':'wire-m'):pending?'wire-none wire-pending':'wire-none');
-body.querySelector('.wire-kicker').textContent=w.k;
+body.className='wire-text '+(t?(t.length<=110?'wire-s':'wire-m'):pending?'wire-none wire-pending':'wire-none');
 var sp=body.querySelector('span');
 clearEl(sp);
 if(pending)sp.appendChild(mkEl('i','bb-tick-dot'));
-sp.appendChild(document.createTextNode(t?w.t:(pending?'new transmission':'')));
+sp.appendChild(document.createTextNode(t||(pending?'new transmission':'')));
 var cue=tc.querySelector('.wire-cue');
 cue.classList.toggle('has-media',!!m);
 // "watch video" or "view media", under the headline

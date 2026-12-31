@@ -417,7 +417,7 @@ async function lookup(post) {
     if (!j || j.gone) return j;
     const text = tweetText(j.html);
     const h = j.author_url ? '@' + String(j.author_url).split('/').pop() : handleOf(post.url);
-    return { title: text ? (h ? h + ': ' : '') + text : '' };
+    return { title: text ? P.dropLeadIn((h ? h + ': ' : '') + text) : '' };
   }
   if (post.kind === 'video') {
     // title, channel, length and still frame, read from the video site's own
@@ -560,6 +560,7 @@ function page(code, post, c) {
       entry = Object.assign({}, entry, { title: '', done: false, tries: 0 });
     }
     if (post.kind === 'article' && !post.label && entry.title) entry.title = cleanTitle(entry.title);
+    if (post.kind === 'tweet' && entry.title) entry.title = P.dropLeadIn(entry.title);
     if (post.kind === 'video' && entry.done && entry.vv !== VIDEO_LOOK) {
       // looked up before videos had a channel and length: look again once
       entry = Object.assign({}, entry, { done: false, tries: 0 });
