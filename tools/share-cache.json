@@ -1,4 +1,17 @@
 {
+ "201chx": {
+  "tries": 1,
+  "done": true,
+  "title": "Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look the other way’",
+  "image": "",
+  "sum": "Neither Epstein nor his alleged co-conspirators have ever been prosecuted for sexual abuse at Zorro Ranch.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "A Dec. 30 report by New Mexico's bipartisan Survivors' Truth Commission details alleged abuse at Zorro Ranch from 1994 to 2010, including of five minors. It cites law enforcement failures and makes 18 recommendations for legislative reforms.",
+  "aiv": 1,
+  "desk": "politics",
+  "img": "18p7z0h"
+ },
  "bj2nr2": {
   "tries": 1,
   "done": true,
@@ -1124,16 +1137,5 @@
   "media": "",
   "desk": "money",
   "img": "1rzwgjv"
- },
- "dnt59o": {
-  "tries": 1,
-  "done": true,
-  "title": "Map shows countries with stockpiling advice as more nations issue warnings",
-  "image": "",
-  "img": "1mwuwlp",
-  "sum": "A number of major countries across the world have issued stockpiling advice as concerns escalate.",
-  "pub": "Newsweek",
-  "about": 1,
-  "aiv": 1
  }
 }
