@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 17:58:36 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 20:32:52 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@Polymarket: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Census Bureau</title>
+   <link>https://theblackbrief.com/p/n3vxbz/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/n3vxbz/</guid>
+   <pubDate>Thu, 31 Dec 2026 20:32:52 GMT</pubDate>
+   <description>&lt;p&gt;@Polymarket: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Census Bureau&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://x.com/Polymarket/status/2138709790918660240?WB=mzebaiBqBg_krJESDv4&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/n3vxbz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@RT_com: Amazon delivery driver in Idaho accused of having sex with 16-yo boy ~13 times 27-yo Alexis Garcia allegedly admitted in texts her actions were illega…</title>
    <link>https://theblackbrief.com/p/1qaiyxm/</link>
@@ -820,14 +827,6 @@
    <pubDate>Sun, 20 Dec 2026 20:07:57 GMT</pubDate>
    <category>politics</category>
    <description>&lt;p&gt;@LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Americans’ communications.&lt;/p&gt;&lt;p&gt;/politics // &lt;a href=&quot;https://x.com/LeadingReport/status/2134662427707133956?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/miy3jz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Google engineer second in days to resign with dire warning about the dangers of AI</title>
-   <link>https://theblackbrief.com/p/14weh0/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/14weh0/</guid>
-   <pubDate>Sun, 20 Dec 2026 20:02:47 GMT</pubDate>
-   <category>tech</category>
-   <description>&lt;p&gt;Google DeepMind researcher Neel Nanda said on Dec. 18 that he had quit, warning that AI models increasingly hide deception and people may not notice them going rogue in time. Senior Google engineer Jeff Klingner also resigned over AI safety fears.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of New York Post’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/tech // &lt;a href=&quot;https://nypost.com/2026/12/20/us-news/google-deepmind-engineer-quits-after-dire-ai-warning/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/14weh0/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

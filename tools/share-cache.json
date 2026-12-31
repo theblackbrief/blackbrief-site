@@ -1,4 +1,12 @@
 {
+ "n3vxbz": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Census Bureau",
+  "image": "",
+  "media": "",
+  "img": "1r4upsg"
+ },
  "1qaiyxm": {
   "tries": 1,
   "done": true,
@@ -1101,18 +1109,5 @@
   "media": "",
   "desk": "politics",
   "img": "10xot7x"
- },
- "14weh0": {
-  "tries": 1,
-  "done": true,
-  "title": "Google engineer second in days to resign with dire warning about the dangers of AI",
-  "image": "",
-  "desk": "tech",
-  "img": "1ljwkl8",
-  "sum": "“If we do not slow down, I am not confident we will notice before it’s too late,” the former Google technician said.",
-  "pub": "New York Post",
-  "about": 1,
-  "ai": "Google DeepMind researcher Neel Nanda said on Dec. 18 that he had quit, warning that AI models increasingly hide deception and people may not notice them going rogue in time. Senior Google engineer Jeff Klingner also resigned over AI safety fears.",
-  "aiv": 1
  }
 }
