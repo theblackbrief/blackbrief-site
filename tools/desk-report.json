@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  @InsiderWN: #BREAKING: U.S. issues Security Alert for the entire Caribbean, warning the situation in Cuba is…",
   "/world (account)  @visegrad24: BREAKING: 6 U.S. Air Force aerial tankers are in the air near Cuba",
   "unfiled (-)  100,000 batteries recalled over risks of choking and chemical burns",
   "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
@@ -38,8 +39,7 @@
   "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots",
   "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…",
   "/world (words)  New Zealand Joins Canada In Telling Citizens To Hoard Cash As UK PM Asks What Happens If Banks Go Down",
-  "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…",
-  "/tech (words)  National Guard put on alert amid wave of cyberattacks in US"
+  "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…"
  ],
  "accounts_without_a_desk": [
   {
@@ -104,6 +104,13 @@
   },
   {
    "handle": "@hormuzreport",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
+   ]
+  },
+  {
+   "handle": "@insiderwn",
    "posts": 1,
    "filed_by_words": [
     "world"

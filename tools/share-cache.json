@@ -1,4 +1,13 @@
 {
+ "sye1ko": {
+  "tries": 1,
+  "done": true,
+  "title": "@InsiderWN: #BREAKING: U.S. issues Security Alert for the entire Caribbean, warning the situation in Cuba is complex and unpredictable.",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "4pk3ct"
+ },
  "sqn0v0": {
   "tries": 1,
   "done": true,
@@ -1127,18 +1136,6 @@
   "pub": "Daily Mail",
   "about": 1,
   "ai": "National Weather Service winter storm warnings cover parts of Washington, Oregon, California, Nevada, Idaho and Montana, with up to 3 feet of snow possible in places. Some last until Dec. 22, and drivers are urged to carry food, water and blankets.",
-  "aiv": 1
- },
- "ihomy0": {
-  "tries": 1,
-  "done": true,
-  "title": "Cuba prepares for war as US military to send hundreds of troops",
-  "image": "",
-  "desk": "world",
-  "img": "1tauzfo",
-  "sum": "As Cuba raises combat readiness, one expert told Newsweek the country \"could make things miserable for any occupation force.\"",
-  "pub": "Newsweek",
-  "about": 1,
   "aiv": 1
  }
 }
