@@ -6,13 +6,22 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 15:58:11 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 16:29:16 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.</title>
+   <link>https://theblackbrief.com/p/klgxyd/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/klgxyd/</guid>
+   <pubDate>Thu, 31 Dec 2026 16:29:16 GMT</pubDate>
+   <category>tech</category>
+   <category>urgent</category>
+   <description>&lt;p&gt;@WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://x.com/WatcherGuru/status/2138654595132088347?EC=9ABmT7FcKzWMbn6sbVw&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/klgxyd/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report</title>
    <link>https://theblackbrief.com/p/2yw19p/</link>
@@ -819,15 +828,6 @@
    <pubDate>Sun, 20 Dec 2026 13:28:09 GMT</pubDate>
    <category>world</category>
    <description>&lt;p&gt;Germany, which is rearming itself in preparation for war with Russia, is striving to secure reserve forces, including by raising the maximum age for reserve training call-ups to 65.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by THE CHOSUNILBO&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // &lt;a href=&quot;https://www.msn.com/en-xl/news/other/germany-mandates-reserve-training-for-ages-up-to-65/ar-AA2jWpPt&quot;&gt;read on msn.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/30gqih/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack</title>
-   <link>https://theblackbrief.com/p/cbsfds/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/cbsfds/</guid>
-   <pubDate>Sun, 20 Dec 2026 13:28:03 GMT</pubDate>
-   <category>tech</category>
-   <category>urgent</category>
-   <description>&lt;p&gt;The DOJ confirmed an emergency system breach and the State Department shut down systems amid AI cyberattacks exploiting NemesIIS.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Android Headlines&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.androidheadlines.com/2026/12/doj-state-department-ai-hacking-wave-nemesiis.html&quot;&gt;read on androidheadlines.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cbsfds/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/tech (words)  @WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPho…",
   "unfiled (-)  Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report",
   "/world (words)  @PolitlcsUK: From tomorrow, to create a “smoke-free UK”, anyone born on or after 1 January 2009 will never be…",
   "/world (words)  @InsiderWN: U.S. issues Security Alert for the entire Caribbean, warning the situation in Cuba is complex and…",
@@ -38,8 +39,7 @@
   "/tech (words)  4 States Have Declared Emergencies Over Cyberattacks: ‘Personal Information Has Been Taken’",
   "/politics (words)  @remarks: 🇺🇸 US Justice Department orders social media companies to identify critics of President Trump's i…",
   "/world (words)  Raul Castro, 95, orders family to kill him if US tries to capture him in Maduro-style operation: report",
-  "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots",
-  "/politics (words)  Washington’s Attorney General Finds Illegal Levels of Lead and Cadmium in Children’s Products Sold on Amazon.…"
+  "/money (words)  The 2026 U.S. economy is a tale of haves and have-nots"
  ],
  "accounts_without_a_desk": [
   {
@@ -142,6 +142,13 @@
    "posts": 1,
    "filed_by_words": [
     "world"
+   ]
+  },
+  {
+   "handle": "@watcherguru",
+   "posts": 1,
+   "filed_by_words": [
+    "tech"
    ]
   }
  ]

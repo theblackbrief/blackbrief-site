@@ -1,4 +1,13 @@
 {
+ "klgxyd": {
+  "tries": 1,
+  "done": true,
+  "title": "@WatcherGuru: Researchers warn hackers are rapidly developing ways to break into hundreds of millions of iPhones.",
+  "image": "",
+  "media": "",
+  "desk": "tech",
+  "img": "1aab4bz"
+ },
  "2yw19p": {
   "tries": 1,
   "done": true,
@@ -1114,17 +1123,5 @@
   "pub": "THE CHOSUNILBO",
   "about": 1,
   "aiv": 1
- },
- "cbsfds": {
-  "tries": 1,
-  "done": true,
-  "title": "State Department Takes Systems Offline After Justice Department Confirms AI Cyberattack",
-  "image": "",
-  "desk": "tech",
-  "img": "q8fag6",
-  "sum": "The DOJ confirmed an emergency system breach and the State Department shut down systems amid AI cyberattacks exploiting NemesIIS.",
-  "pub": "Android Headlines",
-  "about": 1,
-  "aitries": 3
  }
 }
