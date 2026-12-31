@@ -6,13 +6,20 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 15:55:13 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 15:58:11 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report</title>
+   <link>https://theblackbrief.com/p/2yw19p/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/2yw19p/</guid>
+   <pubDate>Thu, 31 Dec 2026 15:58:11 GMT</pubDate>
+   <description>&lt;p&gt;A House panel says New Jersey Sharing Network leaders suggested halting blood flow to a patient showing heart activity after being declared dead. No organs were recovered. The network disputes the account; panel Republicans urge HHS to weigh decertifying it.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of The Epoch Times’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.theepochtimes.com/us/organ-transplant-nonprofit-moved-to-take-organs-from-person-who-showed-signs-of-life-report-6142984&quot;&gt;read on theepochtimes.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/2yw19p/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>@PolitlcsUK: 🚨 REMINDER: From tomorrow, to create a “smoke-free UK”, anyone born on or after 1 January 2009 will never be able to buy cigarettes or tobacco Ad…</title>
    <link>https://theblackbrief.com/p/15w5vwb/</link>
@@ -821,14 +828,6 @@
    <category>tech</category>
    <category>urgent</category>
    <description>&lt;p&gt;The DOJ confirmed an emergency system breach and the State Department shut down systems amid AI cyberattacks exploiting NemesIIS.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Android Headlines&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/tech // #urgent // &lt;a href=&quot;https://www.androidheadlines.com/2026/12/doj-state-department-ai-hacking-wave-nemesiis.html&quot;&gt;read on androidheadlines.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/cbsfds/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More</title>
-   <link>https://theblackbrief.com/p/9c1ot/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/9c1ot/</guid>
-   <pubDate>Sun, 20 Dec 2026 13:27:46 GMT</pubDate>
-   <category>money</category>
-   <description>&lt;p&gt;BBC journalist Thomas Germain tested Amazon's $75 Bee Frontier wearable and reported that it logged his salary, medication doses and details of his sex life. Amazon told the BBC the device stores no audio and encrypts any saved transcripts.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of Futurism’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles&quot;&gt;read on futurism.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/9c1ot/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

@@ -1,4 +1,16 @@
 {
+ "2yw19p": {
+  "tries": 1,
+  "done": true,
+  "title": "Organ Transplant Nonprofit Moved to Take From Person Who Showed Signs of Life: Report",
+  "image": "",
+  "sum": "The procedure did not go through as planned after operating room staffers expressed discomfort, according to an investigation.",
+  "pub": "The Epoch Times",
+  "about": 1,
+  "ai": "A House panel says New Jersey Sharing Network leaders suggested halting blood flow to a patient showing heart activity after being declared dead. No organs were recovered. The network disputes the account; panel Republicans urge HHS to weigh decertifying it.",
+  "aiv": 1,
+  "img": "1sg015q"
+ },
  "15w5vwb": {
   "tries": 1,
   "done": true,
@@ -1120,18 +1132,5 @@
   "pub": "Android Headlines",
   "about": 1,
   "aitries": 3
- },
- "9c1ot": {
-  "tries": 1,
-  "done": true,
-  "title": "Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More",
-  "image": "",
-  "desk": "money",
-  "img": "1kiquge",
-  "sum": "Amazon's Bee Frontier feeds transcripts of everything that was said into an AI model to \"create a CIA-style dossier about your life.\"",
-  "pub": "Futurism",
-  "about": 1,
-  "ai": "BBC journalist Thomas Germain tested Amazon's $75 Bee Frontier wearable and reported that it logged his salary, medication doses and details of his sex life. Amazon told the BBC the device stores no audio and encrypts any saved transcripts.",
-  "aiv": 1
  }
 }
