@@ -3,8 +3,8 @@
  "desks": {
   "unfiled": 10,
   "politics": 17,
-  "world": 27,
-  "money": 19,
+  "world": 28,
+  "money": 18,
   "tech": 17,
   "anomaly": 10
  },
@@ -15,6 +15,7 @@
   "words_over_account": 1
  },
  "newest": [
+  "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
   "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…",
   "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout",
   "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings",
@@ -38,8 +39,7 @@
   "unfiled (-)  Taxed And Boosted: Starting Friday, California’s Unhinged New Law Could Put Your 15-Year-Old In A Literal Boo…",
   "/tech (words)  National Guard put on alert amid wave of cyberattacks in US",
   "/world (words)  Cuba’s drones may not have posed immediate threat to US., experts say",
-  "unfiled (-)  @FinalCutTile: This dude over on Instagram dropping absolute bangers, go give him a follow 🤙",
-  "unfiled (-)  More than 55,000lbs of frozen pizzas recalled over plastic pieces"
+  "unfiled (-)  @FinalCutTile: This dude over on Instagram dropping absolute bangers, go give him a follow 🤙"
  ],
  "accounts_without_a_desk": [
   {
@@ -85,13 +85,6 @@
   },
   {
    "handle": "@bitcoinnewscom",
-   "posts": 1,
-   "filed_by_words": [
-    "money"
-   ]
-  },
-  {
-   "handle": "@daily_mailus",
    "posts": 1,
    "filed_by_words": [
     "money"
