@@ -1,4 +1,16 @@
 {
+ "1rw20w1": {
+  "tries": 1,
+  "done": true,
+  "title": "Department of Agriculture predicts higher food prices in the US for 2027",
+  "image": "",
+  "sum": "Prices for food served at restaurants and other food-service purchases, which the USDA calls “food-away-from-home,” are forecast to increase 3.8% in 2027, according to the USDA.",
+  "pub": "Baltimore Sun",
+  "about": 1,
+  "aiv": 1,
+  "desk": "money",
+  "img": "ifllxe"
+ },
  "n3vxbz": {
   "tries": 1,
   "done": true,
@@ -1100,14 +1112,5 @@
   "about": 1,
   "ai": "Current and former military and civilian sources told CNN a war, pandemic or disaster could overwhelm U.S. health care. The Defense Department estimates a major war could send up to 1,000 casualties home daily. A Pentagon official says it plans for such combat.",
   "aiv": 1
- },
- "miy3jz": {
-  "tries": 1,
-  "done": true,
-  "title": "@LeadingReport: Senate passes FISA Section 702 surveillance extension, allowing warrantless collection of Americans’ communications.",
-  "image": "",
-  "media": "",
-  "desk": "politics",
-  "img": "10xot7x"
  }
 }
