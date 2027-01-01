@@ -2,7 +2,7 @@
  "note": "Today's brief. Written by tools/build-brief.js, don't edit. Posts are named by their share code.",
  "stories": [
   {
-   "id": "12850l4"
+   "id": "e1bu61"
   },
   {
    "id": "1c2z4gt"
@@ -14,7 +14,7 @@
    "id": "tvrvam"
   },
   {
-   "id": "n3vxbz"
+   "id": "12850l4"
   },
   {
    "id": "1shcyc4"
@@ -25,6 +25,7 @@
  ],
  "read": {
   "posts": [
+   "e1bu61",
    "12850l4",
    "1c2z4gt",
    "2yjhx3",
@@ -42,18 +43,17 @@
    "sqn0v0",
    "1zinjv",
    "1hsr5ae",
-   "201chx",
-   "bj2nr2",
-   "dp36o1"
+   "201chx"
   ],
   "stories": [
    [
-    "2yjhx3",
-    "1hsr5ae"
-   ],
-   [
+    "e1bu61",
     "sye1ko",
     "sqn0v0"
+   ],
+   [
+    "2yjhx3",
+    "1hsr5ae"
    ]
   ],
   "repeats": [],

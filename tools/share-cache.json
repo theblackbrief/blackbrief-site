@@ -1,12 +1,21 @@
 {
+ "e1bu61": {
+  "tries": 1,
+  "done": true,
+  "title": "@LeadingReport: TRUMP REPORTEDLY PREPARING FOR SECOND ROUND OF CUBA STRlKES, PER WSJ.",
+  "image": "",
+  "media": "",
+  "desk": "politics",
+  "img": "powbp4"
+ },
  "12850l4": {
   "tries": 1,
   "done": true,
   "title": "Trump Cuba communist law",
   "image": "",
   "guess": true,
-  "atries": 1,
-  "aitries": 1,
+  "atries": 2,
+  "aitries": 2,
   "tidy": true,
   "desk": "politics",
   "img": "1n0cjqt"
@@ -1103,14 +1112,5 @@
   "image": "",
   "media": "",
   "img": "12e7xb9"
- },
- "l6b2fk": {
-  "tries": 1,
-  "done": true,
-  "title": "@remarks: 🇺🇸 Highly contagious stomach virus 'Norovirus' is spreading across the US, forcing some schools to shut down.",
-  "image": "",
-  "media": "media",
-  "desk": "anomaly",
-  "img": "1obme7f"
  }
 }

@@ -2,11 +2,11 @@
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
   "unfiled": 12,
-  "politics": 18,
+  "politics": 19,
   "world": 26,
   "money": 19,
   "tech": 16,
-  "anomaly": 9
+  "anomaly": 8
  },
  "filed_by": {
   "you": 0,
@@ -15,6 +15,7 @@
   "words_over_account": 2
  },
  "newest": [
+  "/politics (words)  @LeadingReport: TRUMP REPORTEDLY PREPARING FOR SECOND ROUND OF CUBA STRlKES, PER WSJ.",
   "/politics (words)  Trump Cuba communist law",
   "/anomaly (words)  These Coal Plants Were Slated To Die. Now They’re The Winter Blackout Plan In Five States",
   "/world (words)  Britain evacuates staff from Iran after Trump teases fresh US strikes",
@@ -38,10 +39,18 @@
   "/politics (words)  Judge says paid early access to Trump’s official posts likely unconstitutional",
   "/world (words)  Thousands of Americans Remain Stranded in Cuba After U.S. Strike on Havana: Reports",
   "/money (words)  @Polymarket: The Iran conflict has now cost Americans over $181,000,000,000.00 in higher gas & diesel prices,…",
-  "unfiled (-)  Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder",
-  "/world (words)  Exclusive: Nuking Cuba"
+  "unfiled (-)  Typical First-Time Homebuyer Is Now 40, And Saving For A Down-Payment Keeps Getting Harder"
  ],
  "accounts_without_a_desk": [
+  {
+   "handle": "@leadingreport",
+   "posts": 6,
+   "filed_by_words": [
+    "politics",
+    "world",
+    "tech"
+   ]
+  },
   {
    "handle": "@polymarket",
    "posts": 6,
@@ -51,28 +60,11 @@
    ]
   },
   {
-   "handle": "@leadingreport",
-   "posts": 5,
-   "filed_by_words": [
-    "world",
-    "tech",
-    "politics"
-   ]
-  },
-  {
    "handle": "@disclosetv",
    "posts": 3,
    "filed_by_words": [
     "world",
     "politics"
-   ]
-  },
-  {
-   "handle": "@remarks",
-   "posts": 2,
-   "filed_by_words": [
-    "politics",
-    "anomaly"
    ]
   },
   {
@@ -134,6 +126,13 @@
    "posts": 1,
    "filed_by_words": [
     "world"
+   ]
+  },
+  {
+   "handle": "@remarks",
+   "posts": 1,
+   "filed_by_words": [
+    "politics"
    ]
   },
   {
