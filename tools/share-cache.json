@@ -1,4 +1,17 @@
 {
+ "2yjhx3": {
+  "tries": 1,
+  "done": true,
+  "title": "Britain evacuates staff from Iran after Trump teases fresh US strikes",
+  "image": "",
+  "sum": "Britain has urgently evacuated embassy staff in Iran amid a deteriorating 'security situation' in Tehran, the Government has announced.",
+  "pub": "Daily Mail",
+  "about": 1,
+  "ai": "The Foreign Office says it has temporarily withdrawn UK staff from Iran over the security situation, with the embassy working remotely. Trump said on Dec. 31 that nothing was imminent. Axios reports that Iran will host regional talks on Jan. 3.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "1c0uoz9"
+ },
  "1shcyc4": {
   "tries": 1,
   "done": true,
@@ -1100,18 +1113,6 @@
   "pub": "California Post",
   "about": 1,
   "ai": "Kaiser Permanente nurses began striking Dec. 21, with their unions saying AI threatens jobs, patient safety and privacy. Kaiser says AI does not replace clinical judgment and plans to keep facilities open. The walkout is expected to end Dec. 23.",
-  "aiv": 1
- },
- "5ywb11": {
-  "tries": 1,
-  "done": true,
-  "title": "Greenland government prepared for the US to capture its prime minister like Venezuela’s Maduro",
-  "image": "",
-  "desk": "world",
-  "img": "zepf9h",
-  "sum": "Greenland’s prime minister says he feared the U.S. would capture him earlier this year.",
-  "pub": "Boston Herald",
-  "about": 1,
   "aiv": 1
  }
 }
