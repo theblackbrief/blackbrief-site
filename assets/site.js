@@ -13,6 +13,9 @@ var TS_RE=/(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]
 function xTheme(){return document.documentElement.classList.contains('bb-light')?'light':'dark';}
 var feed=document.getElementById('black-brief-feed');
 var hs=document.getElementById('bb-headline-slot');
+var bh=document.getElementById('bb-brief-head');
+var bl=document.getElementById('bb-brief-list');
+var be=document.getElementById('bb-brief-end');
 var aw=document.getElementById('bb-archive-wrap');
 var af=document.getElementById('bb-archive-feed');
 var btn=document.getElementById('bb-archive-btn');
@@ -764,14 +767,14 @@ function placeTapHint(){
 var old=document.querySelectorAll('.bb-tap-hint');
 for(var i=0;i<old.length;i++)old[i].parentNode.removeChild(old[i]);
 if(!tapHint||activeFilter)return;
-var first=feed.querySelector('.post-container');
+var first=bl.querySelector('.post-container')||feed.querySelector('.post-container');
 if(!first)return;
 var h=mkEl('div','bb-tap-hint');
 h.appendChild(document.createTextNode('tap a card to open the post '));
 var b=mkEl('b');
 b.textContent='»';
 h.appendChild(b);
-feed.insertBefore(h,first);
+first.parentNode.insertBefore(h,first);
 }
 function tapDone(){
 if(!tapHint)return;
@@ -869,9 +872,17 @@ if(fresh[cs[k].getAttribute('data-post-id')]===true){
 var t=mkEl('span','bb-new-tag');
 t.textContent='new';
 // "new" goes at the start of the post's top line
-var row=!cs[k].classList.contains('headline-card')?cs[k].querySelector('.rich-preview,.video-card,.editorial-card'):null;
+var row=cs[k].querySelector(cs[k].classList.contains('headline-card')?'.headline-sigil':'.rich-preview,.video-card,.editorial-card');
 if(row)row.insertBefore(t,row.firstChild);else cs[k].appendChild(t);
 }
+}
+// the short links under a big story get one too
+var ms=document.querySelectorAll('.bb-more-row');
+for(var w=0;w<ms.length;w++){
+if(fresh[ms[w].getAttribute('data-id')]!==true)continue;
+var mt=mkEl('span','bb-new-tag');
+mt.textContent='new';
+ms[w].insertBefore(mt,ms[w].firstChild);
 }
 // a line where the last visit left off, under the newest posts
 if(activeFilter)return;
@@ -882,6 +893,7 @@ if(el.classList.contains('post-container')&&el.hasAttribute('data-post-id')&&fre
 }
 if(!seen)return;
 var prevEl=seen.previousElementSibling;
+if(briefOn&&seen===feed.querySelector('.post-container'))return; // everything new is in the brief
 var at=prevEl&&prevEl.classList.contains('bb-day')?prevEl:seen;
 var ln=mkEl('div','bb-since');
 ln.textContent='\u2191 new since your last visit';
@@ -1168,6 +1180,92 @@ box.insertBefore(c,cur);
 }
 }
 
+// ── TODAY'S BRIEF ──
+// The stories that open the page, above the feed. GitHub picks them
+// (tools/build-brief.js) and lists them in brief.json by share code, best
+// first; a big story carries a few more posts as short links under it. A post
+// in the brief is left out of the feed below, so nothing shows twice.
+// With no brief (a quiet spell, a filter, or the file could not be read) the
+// page is simply the feed.
+var brief=null,briefOn=false,briefSig='';
+var BRIEF_MS=48*60*60*1000; // the oldest post a brief may hold
+var BRIEF_MIN=3; // fewer stories than this is no brief
+function loadBrief(){
+return wireJson('/brief.json').then(function(j){if(j&&Array.isArray(j.stories))brief=j.stories;});
+}
+function postTitle(p){
+if(p.text.trimStart().charAt(0)==='§')return stripTags(p.text).replace(/^§\s*/,'').trim();
+var url=postId(p);
+return url?splitLabel(p.text).label||(isTw(url)?wireText(url):cachedTitle(url)):'';
+}
+// lines: the posts without the top one (hp) → the posts left for the feed
+function drawBrief(lines,hp){
+briefSig=JSON.stringify(brief);
+var by={},used=[],picks=[],more=[];
+if(brief&&!activeFilter){
+(hp?[hp]:[]).concat(lines).forEach(function(p){
+var id=postId(p);
+if(id&&!isNaN(p.ts)&&Date.now()-p.ts<BRIEF_MS&&!by[bbCode(id)])by[bbCode(id)]=p;
+});
+brief.forEach(function(s){
+var all=[s.id].concat(s.more||[]).map(function(c){return by[c];}).filter(function(p){return p&&used.indexOf(p)===-1;});
+if(!all.length)return;
+// a new top post that is already one of this story's links takes its lead
+if(hp&&all.indexOf(hp)>0)all.splice(0,0,all.splice(all.indexOf(hp),1)[0]);
+var links=all.slice(1).filter(postTitle);
+used.push(all[0]);
+used.push.apply(used,links);
+if(all[0]!==hp)picks.push(all[0]);
+if(links.length)more.push({lead:all[0],links:links});
+});
+}
+var count=picks.length+(hp?1:0);
+briefOn=count>=BRIEF_MIN;
+bh.hidden=be.hidden=!briefOn;
+if(!briefOn){picks=more=used=[];}
+else bh.lastElementChild.textContent=count+' stories // about a minute';
+syncCards(bl,picks,55);
+drawMore(more);
+return lines.filter(function(p){return used.indexOf(p)===-1;});
+}
+// the short links under a big story. They open like any other post.
+function drawMore(more){
+var old=document.querySelectorAll('.bb-more');
+for(var i=0;i<old.length;i++)old[i].parentNode.removeChild(old[i]);
+more.forEach(function(m){
+var key=cardKey(m.lead);
+var card=[hs.firstElementChild].concat(Array.prototype.slice.call(bl.children)).filter(function(c){return c&&c.__bbKey===key;})[0];
+if(!card)return;
+var box=mkEl('div','bb-more');
+m.links.forEach(function(p){
+var id=postId(p),ed=p.text.trimStart().charAt(0)==='§';
+var a=mkEl(ed?'div':'a','bb-more-row');
+a.setAttribute('data-id',id);
+var t=mkEl('span','bb-more-title');
+t.textContent=postTitle(p);
+a.appendChild(t);
+if(!ed){
+a.href=id;
+if(videoOf(id))a.setAttribute('data-video',id);
+else if(isTw(id)){
+a.setAttribute('data-tweet',id.replace('x.com','twitter.com').split('?')[0]);
+a.setAttribute('data-wire-id',id);
+a.setAttribute('data-wire-ts',isNaN(p.ts)?'':String(p.ts));
+}
+}
+box.appendChild(a);
+});
+card.appendChild(box);
+});
+}
+be.addEventListener('click',function(){
+bbCount('keep-scrolling');
+var y=be.getBoundingClientRect().bottom+window.pageYOffset-pinnedHeight();
+window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+});
+// the height of what stays pinned once the header has folded
+function pinnedHeight(){return Math.max(0,shell.offsetHeight+(parseFloat(shell.style.top)||0));}
+
 // ── RENDER ──
 function render(){
 fetchQueue=0;
@@ -1175,8 +1273,10 @@ var lines=allLines.map(prep);
 lastSig=timedSig();
 if(lines.length===0){
 clearEl(hs);
+clearEl(bl);
 clearEl(feed);
 clearEl(af);
+bh.hidden=be.hidden=true;
 hs.style.display='none';
 aw.style.display='none';
 notice('— no intel found —');
@@ -1204,6 +1304,7 @@ if(hs.firstElementChild)hs.firstElementChild.__bbKey=hKey;
 }
 }
 drawSharedSlot(lines,hp);
+lines=drawBrief(lines,hp);
 var cut=activeFilter?lines.length:aLimit;
 var live=lines.slice(0,cut),arch=lines.slice(cut);
 syncCards(feed,live,55);
@@ -1237,7 +1338,7 @@ if(!p)return; // not in the feed now (or it is the top post): the old way
 if(!sharedSlot){
 sharedSlot=mkEl('div');
 sharedSlot.id='bb-shared-slot';
-hs.parentNode.insertBefore(sharedSlot,hs);
+hs.parentNode.insertBefore(sharedSlot,bh);
 }
 var key=cardKey(p);
 if(key===sharedKey)return;
@@ -1253,7 +1354,7 @@ more.type='button';
 more.textContent='more from today \u00bb';
 more.addEventListener('click',function(){
 bbCount('more-today');
-var y=(hs.firstElementChild?hs:feed).getBoundingClientRect().top+window.pageYOffset-shell.getBoundingClientRect().bottom-12;
+var y=(briefOn?bh:hs.firstElementChild?hs:feed).getBoundingClientRect().top+window.pageYOffset-shell.getBoundingClientRect().bottom-12;
 window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
 });
 sharedSlot.appendChild(more);
@@ -1372,7 +1473,8 @@ allLines=pendingLines;
 pendingLines=null;
 hidePill();
 render();
-window.scrollTo({top:0,behavior:'smooth'});
+// with a brief on top, the newest post is further down: go to it
+if(briefOn)jumpToLatest();else window.scrollTo({top:0,behavior:'smooth'});
 });
 
 var checking=false,lastCheck=0,loadFailed=false;
@@ -1422,7 +1524,15 @@ console.warn('[BlackBrief] refresh failed',err);
 setInterval(checkForUpdates,POLL_MS);
 // once a minute pick up the wording and media marks of new posts,
 // and keep the live dots and day markers current
-setInterval(function(){if(!document.hidden)loadWire().then(function(){fillWire();if(allLines.length)dressFeed();});},60000);
+setInterval(function(){
+if(document.hidden)return;
+Promise.all([loadWire(),loadBrief()]).then(function(){
+// a new brief is drawn while the reader is at the top, never under their thumb
+if(allLines.length&&JSON.stringify(brief)!==briefSig&&!pendingLines&&window.scrollY<200&&!drawer.classList.contains('open'))render();
+fillWire();
+if(allLines.length)dressFeed();
+});
+},60000);
 document.addEventListener('visibilitychange',function(){
 if(!document.hidden&&Date.now()-lastCheck>60000)checkForUpdates();
 });
@@ -1560,7 +1670,7 @@ var wireSeq=0;      // goes up each time the drawer's post changes
 
 // in the order the reader sees them
 function wireList(){
-return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video]'));
+return Array.prototype.slice.call(document.querySelectorAll('.wire-card[data-tweet],.screen-card[data-video],.bb-more-row:is([data-tweet],[data-video])'));
 }
 function wireKey(c){return c.getAttribute('data-tweet')||c.getAttribute('data-video');}
 // where the current card sits in the feed (cards can be rebuilt while the drawer is open)
@@ -1607,7 +1717,7 @@ function settle(){if(seq===wireSeq)drawerTweet.style.minHeight='';}
 // X would not show the post: its wording, which the card already has, stands in
 function fail(){
 if(seq!==wireSeq)return;
-var t=card.querySelector('.wire-text:not(.wire-none)>span'),words=t?t.textContent.trim():'';
+var t=card.querySelector('.bb-more-title')||card.querySelector('.wire-text:not(.wire-none)>span'),words=t?t.textContent.trim():'';
 if(words){
 var w=mkEl('div','bb-x-words');
 w.textContent=words;
@@ -1933,6 +2043,16 @@ var dsk=dkb.getAttribute('data-desk');
 if(dsk)setFilter('desk:'+dsk);
 return;
 }
+// a short link under a big story opens like the post it stands for
+var mr=e.target.closest('.bb-more');
+if(mr){
+mr=e.target.closest('.bb-more-row[href]');
+if(!mr||e.metaKey||e.ctrlKey||e.shiftKey)return;
+e.preventDefault();
+if(mr.hasAttribute('data-tweet')||mr.hasAttribute('data-video'))openTweet(mr);
+else openDrawer(mr.getAttribute('data-id'),'',mr.querySelector('.bb-more-title').textContent);
+return;
+}
 if(e.target.closest('.bb-inplace'))return; // around the player: not a tap on the card
 var wb=e.target.closest('.bb-watch');
 if(wb){e.preventDefault();playInPlace(wb.closest('.wire-card,.screen-card'));return;}
@@ -1946,8 +2066,8 @@ openDrawer(rp.getAttribute('data-url'),'',cardTitle(rp));
 });
 
 // ── INITIAL LOAD ──
-// (fetch the wording first; the posts request is already under way)
-loadWire().then(fetchFeed).then(function(lines){
+// (fetch the wording and the brief first; the posts request is already under way)
+Promise.all([loadWire(),loadBrief()]).then(fetchFeed).then(function(lines){
 lastCheck=Date.now();
 bbSyncTime=lastCheck;
 allLines=lines;

@@ -22,7 +22,7 @@
    place with "order".
 
    In order: colours and type · the page · header · ticker · a row ·
-   the top post · day lines and hints · a shared link · filter bar, pill,
+   the top post · today's brief · day lines and hints · a shared link · filter bar, pill,
    show more, display switch · the open-post panel · iPad and computers.
    ══════════════════════════════════════════════════════════════════════ */
 
@@ -89,7 +89,7 @@
 
 /* every label: mono, capitals, a little spacing */
 .bb-when,.wire-who,.rich-preview-domain,.editorial-sigil,.wire-cue,.bb-hl-mark,.bb-row .bb-desk-btn,.bb-share-btn,
-.bb-day,.bb-since,.bb-tap-hint,.headline-sigil,.headline-domain,.headline-footer,.headline-cue,
+#bb-brief-head,.bb-day,.bb-since,.bb-tap-hint,.headline-sigil,.headline-domain,.headline-footer,.headline-cue,
 .bb-shared-note,.bb-shared-label,.bb-more-today,#bb-archive-btn,#bb-display,#bb-filter-bar,#bb-new-pill,.bb-new-tag,
 #bb-drawer-domain,#bb-drawer-newtab,#bb-drawer-close,#bb-drawer-more,#bb-drawer-artshare,#bb-drawer-nav button,
 .bb-player-hint,.wire-status,.bb-notice{
@@ -103,7 +103,7 @@ html{font-size:18pt;-webkit-text-size-adjust:100%;text-size-adjust:100%} /* iPho
 html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--font-head)}
 #black-brief-wrapper{display:flex;flex-direction:column;align-items:center;padding:16px 18px 48px}
 :where(.bb-light) #black-brief-wrapper{color:var(--head)}
-#bb-headline-slot,#black-brief-feed,#bb-archive-wrap,#bb-filter-bar,#bb-shared-slot,#bb-display{width:100%;max-width:760px}
+#bb-headline-slot,#bb-brief-head,#bb-brief-list,#bb-brief-end,#black-brief-feed,#bb-archive-wrap,#bb-filter-bar,#bb-shared-slot,#bb-display{width:100%;max-width:760px}
 #bb-headline-slot{margin-bottom:6px}
 
 /* posts rise in as they arrive (site.js staggers them) */
@@ -205,7 +205,7 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 /* live: a post under an hour old has a green dot */
 .wire-fresh .wire-who::before{content:'';display:inline-block;width:5px;height:5px;margin:0 7px 1px 0;vertical-align:middle;background:var(--live);border-radius:50%;animation:bb-blink 1.6s infinite}
 /* "new" since your last visit: a small red tab at the start of the line */
-.bb-row .bb-new-tag{flex:none;z-index:9;padding:3px 6px;font-size:10px;font-weight:600;color:#ffffff;background:var(--red);border-radius:3px;pointer-events:none}
+:is(.bb-row,.bb-more-row,.headline-sigil) .bb-new-tag{flex:none;z-index:9;padding:3px 6px;font-size:10px;font-weight:600;color:#ffffff;background:var(--red);border-radius:3px;pointer-events:none}
 
 /* the headline */
 .bb-row :is(.wire-text,.rich-preview-title,.editorial-text){order:10;flex:1 1 100%;font-family:var(--font-body);font-weight:600;font-size:19px;line-height:1.32;text-wrap:pretty}
@@ -269,6 +269,21 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 .headline-card .screen-card>.video-card-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .headline-card .wire-who{flex:1 1 0;min-width:3.5em;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .headline-card .wire-age{display:none}
+
+
+/* ── TODAY'S BRIEF: a title line, its stories, a big story's short links,
+   and the line that ends it ── */
+#bb-brief-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0 10px;color:var(--sub);white-space:nowrap}
+#bb-brief-head b{font-size:13px;font-weight:600;color:var(--head)}
+.bb-more{margin-top:16px;border-top:1px solid var(--line-strong)}
+.bb-more-row{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 0;font-family:var(--font-body);font-size:17px;line-height:1.35;color:var(--text);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.bb-more-row+.bb-more-row{border-top:1px solid var(--line)}
+.bb-more-row:last-child{margin-bottom:-9px}
+.headline-sigil .bb-new-tag{margin-right:10px}
+@media(hover:hover){.bb-more-row[href]:hover{text-decoration:underline;text-underline-offset:3px}}
+#bb-brief-end{display:block;padding:22px 0 10px;font-family:var(--font-body);font-size:16px;line-height:1.35;color:var(--sub);text-align:center;text-wrap:balance;background:none;border:0;cursor:pointer;appearance:none;-webkit-tap-highlight-color:transparent}
+#bb-brief-end b{display:block;margin-bottom:5px;font-size:19px;font-weight:600;color:var(--head)}
+:is(#bb-brief-head,#bb-brief-end)[hidden]{display:none}
 
 
 /* ── DAY LINES, THE FIRST-VISIT HINT, "NEW SINCE YOUR LAST VISIT" ── */
