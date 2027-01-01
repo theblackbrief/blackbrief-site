@@ -524,7 +524,7 @@ function page(code, post, c) {
 <meta name="twitter:title" content="${esc(c.title)}"/>
 <meta name="twitter:description" content="${esc(c.desc)}"/>
 <meta name="twitter:image" content="${esc(c.image)}"/>
-<script>location.replace(${JSON.stringify(dest)});</script>
+<script>location.replace(${JSON.stringify(dest)}+(/[?&]from=rss\\b/.test(location.search)?'&from=rss':''));</script>
 <style>html,body{background:#000;color:#888;font-family:serif;text-align:center;padding:40px 20px}a{color:#cc2222}</style>
 </head>
 <body>

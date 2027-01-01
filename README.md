@@ -45,6 +45,8 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 only). The dashboard is theblackbrief.goatcounter.com (`CODE` at the bottom
 of `index.html`). `site.js` also sends a few anonymous taps (`bbCount`): opens,
 shares, archives, filters, returning visitors, how far people scroll.
+`arrived-from-share` is a visit through a shared link, `arrived-from-rss` one
+through the RSS feed, whose links end in `?from=rss`.
 
 ## What GitHub does by itself
 
