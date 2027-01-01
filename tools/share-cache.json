@@ -1,4 +1,17 @@
 {
+ "tvrvam": {
+  "tries": 1,
+  "done": true,
+  "title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
+  "image": "",
+  "sum": "The S&P 500 fell 0.9%, closing the year at 7,265.61. It marked a 6.1% increase over the year – far below estimates it would match the roughly 16% gain seen over 2025.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "The S&P 500 fell 0.9% on Dec. 31 and finished 2026 up 6.1%, while the Dow gained 3% and the Nasdaq 5.4%. Rising interest rates, the Iran war and AI doubts shook markets. The Fed has forecast two or three more rate hikes in 2027.",
+  "aiv": 1,
+  "desk": "money",
+  "img": "48hntu"
+ },
  "1rw20w1": {
   "tries": 1,
   "done": true,
@@ -1100,17 +1113,5 @@
   "media": "",
   "desk": "anomaly",
   "img": "1pmxy4j"
- },
- "e9rfrb": {
-  "tries": 1,
-  "done": true,
-  "title": "‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity",
-  "image": "",
-  "img": "22nazk",
-  "sum": "\"Literally, there's no plan for this\" | How an exercise of caring for service members in a simulated large-scale war laid bare the state of the U.S. medical system",
-  "pub": "KMBC",
-  "about": 1,
-  "ai": "Current and former military and civilian sources told CNN a war, pandemic or disaster could overwhelm U.S. health care. The Defense Department estimates a major war could send up to 1,000 casualties home daily. A Pentagon official says it plans for such combat.",
-  "aiv": 1
  }
 }

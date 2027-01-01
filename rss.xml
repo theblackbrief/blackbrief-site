@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 05:05:37 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 05:06:16 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>Stocks slide to end a bumpy 2026 — as S&amp;P 500 marks worst return in three years</title>
+   <link>https://theblackbrief.com/p/tvrvam/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/tvrvam/</guid>
+   <pubDate>Fri, 01 Jan 2027 05:06:16 GMT</pubDate>
+   <category>money</category>
+   <description>&lt;p&gt;The S&amp;amp;P 500 fell 0.9% on Dec. 31 and finished 2026 up 6.1%, while the Dow gained 3% and the Nasdaq 5.4%. Rising interest rates, the Iran war and AI doubts shook markets. The Fed has forecast two or three more rate hikes in 2027.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of New York Post’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/money // &lt;a href=&quot;https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/&quot;&gt;read on nypost.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/tvrvam/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Department of Agriculture predicts higher food prices in the US for 2027</title>
    <link>https://theblackbrief.com/p/1rw20w1/</link>
@@ -819,14 +827,6 @@
    <category>anomaly</category>
    <category>urgent</category>
    <description>&lt;p&gt;@TheInsiderPaper: WHO is investigating the source of three infections in China with a deadly coronavirus that causes Middle East respiratory syndrome (MERS), raising the possibility that the pathogen is spreading undetected in animals or people, Bloomberg reports&lt;/p&gt;&lt;p&gt;/anomaly // #urgent // &lt;a href=&quot;https://x.com/TheInsiderPaper/status/2134969690829283734?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/binouz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>‘A house of cards’: Experts say the US healthcare system is not prepared for a major calamity</title>
-   <link>https://theblackbrief.com/p/e9rfrb/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/e9rfrb/</guid>
-   <pubDate>Sun, 20 Dec 2026 23:31:19 GMT</pubDate>
-   <category>urgent</category>
-   <description>&lt;p&gt;Current and former military and civilian sources told CNN a war, pandemic or disaster could overwhelm U.S. health care. The Defense Department estimates a major war could send up to 1,000 casualties home daily. A Pentagon official says it plans for such combat.&lt;/p&gt;&lt;p&gt;&lt;small&gt;AI summary of KMBC’s article&lt;/small&gt;&lt;/p&gt;&lt;p&gt;#urgent // &lt;a href=&quot;https://www.kmbc.com/article/healthcare-system-preparation-major-calamity-covid/74751760&quot;&gt;read on kmbc.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/e9rfrb/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

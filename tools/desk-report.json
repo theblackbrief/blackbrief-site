@@ -1,20 +1,21 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 13,
+  "unfiled": 12,
   "politics": 17,
   "world": 28,
-  "money": 18,
+  "money": 19,
   "tech": 16,
   "anomaly": 8
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 82,
+  "words": 83,
   "words_over_account": 2
  },
  "newest": [
+  "/money (words)  Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
   "/money (words)  Department of Agriculture predicts higher food prices in the US for 2027",
   "unfiled (-)  @Polymarket: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Censu…",
   "/politics (over_account)  @RT_com: Amazon delivery driver in Idaho accused of having sex with 16-yo boy ~13 times 27-yo Alexis Garcia a…",
@@ -38,8 +39,7 @@
   "/politics (words)  Trump Cuts to Medicare Advantage Violate Campaign Promise to Seniors",
   "unfiled (-)  @Polymarket: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings, up +20%…",
   "/world (words)  Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-  "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts",
-  "/politics (words)  EXCLUSIVE: Trump’s DOJ Faces Deadline to Hand Over Unredacted Epstein Files — Including Image of Prez and Ghi…"
+  "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts"
  ],
  "accounts_without_a_desk": [
   {
