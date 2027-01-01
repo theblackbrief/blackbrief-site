@@ -1,4 +1,13 @@
 {
+ "1shcyc4": {
+  "tries": 1,
+  "done": true,
+  "title": "@VeridianZero: Meanwhile in Guatemala, a Volcano just erupted and a meteor flew in it. Welcome to 2027 everybody.",
+  "image": "",
+  "media": "media",
+  "desk": "anomaly",
+  "img": "jp6ysm"
+ },
  "tvrvam": {
   "tries": 1,
   "done": true,
@@ -1104,14 +1113,5 @@
   "pub": "Boston Herald",
   "about": 1,
   "aiv": 1
- },
- "binouz": {
-  "tries": 1,
-  "done": true,
-  "title": "@TheInsiderPaper: WHO is investigating the source of three infections in China with a deadly coronavirus that causes Middle East respiratory syndrome (MERS), raising the possibility that the pathogen is spreading undetected in animals or people, Bloomberg reports",
-  "image": "",
-  "media": "",
-  "desk": "anomaly",
-  "img": "1pmxy4j"
  }
 }

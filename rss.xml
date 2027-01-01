@@ -6,13 +6,21 @@
   <description>a newsfeed of things we don't wanna see in a world that isn't supposed to be</description>
   <language>en</language>
   <atom:link href="https://theblackbrief.com/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 05:06:16 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:07:01 GMT</lastBuildDate>
   <ttl>15</ttl>
   <image>
    <url>https://theblackbrief.com/BB_Icon.png</url>
    <title>the / black brief</title>
    <link>https://theblackbrief.com/</link>
   </image>
+  <item>
+   <title>@VeridianZero: Meanwhile in Guatemala, a Volcano just erupted and a meteor flew in it. Welcome to 2027 everybody.</title>
+   <link>https://theblackbrief.com/p/1shcyc4/</link>
+   <guid isPermaLink="true">https://theblackbrief.com/p/1shcyc4/</guid>
+   <pubDate>Fri, 01 Jan 2027 06:07:01 GMT</pubDate>
+   <category>anomaly</category>
+   <description>&lt;p&gt;@VeridianZero: Meanwhile in Guatemala, a Volcano just erupted and a meteor flew in it. Welcome to 2027 everybody.&lt;/p&gt;&lt;p&gt;/anomaly // &lt;a href=&quot;https://x.com/VeridianZero/status/2138815562767806780?SJ=U312ACYNONyAOiVXWJc&amp;amp;s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/1shcyc4/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
+  </item>
   <item>
    <title>Stocks slide to end a bumpy 2026 — as S&amp;P 500 marks worst return in three years</title>
    <link>https://theblackbrief.com/p/tvrvam/</link>
@@ -818,15 +826,6 @@
    <category>world</category>
    <category>huh</category>
    <description>&lt;p&gt;Greenland’s prime minister says he feared the U.S. would capture him earlier this year.&lt;/p&gt;&lt;p&gt;&lt;small&gt;summary by Boston Herald&lt;/small&gt;&lt;/p&gt;&lt;p&gt;/world // #huh // &lt;a href=&quot;https://www.bostonherald.com/2026/12/21/greenland-prepared-for-us-invasion/&quot;&gt;read on bostonherald.com »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/5ywb11/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
-  </item>
-  <item>
-   <title>@TheInsiderPaper: WHO is investigating the source of three infections in China with a deadly coronavirus that causes Middle East respiratory syndrome (MERS), r…</title>
-   <link>https://theblackbrief.com/p/binouz/</link>
-   <guid isPermaLink="true">https://theblackbrief.com/p/binouz/</guid>
-   <pubDate>Mon, 21 Dec 2026 14:44:15 GMT</pubDate>
-   <category>anomaly</category>
-   <category>urgent</category>
-   <description>&lt;p&gt;@TheInsiderPaper: WHO is investigating the source of three infections in China with a deadly coronavirus that causes Middle East respiratory syndrome (MERS), raising the possibility that the pathogen is spreading undetected in animals or people, Bloomberg reports&lt;/p&gt;&lt;p&gt;/anomaly // #urgent // &lt;a href=&quot;https://x.com/TheInsiderPaper/status/2134969690829283734?s=20&quot;&gt;view post on x »&lt;/a&gt; &amp;#160; &lt;a href=&quot;https://theblackbrief.com/p/binouz/&quot;&gt;open on the / black brief »&lt;/a&gt;&lt;/p&gt;</description>
   </item>
  </channel>
 </rss>

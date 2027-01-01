@@ -15,6 +15,7 @@
   "words_over_account": 2
  },
  "newest": [
+  "/anomaly (words)  @VeridianZero: Meanwhile in Guatemala, a Volcano just erupted and a meteor flew in it. Welcome to 2027 everyb…",
   "/money (words)  Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
   "/money (words)  Department of Agriculture predicts higher food prices in the US for 2027",
   "unfiled (-)  @Polymarket: U.S. set to enter 2027 with a shrinking population, losing one person every 2.5 minutes. — Censu…",
@@ -38,8 +39,7 @@
   "/world (words)  Exclusive: Nuking Cuba",
   "/politics (words)  Trump Cuts to Medicare Advantage Violate Campaign Promise to Seniors",
   "unfiled (-)  @Polymarket: U.S. restaurant bankruptcies surge to a record high in 2026, with at least 790 filings, up +20%…",
-  "/world (words)  Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-  "/anomaly (words)  Power grid emergency declared in five US states to prevent blackouts"
+  "/world (words)  Zelenskyy warns Russia planning significant New Year’s Eve missile attack"
  ],
  "accounts_without_a_desk": [
   {
@@ -72,14 +72,6 @@
    "posts": 2,
    "filed_by_words": [
     "politics",
-    "anomaly"
-   ]
-  },
-  {
-   "handle": "@theinsiderpaper",
-   "posts": 2,
-   "filed_by_words": [
-    "money",
     "anomaly"
    ]
   },
@@ -142,6 +134,20 @@
    "posts": 1,
    "filed_by_words": [
     "world"
+   ]
+  },
+  {
+   "handle": "@theinsiderpaper",
+   "posts": 1,
+   "filed_by_words": [
+    "money"
+   ]
+  },
+  {
+   "handle": "@veridianzero",
+   "posts": 1,
+   "filed_by_words": [
+    "anomaly"
    ]
   },
   {
