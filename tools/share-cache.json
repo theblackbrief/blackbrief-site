@@ -1,4 +1,28 @@
 {
+ "12850l4": {
+  "tries": 1,
+  "done": true,
+  "title": "Trump Cuba communist law",
+  "image": "",
+  "guess": true,
+  "atries": 1,
+  "aitries": 1,
+  "tidy": true,
+  "desk": "politics",
+  "img": "1n0cjqt"
+ },
+ "1c2z4gt": {
+  "tries": 1,
+  "done": true,
+  "title": "These Coal Plants Were Slated To Die. Now They’re The Winter Blackout Plan In Five States",
+  "image": "",
+  "pub": "ZeroHedge",
+  "about": 1,
+  "ai": "Energy Secretary Chris Wright's orders keep eight units, about 5,100 megawatts, available into March in Washington, Tennessee, Indiana, Colorado and Minnesota. His department cites blackout risk. A court threw out an earlier Michigan order in September 2026.",
+  "aiv": 1,
+  "desk": "anomaly",
+  "img": "ujp83b"
+ },
  "2yjhx3": {
   "tries": 1,
   "done": true,
@@ -1088,31 +1112,5 @@
   "media": "media",
   "desk": "anomaly",
   "img": "1obme7f"
- },
- "1vsh8u8": {
-  "tries": 1,
-  "done": true,
-  "title": "Adm. Samuel Paparo Says Iran War Has Drawn 19,000 Pacific Troops as Missile Defense Stocks Run Low",
-  "image": "",
-  "desk": "world",
-  "img": "15o3nj",
-  "sum": "U.S. Pacific Command leader Adm. Samuel Paparo said the Iran war has drawn 19,000 Pacific troops and strained missile defense stockpiles.",
-  "pub": "Military.com",
-  "about": 1,
-  "ai": "On Dec. 5, the U.S. Pacific Command chief said those shifted to Central Command operations are about 4.5% of his personnel. He said he saw no evidence of weaker deterrence against China but urged quickly replenishing Patriot and THAAD interceptors.",
-  "aiv": 1
- },
- "11e40t4": {
-  "tries": 1,
-  "done": true,
-  "title": "25,000 Nurses walk out across California in mass strike against ‘unsafe’ AI",
-  "image": "",
-  "desk": "world",
-  "img": "1b13gli",
-  "sum": "About 25,000 nurses across California are going on strike for the next couple of days over the use of artificial intelligence.",
-  "pub": "California Post",
-  "about": 1,
-  "ai": "Kaiser Permanente nurses began striking Dec. 21, with their unions saying AI threatens jobs, patient safety and privacy. Kaiser says AI does not replace clinical judgment and plans to keep facilities open. The walkout is expected to end Dec. 23.",
-  "aiv": 1
  }
 }
