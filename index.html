@@ -79,7 +79,7 @@ window.__bbFeed.catch(function(){});
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;600;700&family=Source+Serif+4:wght@300;400;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="/assets/site.css?v=22"/>
+<link rel="stylesheet" href="/assets/site.css?v=23"/>
 
 </head>
 <body>
@@ -102,7 +102,10 @@ window.__bbFeed.catch(function(){});
 
 <div id="black-brief-wrapper">
   <button id="bb-filter-bar" type="button" style="display:none"></button>
+  <div id="bb-brief-head" hidden><b>today’s brief</b><span></span></div>
   <div id="bb-headline-slot"></div>
+  <div id="bb-brief-list"></div>
+  <button id="bb-brief-end" type="button" hidden><b>that’s the brief.</b>for more things you don’t wanna see, keep&nbsp;scrolling&nbsp;↓</button>
   <div id="black-brief-feed">
     <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
   </div>
@@ -117,7 +120,7 @@ window.__bbFeed.catch(function(){});
   </div>
 </div>
 
-<script src="/assets/site.js?v=28"></script>
+<script src="/assets/site.js?v=29"></script>
 
 <!-- VISIT COUNTER: GoatCounter, cookie-free and anonymous. It stores no
      cookies and no IP addresses, and only adds visits up. Nothing loads until

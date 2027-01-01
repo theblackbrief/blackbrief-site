@@ -30,6 +30,7 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 | `index.html` | The page: its words, links and layout |
 | `assets/site.css` | The look, in one file: the colour list first, then the page from top to bottom |
 | `assets/site.js` | The behaviour: reading posts, rows, ticker, drawer, filters, the folding header |
+| `brief.json` | Today's brief: the stories that open the page. Built by GitHub, don't edit |
 | `posts.txt` | The feed, one post per line |
 | `old-posts.txt` | Posts housekeeping has taken out. Move a line back to restore it |
 | `p/` and `cards/` | A share page and share picture for each post. Built by GitHub, don't edit |
@@ -62,7 +63,13 @@ shares, archives, filters, returning visitors, how far people scroll.
    A headline that could only be read from the link gets its capitals and
    punctuation back the same way.
 3. `tools/share-image.js` draws the share pictures, using the typefaces in `tools/fonts/`.
-4. `tools/build-rss.js` writes `rss.xml`. Articles carry the same summary and
+4. `tools/build-brief.js` picks today's brief, five to seven stories from the last
+   day. Claude reads the headlines and says which posts are one story, which
+   repeat another and which are about a tragedy. Three or more posts on one
+   story become a lead with up to three short links under it. On a day whose big
+   news is a tragedy, `#lol`, `#wtf` and the like stay out of the brief. When
+   Claude can't be asked, simple word rules stand in.
+5. `tools/build-rss.js` writes `rss.xml`. Articles carry the same summary and
    credit as their card on the site.
 
 `tools/posts.js` holds the rules for reading a line of `posts.txt`, and
@@ -77,6 +84,8 @@ shares, archives, filters, returning visitors, how far people scroll.
 - **The share pictures** are drawn separately, in `tools/share-image.js`, with
   their own copy of the colours. After changing them, raise `CARD_LOOK` in
   `tools/build-share.js` so every picture is redrawn.
+- **The brief:** how many stories and links is at the top of `tools/build-brief.js`;
+  what counts as one story, a repeat or a tragedy is in `STORIES` in `tools/ai-summary.js`.
 - **Desks:** the account and word lists are in `tools/build-share.js` (DESKS).
 - **Some rules exist twice**, once for the page and once for the tools: reading
   a line, video links, the share code (`bbCode`) and the headline backups.

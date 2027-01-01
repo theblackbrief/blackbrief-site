@@ -3,7 +3,9 @@
 #      (tools/housekeep.js; removed lines are kept in old-posts.txt)
 #   2. share pages: a preview page and picture for every post, in /p/ and
 #      /cards/, and every post filed under a desk (tools/build-share.js)
-#   3. rss feed: rss.xml, theblackbrief.com/rss.xml (tools/build-rss.js)
+#   3. today's brief: the stories that open the page, in brief.json
+#      (tools/build-brief.js)
+#   4. rss feed: rss.xml, theblackbrief.com/rss.xml (tools/build-rss.js)
 # Everything is saved in one commit, "site update".
 name: update the site
 
@@ -42,6 +44,7 @@ jobs:
         run: |
           node tools/housekeep.js
           node tools/build-share.js
+          node tools/build-brief.js || echo "the brief was not rebuilt; the last one stays"
           node tools/build-rss.js
       - name: save to the repo
         # If posts.txt changed while this run was working, what was built here
@@ -60,9 +63,10 @@ jobs:
               git reset --hard origin/main
               node tools/housekeep.js
               node tools/build-share.js
+              node tools/build-brief.js || echo "the brief was not rebuilt; the last one stays"
               node tools/build-rss.js
             fi
-            git add -A p cards rss.xml posts.txt old-posts.txt tools/share-cache.json tools/housekeep-state.json tools/desk-report.json
+            git add -A p cards brief.json rss.xml posts.txt old-posts.txt tools/share-cache.json tools/housekeep-state.json tools/desk-report.json
             if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
             git commit -m "site update"
             if git pull --rebase origin main && git push; then exit 0; fi
