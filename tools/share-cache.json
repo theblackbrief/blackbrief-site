@@ -1,4 +1,13 @@
 {
+ "1i5djuv": {
+  "tries": 1,
+  "done": true,
+  "title": "@Polymarket: U.S. State Department issues worldwide caution alert, urging Americans to \"exercise heightened vigilance.\"",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "a7qlpm"
+ },
  "1fwwa2t": {
   "tries": 1,
   "done": true,
@@ -1095,14 +1104,5 @@
   "media": "media",
   "desk": "politics",
   "img": "wjrh2g"
- },
- "1523min": {
-  "tries": 1,
-  "done": true,
-  "title": "@Polymarket: U.S. Senator & former CIA analyst Elissa Slotkin warns America is headed for a “cyber 9/11” within the next 18 months.",
-  "image": "",
-  "media": "",
-  "desk": "politics",
-  "img": "1jsha1o"
  }
 }
