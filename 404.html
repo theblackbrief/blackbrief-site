@@ -17,7 +17,8 @@
 // main site finds the post from the code.
 (function(){
 var m=location.pathname.match(/^\/p\/([a-z0-9]+)\/?$/);
-location.replace(m?'/?p='+m[1]:'/');
+var rss=/[?&]from=rss\b/.test(location.search)?'&from=rss':''; // came from the RSS feed
+location.replace(m?'/?p='+m[1]+rss:'/');
 })();
 </script>
 <style>html,body{background:#000;color:#888;font-family:serif;text-align:center;padding:40px 20px}a{color:#cc2222}</style>

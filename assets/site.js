@@ -42,6 +42,13 @@ var h=0x811c9dc5;
 for(var i=0;i<id.length;i++){h^=id.charCodeAt(i);h=Math.imul(h,0x01000193);}
 return (h>>>0).toString(36);
 }
+// A link from the RSS feed also carries from=rss (tools/build-rss.js). It is
+// counted once, then taken out of the address bar.
+var fromRss=new URLSearchParams(window.location.search).get('from')==='rss';
+if(fromRss){
+bbCount('arrived-from-rss');
+dropParams(['from']);
+}
 var permalinkDone=false;
 var lastSig='';
 var inPlace=null; // the card whose video is playing in the page
@@ -1365,7 +1372,7 @@ window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
 });
 sharedSlot.appendChild(more);
 sharedSlot.style.display='';
-bbCount('arrived-from-share');
+if(!fromRss)bbCount('arrived-from-share');
 }
 
 // ── PERMALINK HANDLER ──
@@ -1418,11 +1425,12 @@ window.scrollTo({top:window.pageYOffset+r.top-want,behavior:'smooth'});
 }
 
 // take ?p= / ?post= out of the address bar without reloading the page
-function cleanAddress(){
+function cleanAddress(){dropParams(['p','post']);}
+function dropParams(names){
 try{
 var q=new URLSearchParams(window.location.search);
-if(!q.has('p')&&!q.has('post'))return;
-q.delete('p');q.delete('post');
+if(!names.some(function(n){return q.has(n);}))return;
+names.forEach(function(n){q.delete(n);});
 var s=q.toString();
 history.replaceState(history.state,'',window.location.pathname+(s?'?'+s:'')+window.location.hash);
 }catch(e){}

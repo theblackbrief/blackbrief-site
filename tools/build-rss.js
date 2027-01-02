@@ -7,6 +7,9 @@
 // Each post becomes one item. The item's link is the post's short share link
 // (theblackbrief.com/p/<code>/), so readers land on the site, with the post
 // highlighted, not on X. The original source is linked inside the item.
+// Those links end in ?from=rss, so the visit counter can tell a feed reader
+// from a shared link. The guid never carries it: a changed guid would make
+// every post look new to subscribers.
 // An article carries the same short summary and credit as its card on the site.
 // Nothing here changes index.html, posts.txt or share-cache.json.
 'use strict';
@@ -78,7 +81,8 @@ function describe(post, c) {
 
 function itemXml(p) {
   const { post, code, ts, cache } = p;
-  const link = SITE + '/p/' + code + '/';
+  const guid = SITE + '/p/' + code + '/';
+  const link = guid + '?from=rss';
   const d = describe(post, cache);
   const desk = cache && cache.desk ? String(cache.desk).replace(/^\//, '') : '';
   const tag = post.tag && post.tag !== 'headline' && post.tag !== desk ? post.tag : ''; // a desk tag (#world) is already the desk
@@ -99,7 +103,7 @@ function itemXml(p) {
   let out = '  <item>\n';
   out += '   <title>' + x(d.title) + '</title>\n';
   out += '   <link>' + x(link) + '</link>\n';
-  out += '   <guid isPermaLink="true">' + x(link) + '</guid>\n';
+  out += '   <guid isPermaLink="true">' + x(guid) + '</guid>\n';
   if (ts) out += '   <pubDate>' + new Date(ts).toUTCString() + '</pubDate>\n';
   if (desk) out += '   <category>' + x(desk) + '</category>\n';
   if (tag) out += '   <category>' + x(tag) + '</category>\n';
