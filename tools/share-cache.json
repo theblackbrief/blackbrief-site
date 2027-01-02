@@ -1,4 +1,33 @@
 {
+ "l9du8b": {
+  "tries": 1,
+  "done": true,
+  "title": "@disclosetv: CENTCOM says \"major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC), is ongoing and \"Iranian civilians should take appropriate precautions by remaining indoors and staying away from the IRGC.\"",
+  "image": "",
+  "media": "media",
+  "desk": "world",
+  "img": "158vlwn"
+ },
+ "130alnn": {
+  "tries": 1,
+  "done": true,
+  "title": "@remarks: 🇺🇸🇮🇷 President Trump says Iran planned to deploy airborne fentanyl over large US cities.",
+  "image": "",
+  "media": "",
+  "desk": "politics",
+  "img": "brcmjd"
+ },
+ "1k1p3sv": {
+  "tries": 1,
+  "done": true,
+  "title": "‘Doomsday shopping’ takes off",
+  "image": "",
+  "sum": "In a matter of weeks, some ATMs refused to dole out cash, Apple Pay declined transactions, Outlook email went silent, the FAA ordered a ground stop and files stored in the cloud were out of reach.",
+  "pub": "Boston Herald",
+  "about": 1,
+  "aiv": 1,
+  "img": "1pcfnhs"
+ },
  "18j0mgs": {
   "tries": 1,
   "done": true,
@@ -1082,42 +1111,6 @@
   "pub": "Yahoo News",
   "about": 1,
   "ai": "The IRS on Dec. 17 extended penalty relief for highway use of dyed diesel through March 31, 2027. AAA put average diesel at $5.02 a gallon on Dec. 21, down from $5.86 a month earlier. Critics doubt the break has meaningfully affected prices.",
-  "aiv": 1
- },
- "y26tst": {
-  "tries": 1,
-  "done": true,
-  "title": "Social Security may become insolvent sooner, researchers warn",
-  "image": "",
-  "desk": "money",
-  "img": "jcqca7",
-  "sum": "The Penn Wharton Budget Model says retirees could face an automatic benefit cut as soon as June 2032, with the typical check slashed by $521 a month.",
-  "pub": "CBS News",
-  "about": 1,
-  "aiv": 1
- },
- "1nj3qp4": {
-  "tries": 1,
-  "done": true,
-  "title": "Kansas declares disaster in response to AI-powered cyberattack",
-  "image": "",
-  "desk": "tech",
-  "img": "kkzz3s",
-  "sum": "Gov. Laura Kelly (D-KS) signed an executive order waiving the two-week period that Kansans have to file unemployment claims.",
-  "pub": "Washington Examiner",
-  "about": 1,
-  "aiv": 1
- },
- "16r3m5w": {
-  "tries": 1,
-  "done": true,
-  "title": "China warns US it will take \"all necessary measures\" to protect Cuba",
-  "image": "",
-  "desk": "world",
-  "img": "wkix40",
-  "sum": "The White House has squeezed the island with sanctions and repeatedly hinted at a possible military takeover in the last month.",
-  "pub": "Newsweek",
-  "about": 1,
   "aiv": 1
  }
 }

@@ -1,20 +1,23 @@
 {
  "note": "Written by tools/build-share.js. A desk tag such as #world wins; otherwise the source account and the wording decide (see DESKS in build-share.js). X accounts below have no desk of their own yet.",
  "desks": {
-  "unfiled": 11,
-  "politics": 19,
+  "unfiled": 12,
+  "politics": 20,
   "world": 27,
-  "money": 19,
-  "tech": 16,
+  "money": 18,
+  "tech": 15,
   "anomaly": 8
  },
  "filed_by": {
   "you": 0,
   "account": 3,
-  "words": 84,
+  "words": 83,
   "words_over_account": 2
  },
  "newest": [
+  "/world (words)  @disclosetv: CENTCOM says \"major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC), i…",
+  "/politics (words)  @remarks: 🇺🇸🇮🇷 President Trump says Iran planned to deploy airborne fentanyl over large US cities.",
+  "unfiled (-)  ‘Doomsday shopping’ takes off",
   "/world (words)  US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
   "/politics (words)  @LeadingReport: TRUMP REPORTEDLY PREPARING FOR SECOND ROUND OF CUBA STRlKES, PER WSJ.",
   "/politics (words)  Trump Cuba communist law",
@@ -36,10 +39,7 @@
   "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
   "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…",
   "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout",
-  "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings",
-  "/politics (words)  Judge says paid early access to Trump’s official posts likely unconstitutional",
-  "/world (words)  Thousands of Americans Remain Stranded in Cuba After U.S. Strike on Havana: Reports",
-  "/money (words)  @Polymarket: The Iran conflict has now cost Americans over $181,000,000,000.00 in higher gas & diesel prices,…"
+  "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings"
  ],
  "accounts_without_a_desk": [
   {
@@ -61,9 +61,16 @@
   },
   {
    "handle": "@disclosetv",
-   "posts": 3,
+   "posts": 4,
    "filed_by_words": [
     "world",
+    "politics"
+   ]
+  },
+  {
+   "handle": "@remarks",
+   "posts": 2,
+   "filed_by_words": [
     "politics"
    ]
   },
@@ -126,13 +133,6 @@
    "posts": 1,
    "filed_by_words": [
     "world"
-   ]
-  },
-  {
-   "handle": "@remarks",
-   "posts": 1,
-   "filed_by_words": [
-    "politics"
    ]
   },
   {
