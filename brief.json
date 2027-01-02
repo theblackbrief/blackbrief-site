@@ -5,10 +5,10 @@
    "id": "e1bu61"
   },
   {
-   "id": "1c2z4gt"
+   "id": "18j0mgs"
   },
   {
-   "id": "2yjhx3"
+   "id": "1c2z4gt"
   },
   {
    "id": "tvrvam"
@@ -17,14 +17,15 @@
    "id": "12850l4"
   },
   {
-   "id": "1shcyc4"
+   "id": "2yjhx3"
   },
   {
-   "id": "1rw20w1"
+   "id": "1shcyc4"
   }
  ],
  "read": {
   "posts": [
+   "18j0mgs",
    "e1bu61",
    "12850l4",
    "1c2z4gt",
@@ -47,13 +48,14 @@
   ],
   "stories": [
    [
+    "18j0mgs",
+    "2yjhx3",
+    "1hsr5ae"
+   ],
+   [
     "e1bu61",
     "sye1ko",
     "sqn0v0"
-   ],
-   [
-    "2yjhx3",
-    "1hsr5ae"
    ]
   ],
   "repeats": [],

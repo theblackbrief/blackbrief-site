@@ -1,4 +1,17 @@
 {
+ "18j0mgs": {
+  "tries": 1,
+  "done": true,
+  "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+  "image": "",
+  "sum": "Khamenei’s father, the former Supreme Leader Ali Khamenei, was killed in the opening moments of the war last February.",
+  "pub": "New York Post",
+  "about": 1,
+  "ai": "President Trump said he ordered the Jan. 1 missile, air and drone attack. A person briefed told The Post that Iran's Supreme Leader was a target; his fate was not reported. Iranian media reported blasts in Tehran and other cities, and Iran fired rockets at Israel.",
+  "aiv": 1,
+  "desk": "world",
+  "img": "1050boh"
+ },
  "e1bu61": {
   "tries": 1,
   "done": true,
@@ -14,11 +27,13 @@
   "title": "Trump Cuba communist law",
   "image": "",
   "guess": true,
-  "atries": 2,
-  "aitries": 2,
+  "aitries": 3,
   "tidy": true,
   "desk": "politics",
-  "img": "1n0cjqt"
+  "img": "1n0cjqt",
+  "sum": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’",
+  "pub": "The Guardian",
+  "about": 1
  },
  "1c2z4gt": {
   "tries": 1,
@@ -1104,13 +1119,5 @@
   "pub": "Newsweek",
   "about": 1,
   "aiv": 1
- },
- "1ij3ta0": {
-  "tries": 1,
-  "done": true,
-  "title": "@LeadingReport: CIA is reportedly using smart TVs, smartphones, and cars to spy on their owners, according to former CIA officers.",
-  "image": "",
-  "media": "",
-  "img": "12e7xb9"
  }
 }
