@@ -3,18 +3,19 @@
  "desks": {
   "unfiled": 12,
   "politics": 20,
-  "world": 27,
-  "money": 18,
+  "world": 28,
+  "money": 17,
   "tech": 15,
   "anomaly": 8
  },
  "filed_by": {
   "you": 0,
-  "account": 3,
-  "words": 83,
+  "account": 4,
+  "words": 82,
   "words_over_account": 2
  },
  "newest": [
+  "/world (account)  @ShaykhSulaiman: HUGE IRANIAN MISSILE BARRAGE LIGHTS UP THE SKY ABOVE TEL AVIV",
   "/world (words)  @disclosetv: CENTCOM says \"major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC), i…",
   "/politics (words)  @remarks: 🇺🇸🇮🇷 President Trump says Iran planned to deploy airborne fentanyl over large US cities.",
   "unfiled (-)  ‘Doomsday shopping’ takes off",
@@ -38,8 +39,7 @@
   "unfiled (-)  100,000 batteries recalled over risks of choking and chemical burns",
   "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
   "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…",
-  "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout",
-  "unfiled (-)  Urgent safety order for Boeing planes over cracks in wings"
+  "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout"
  ],
  "accounts_without_a_desk": [
   {
