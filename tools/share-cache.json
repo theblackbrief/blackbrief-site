@@ -1,4 +1,13 @@
 {
+ "1fwwa2t": {
+  "tries": 1,
+  "done": true,
+  "title": "@realDonaldTrump: A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been…",
+  "image": "",
+  "media": "",
+  "desk": "world",
+  "img": "158gs89"
+ },
  "11alhws": {
   "tries": 1,
   "done": true,
@@ -1095,18 +1104,5 @@
   "media": "",
   "desk": "politics",
   "img": "1jsha1o"
- },
- "4sukpc": {
-  "tries": 1,
-  "done": true,
-  "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-  "image": "",
-  "desk": "world",
-  "img": "4odaom",
-  "sum": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-  "pub": "CNBC",
-  "about": 1,
-  "ai": "In a Fox News interview aired Dec. 19, Rubio said shipping through the Strait of Hormuz is largely restored. Iran's Revolutionary Guard claimed two tankers hit mines there Dec. 20, and a British maritime agency reported attacks on two ships Dec. 21.",
-  "aiv": 1
  }
 }

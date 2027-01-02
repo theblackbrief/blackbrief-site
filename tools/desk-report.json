@@ -15,6 +15,7 @@
   "words_over_account": 2
  },
  "newest": [
+  "/world (words)  @realDonaldTrump: A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA This evening, t…",
   "/world (account)  @ShaykhSulaiman: HUGE IRANIAN MISSILE BARRAGE LIGHTS UP THE SKY ABOVE TEL AVIV",
   "/world (words)  @disclosetv: CENTCOM says \"major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC), i…",
   "/politics (words)  @remarks: 🇺🇸🇮🇷 President Trump says Iran planned to deploy airborne fentanyl over large US cities.",
@@ -38,8 +39,7 @@
   "/world (account)  @visegrad24: 6 U.S. Air Force aerial tankers are in the air near Cuba",
   "unfiled (-)  100,000 batteries recalled over risks of choking and chemical burns",
   "/world (words)  More tankers ablaze in Strait of Hormuz as Trump weighs new Iran strikes",
-  "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…",
-  "/anomaly (words)  Eerie Y2K38 puts surgeries, flights, and roads at risk — as 300B devices in danger of blackout"
+  "/politics (words)  Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look th…"
  ],
  "accounts_without_a_desk": [
   {
@@ -130,6 +130,13 @@
   },
   {
    "handle": "@politlcsuk",
+   "posts": 1,
+   "filed_by_words": [
+    "world"
+   ]
+  },
+  {
+   "handle": "@realdonaldtrump",
    "posts": 1,
    "filed_by_words": [
     "world"
