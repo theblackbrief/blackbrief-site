@@ -277,6 +277,8 @@ html,body{min-height:100vh;background:var(--bg);color:#e8e8e8;font-family:var(--
 #bb-brief-head b{font-size:13px;font-weight:600;color:var(--head)}
 .bb-more{margin-top:16px;border-top:1px solid var(--line-strong)}
 .bb-more-row{display:flex;align-items:center;gap:10px;min-height:44px;padding:9px 0;font-family:var(--font-body);font-size:17px;line-height:1.35;color:var(--text);text-decoration:none;-webkit-tap-highlight-color:transparent}
+/* a quick headline: two lines, then "…"; a tap opens the whole post */
+.bb-more-row[href] .bb-more-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
 .bb-more-row+.bb-more-row{border-top:1px solid var(--line)}
 .bb-more-row:last-child{margin-bottom:-9px}
 .headline-sigil .bb-new-tag{margin-right:10px}

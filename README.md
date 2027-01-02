@@ -17,7 +17,7 @@ https://www.example.com/story | my own headline #urgent @2026-12-05T10:00:00-07:
 § an editorial, in my own words #sus
 ```
 
-- `| words` replaces the article's headline.
+- `| words` replaces the article's headline, or an X post's wording. A tap still opens the full post.
 - `#urgent`, `#sus` and `#headline` show as stamps. `#urgent` and `#headline` last 24 hours.
 - A desk tag (`#world`, `#politics`, `#money`, `#tech`, `#anomaly`) files the post under that desk.
 - A line starting with `§` is an editorial.

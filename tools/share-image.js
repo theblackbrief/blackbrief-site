@@ -59,10 +59,9 @@ function content(post, entry, handle, domain) {
     return t ? { top: 'blackbrief §', topColour: AMBER, desk: '', stamp, kicker: '', text: t } : null;
   }
   if (post.kind === 'tweet') {
-    let t = String(entry.title || '');
-    const pre = /^@[A-Za-z0-9_]+:\s*/;
-    if (!pre.test(t)) return null; // no wording from X (lookup failed or deleted)
-    t = noEmoji(t.replace(pre, ''));
+    const pre = /^@[A-Za-z0-9_]+:\s*/, words = String(entry.title || '');
+    // the curator's own title, or X's wording (none: lookup failed or deleted)
+    const t = noEmoji(post.label || (pre.test(words) ? words.replace(pre, '') : ''));
     if (!t) return null;
     if (entry.media === 'video') {
       // an X post with a video is drawn like a video: the play button on a
