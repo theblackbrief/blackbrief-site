@@ -7,14 +7,16 @@
 //   https://x.com/someone/status/123?s=20 @2026-12-05T09:11:38-07:00
 //   https://www.example.com/story | my own headline #urgent @2026-12-05T...
 //   § an editorial, in the curator's own words #sus
-// The @date is added by the Shortcut. "| words" replaces the headline.
+// The @date is added by the Shortcut. "| words" replaces the headline,
+// or an X post's wording.
 // "#word" tags a post: #urgent, #sus, #headline, or a desk (#world...).
 'use strict';
 const vid = require('./video');
 
 const TS_RE = /(?:^|\s)@(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})?)(?=\s|$)/;
 // a label starts at a # with a space before it and runs to the end of the
-// line (or the next " #"), so "#uh oh" is one label; a # inside a link is not
+// line (or the next " #"), so "#uh oh" is one label; a # inside a link is not,
+// nor is a title added after it ("#urgent | my title")
 const TAGS_RE = /\s+#[^\s#].*$/;
 
 // every non-empty line of posts.txt, oldest first
@@ -27,7 +29,7 @@ function stripTags(l) { return l.replace(TAGS_RE, '').trim(); }
 function tagOf(l) {
   const m = String(l).match(TAGS_RE);
   if (!m) return '';
-  return m[0].split(/\s+#/).map(t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()).filter(Boolean)[0] || '';
+  return m[0].split(' | ')[0].split(/\s+#/).map(t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()).filter(Boolean)[0] || '';
 } // as tagsOf() in assets/site.js
 function safeUrl(r) {
   try {
@@ -36,10 +38,11 @@ function safeUrl(r) {
     return u.href;
   } catch (e) { return null; }
 }
+// "link | my own title". Nothing after the bar means no title.
 function splitLabel(line) {
-  const i = line.indexOf(' | ');
+  const i = line.search(/\s\|(\s|$)/);
   if (i === -1) return { urlPart: line, label: '' };
-  return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 3).replace(TAGS_RE, '').trim() };
+  return { urlPart: line.substring(0, i).trim(), label: line.substring(i + 2).replace(TAGS_RE, '').trim() };
 }
 function isTw(url) { return url.includes('twitter.com') || url.includes('x.com'); }
 function domain(url) { try { return new URL(url).hostname.replace('www.', ''); } catch (e) { return ''; } }

@@ -473,7 +473,7 @@ function card(post, found) {
   if (post.kind === 'editorial') return { title: clip(post.text, 160), desc: 'blackbrief § editorial', image: IMAGE };
   const d = domain(post.url);
   if (post.kind === 'tweet') {
-    return { title: clip(f.title || ((handleOf(post.url) || 'a post') + ' on X'), 200), desc: 'via ' + NAME + ' — ' + TAGLINE, image: IMAGE };
+    return { title: clip(post.label || f.title || ((handleOf(post.url) || 'a post') + ' on X'), 200), desc: 'via ' + NAME + ' — ' + TAGLINE, image: IMAGE };
   }
   if (post.kind === 'video') {
     const site = vid.SITE_NAME[post.video.site] || d;

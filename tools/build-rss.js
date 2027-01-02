@@ -53,7 +53,7 @@ function describe(post, c) {
     const h = handleOf(post.url);
     const full = f.title || ''; // "@Handle: the post's wording", from build-share.js
     return {
-      title: clip(full || ((h || 'a post') + ' on X'), 160),
+      title: clip(post.label || full || ((h || 'a post') + ' on X'), 160),
       body: full,
       source: post.url,
       sourceName: 'view post on x'

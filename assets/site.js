@@ -77,12 +77,13 @@ showOlder();
 
 // TAGS: a label starts at a # with a space before it and runs to the end of
 // the line (or the next " #"), so "#uh oh" is one label. A # inside a link
-// ("...#section") is not a tag. Same rules as tools/posts.js.
+// ("...#section") is not a tag. A title added after a label ("#urgent | my
+// title") is not part of it. Same rules as tools/posts.js.
 var TAG_ZONE=/\s+#[^\s#].*$/;
 function tagsOf(l){
 var m=String(l).match(TAG_ZONE);
 if(!m)return[];
-return m[0].split(/\s+#/).map(function(t){return t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}).filter(Boolean);
+return m[0].split(' | ')[0].split(/\s+#/).map(function(t){return t.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}).filter(Boolean);
 }
 function getTag(l){
 var tags=tagsOf(l);
@@ -519,8 +520,8 @@ return (h%12||12)+':'+(m<10?'0':'')+m+(h<12?' am':' pm');
 setInterval(refreshAges,60000);
 
 // ── WIRE CARDS ──
-// Every X post is drawn as our own card: handle and age, the post's wording
-// (tools/posts.js takes a "BREAKING:" and the like off the front), and a bottom line saying what a tap shows. Tapping opens
+// Every X post is drawn as our own card: handle and age, the curator's own
+// title or else the post's wording (tools/posts.js takes a "BREAKING:" and the like off the front), and a bottom line saying what a tap shows. Tapping opens
 // the real X post in the drawer.
 // The wording and the media mark come from tools/share-cache.json, which
 // tools/build-share.js keeps up to date each time posts.txt changes.
@@ -538,6 +539,8 @@ return fetch(u+'?t='+Date.now(),{cache:'no-store'})
 function loadWire(){
 return wireJson('/tools/share-cache.json').then(function(j){if(j){wire=j;wireOk=true;}});
 }
+// X's own wording, as GitHub looked it up (a title of the curator's own is
+// kept on the card instead, in data-title)
 function wireText(id){
 var e=wire[bbCode(id)];
 var t=e&&e.title?String(e.title):'';
@@ -569,7 +572,7 @@ return body;
 // fill in (or refresh) a card's wording and its "view ..." line
 function setWire(tc){
 var id=tc.getAttribute('data-wire-id');
-var t=wireText(id),m=wireMedia(id);
+var t=tc.getAttribute('data-title')||wireText(id),m=wireMedia(id);
 var ts=Number(tc.getAttribute('data-wire-ts'))||0;
 var pending=!t&&wireOk&&!wire[bbCode(id)]&&ts>0&&Date.now()-ts<WIRE_WAIT_MS; // not looked up yet
 var dk=wireDesk(id);
@@ -680,10 +683,11 @@ while(f.firstChild)lab.appendChild(f.firstChild);
 f.appendChild(lab);
 f.appendChild(b);
 }
-function buildWireCard(url,tag,ts){
+function buildWireCard(url,tag,ts,label){
 var borderTag=borderTagOf(tag);
 var tc=mkEl('div','video-card tweet-card wire-card'+(borderTag!=='none'?' tag-'+borderTag:''));
 tc.setAttribute('data-wire-id',url);
+if(label)tc.setAttribute('data-title',label);
 tc.setAttribute('data-wire-ts',isNaN(ts)?'':String(ts));
 tc.setAttribute('data-tweet',url.replace('x.com','twitter.com').split('?')[0]);
 var th=mkEl('div','video-card-header');
@@ -981,12 +985,13 @@ tweetObserver.unobserve(wrap);
 },{rootMargin:'600px'});
 }
 
+// "link | my own title". Nothing after the bar means no title.
 function splitLabel(line){
-var pipeIdx=line.indexOf(' | ');
+var pipeIdx=line.search(/\s\|(\s|$)/);
 if(pipeIdx===-1)return{urlPart:line,label:''};
 return{
 urlPart:line.substring(0,pipeIdx).trim(),
-label:line.substring(pipeIdx+3).replace(TAG_ZONE,'').trim()
+label:line.substring(pipeIdx+2).replace(TAG_ZONE,'').trim()
 };
 }
 
@@ -1016,7 +1021,7 @@ if(hasStamp)card.appendChild(mkStamp(tag));
 if(videoOf(url)){
 card.appendChild(buildScreenCard(url,tag,p.ts));
 }else if(isTw(url)){
-card.appendChild(buildWireCard(url,tag,p.ts));
+card.appendChild(buildWireCard(url,tag,p.ts,parts.label));
 }else{
 card.appendChild(buildRichCard(url,tag,parts.label));
 }
@@ -1090,6 +1095,7 @@ hi.appendChild(buildScreenCard(url,null,NaN,true));
 // WIRE CARDS: the top post is one of our cards as well
 hc.className+=' wire-card';
 hc.setAttribute('data-wire-id',url);
+if(customLabel)hc.setAttribute('data-title',customLabel);
 hc.setAttribute('data-wire-ts',isNaN(p.ts)?'':String(p.ts));
 hc.setAttribute('data-tweet',url.replace('x.com','twitter.com').split('?')[0]);
 hi.appendChild(wireBody());
@@ -1714,10 +1720,10 @@ drawerTweet.appendChild(st);
 var box=mkEl('div');
 drawerTweet.appendChild(box);
 function settle(){if(seq===wireSeq)drawerTweet.style.minHeight='';}
-// X would not show the post: its wording, which the card already has, stands in
+// X would not show the post: its wording, as GitHub looked it up, stands in
 function fail(){
 if(seq!==wireSeq)return;
-var t=card.querySelector('.bb-more-title')||card.querySelector('.wire-text:not(.wire-none)>span'),words=t?t.textContent.trim():'';
+var words=wireText(card.getAttribute('data-wire-id'));
 if(words){
 var w=mkEl('div','bb-x-words');
 w.textContent=words;
